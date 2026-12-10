@@ -197,11 +197,11 @@ export function RankingBoard({ items, lastSyncedAt }: RankingBoardProps) {
 
       {/* 榜单时间维度 Tabs */}
       <section className="space-y-4">
-        <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
+        <div className="flex flex-col justify-between gap-3 lg:flex-row lg:items-center">
           <div
             role="tablist"
             aria-label="榜单时间周期"
-            className="inline-flex flex-wrap gap-1.5 rounded-2xl border border-border bg-muted/50 p-1.5"
+            className="inline-flex shrink-0 flex-wrap gap-1.5 rounded-2xl border border-border bg-muted/50 p-1.5 sm:flex-nowrap"
           >
             {RANKING_PERIODS.map((p) => {
               const isActive = period === p.id;
@@ -212,7 +212,7 @@ export function RankingBoard({ items, lastSyncedAt }: RankingBoardProps) {
                   aria-selected={isActive}
                   onClick={() => setPeriod(p.id)}
                   className={cn(
-                    "flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-sm font-medium transition-all",
+                    "flex items-center gap-1.5 whitespace-nowrap rounded-xl px-3.5 py-2 text-sm font-medium transition-all",
                     isActive
                       ? "bg-background text-foreground shadow-sm ring-1 ring-border/70"
                       : "text-muted-foreground hover:text-foreground"
@@ -227,7 +227,7 @@ export function RankingBoard({ items, lastSyncedAt }: RankingBoardProps) {
             })}
           </div>
 
-          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted-foreground">
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted-foreground lg:flex-nowrap lg:whitespace-nowrap">
             <span>{activePeriodMeta.subtitle}</span>
             <span className="text-border">|</span>
             <span className="tabular-nums" title="北京时间 (UTC+8)">
