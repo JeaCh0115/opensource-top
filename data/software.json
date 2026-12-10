@@ -1,0 +1,1093 @@
+{
+  "meta": {
+    "lastSyncedAt": "2026-12-10T00:00:00.000Z",
+    "totalCount": 27,
+    "sources": [
+      "GitHub Trending (Daily/Weekly/Monthly)",
+      "GitHub REST API",
+      "Curated Seed Registry"
+    ]
+  },
+  "items": [
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "repo": "ollama/ollama",
+      "tagline": "一行命令在本地电脑快速部署并运行 Llama、DeepSeek、Qwen 等开源大语言模型",
+      "description": "Ollama 是目前最受欢迎的本地大模型运行工具，将复杂的模型权重下载、量化配置与硬件加速（NVIDIA CUDA、Apple Metal）封装成开箱即用的桌面服务与命令行工具。\n\n用户无需配置复杂的 Python 虚拟环境，安装后只需一条 `ollama run` 命令即可在本地离线对话，并自动暴露兼容 OpenAI 格式的本地 API 供第三方客户端调用。",
+      "solves": [
+        "解决云端 AI 对话隐私泄露顾虑，支持完全离线断网运行大模型",
+        "免除繁琐的 PyTorch / CUDA 环境折腾，开箱即用自动调用显卡加速",
+        "为 Cherry Studio、Open WebUI 等前端客户端提供统一的本地模型后端"
+      ],
+      "category": "ai",
+      "tags": ["本地大模型", "LLM", "离线AI", "推理引擎"],
+      "platforms": ["Windows", "macOS", "Linux", "Docker", "CLI"],
+      "alternativeTo": ["LM Studio", "云端 ChatGPT API"],
+      "urls": {
+        "repo": "https://github.com/ollama/ollama",
+        "download": "https://github.com/ollama/ollama/releases",
+        "docs": "https://github.com/ollama/ollama/tree/main/docs",
+        "homepage": "https://ollama.com"
+      },
+      "logo": "https://github.com/ollama.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/ollama/ollama",
+      "license": "MIT",
+      "language": "Go",
+      "latestVersion": "v0.6.0",
+      "stars": 135000,
+      "forks": 11200,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2023-06-26",
+      "trending": {
+        "dailyStars": 420,
+        "weeklyStars": 2350,
+        "monthlyStars": 8900,
+        "yearlyScore": 9800,
+        "dailyRank": 1,
+        "weeklyRank": 2,
+        "monthlyRank": 1
+      }
+    },
+    {
+      "id": "open-webui",
+      "name": "Open WebUI",
+      "repo": "open-webui/open-webui",
+      "tagline": "功能强大的可自托管 AI 网页交互平台，完美对接 Ollama 与 OpenAI 接口",
+      "description": "Open WebUI（原 Ollama WebUI）是一款支持离线运行的现代化 AI 对话网页端，界面体验媲美官方 ChatGPT，支持多用户权限管理、内置 RAG 本地文档知识库检索与网页联网搜索。\n\n通过 Docker 一条命令即可在个人电脑或 NAS 服务器上启动，全家人或小团队均可共享自己的私有 AI 工作台。",
+      "solves": [
+        "解决命令行调用本地大模型不直观的问题，提供媲美 ChatGPT 的图形对话体验",
+        "内置文档解析与 RAG 知识库，上传 PDF/Markdown 即可让本地模型精准问答",
+        "支持多模型同屏对比、提示词模板管理与团队多账号分级权限控制"
+      ],
+      "category": "ai",
+      "tags": ["AI 界面", "RAG 知识库", "自托管", "WebUI"],
+      "platforms": ["Web", "Docker", "Linux", "macOS", "Windows"],
+      "alternativeTo": ["ChatGPT Plus Web", "LibreChat"],
+      "urls": {
+        "repo": "https://github.com/open-webui/open-webui",
+        "download": "https://github.com/open-webui/open-webui/releases",
+        "docs": "https://docs.openwebui.com/",
+        "homepage": "https://openwebui.com"
+      },
+      "logo": "https://github.com/open-webui.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/open-webui/open-webui",
+      "license": "MIT",
+      "language": "Svelte",
+      "latestVersion": "v0.5.20",
+      "stars": 88000,
+      "forks": 10800,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2023-10-06",
+      "trending": {
+        "dailyStars": 310,
+        "weeklyStars": 1820,
+        "monthlyStars": 6400,
+        "yearlyScore": 9100,
+        "dailyRank": 2,
+        "weeklyRank": 3,
+        "monthlyRank": 3
+      }
+    },
+    {
+      "id": "cherry-studio",
+      "name": "Cherry Studio",
+      "repo": "CherryHQ/cherry-studio",
+      "tagline": "支持多服务商、本地知识库与多模型协同的跨平台桌面 AI 客户端",
+      "description": "Cherry Studio 是一款面向桌面端用户的多合一 AI 助手软件，原生支持 OpenAI、DeepSeek、Claude、Gemini 以及本地 Ollama 等数十种模型服务商。\n\n它内置数百个行业预设助手、本地文件知识库（RAG）、AI 绘图与翻译划词功能，安装即用，无需复杂配置即可打造高效个人 AI 工作流。",
+      "solves": [
+        "解决同时使用多个大模型服务时需要反复切换网页的痛点，统一在一个客户端管理",
+        "支持本地文档拖拽构建个人知识库，结合大模型完成精准资料总结与检索",
+        "提供开箱即用的跨平台桌面安装包，零代码门槛即可接入各类 API Key"
+      ],
+      "category": "ai",
+      "tags": ["桌面客户端", "多模型聚合", "AI 助手", "知识库"],
+      "platforms": ["Windows", "macOS", "Linux"],
+      "alternativeTo": ["ChatBox", "Poe", "Cursor Chat"],
+      "urls": {
+        "repo": "https://github.com/CherryHQ/cherry-studio",
+        "download": "https://github.com/CherryHQ/cherry-studio/releases",
+        "docs": "https://docs.cherry-ai.com/",
+        "homepage": "https://cherry-ai.com"
+      },
+      "logo": "https://github.com/CherryHQ.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/CherryHQ/cherry-studio",
+      "license": "Apache-2.0",
+      "language": "TypeScript",
+      "latestVersion": "v1.1.8",
+      "stars": 36000,
+      "forks": 3300,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2024-06-15",
+      "trending": {
+        "dailyStars": 295,
+        "weeklyStars": 2480,
+        "monthlyStars": 7800,
+        "yearlyScore": 9650,
+        "dailyRank": 3,
+        "weeklyRank": 1,
+        "monthlyRank": 2
+      }
+    },
+    {
+      "id": "rustdesk",
+      "name": "RustDesk",
+      "repo": "rustdesk/rustdesk",
+      "tagline": "开箱即用且支持私有中继服务器自建的开源远程桌面控制软件",
+      "description": "RustDesk 是一款使用 Rust 编写的高性能跨平台远程桌面软件，默认提供公共服务器开箱即用，同时允许用户或企业自行部署轻量级中继服务器，将远程连接的数据主权完全掌握在自己手中。\n\n支持硬件编解码、文件拖拽传输、剪贴板同步与无人值守访问，无商业软件的限速和并发弹窗困扰。",
+      "solves": [
+        "摆脱 TeamViewer / 向日葵等商业远控软件的限速、广告弹窗和商业使用误判封号",
+        "支持一键自建私有中继服务器，保障企业内网与个人远程办公画面端到端加密",
+        "覆盖桌面与移动端全平台，电脑与手机之间均可流畅互相远程协助"
+      ],
+      "category": "network",
+      "tags": ["远程桌面", "远程协助", "Rust", "支持自建中继"],
+      "platforms": ["Windows", "macOS", "Linux", "Android", "iOS", "Docker"],
+      "alternativeTo": ["TeamViewer", "AnyDesk", "向日葵"],
+      "urls": {
+        "repo": "https://github.com/rustdesk/rustdesk",
+        "download": "https://github.com/rustdesk/rustdesk/releases",
+        "docs": "https://rustdesk.com/docs/",
+        "homepage": "https://rustdesk.com"
+      },
+      "logo": "https://github.com/rustdesk.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/rustdesk/rustdesk",
+      "license": "AGPL-3.0",
+      "language": "Rust",
+      "latestVersion": "v1.3.8",
+      "stars": 84500,
+      "forks": 11900,
+      "updatedAt": "2026-12-08",
+      "createdAt": "2020-09-12",
+      "trending": {
+        "dailyStars": 185,
+        "weeklyStars": 1150,
+        "monthlyStars": 4200,
+        "yearlyScore": 8400,
+        "dailyRank": 5,
+        "weeklyRank": 5,
+        "monthlyRank": 6
+      }
+    },
+    {
+      "id": "localsend",
+      "name": "LocalSend",
+      "repo": "localsend/localsend",
+      "tagline": "无需互联网和登录账号的跨平台局域网文件极速互传工具",
+      "description": "LocalSend 是一款基于本地 Wi-Fi 局域网的安全文件传输应用，能够自动发现同一网络下的 Windows、macOS、Linux、Android 和 iOS 设备。\n\n整个传输过程完全在局域网内通过 HTTPS 加密直传，不经过任何第三方云服务器，不压缩原图画质，完美填补不同操作系统之间类似 AirDrop 互传体验的空白。",
+      "solves": [
+        "解决微信/QQ 传文件限速、大小受限以及图片视频被自动压缩画质的烦恼",
+        "打通苹果 iOS/Mac 与 Windows/Android 跨生态互传壁垒，即装即传",
+        "完全离线局域网通信，无需注册账号也不消耗公网流量，保障隐私安全"
+      ],
+      "category": "system",
+      "tags": ["局域网传输", "跨平台", "文件分享", "隔空投送平替"],
+      "platforms": ["Windows", "macOS", "Linux", "Android", "iOS"],
+      "alternativeTo": ["AirDrop", "Snapdrop", "微信文件传输助手"],
+      "urls": {
+        "repo": "https://github.com/localsend/localsend",
+        "download": "https://github.com/localsend/localsend/releases",
+        "docs": "https://localsend.org/download",
+        "homepage": "https://localsend.org"
+      },
+      "logo": "https://github.com/localsend.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/localsend/localsend",
+      "license": "MIT",
+      "language": "Dart",
+      "latestVersion": "v1.17.0",
+      "stars": 59000,
+      "forks": 3100,
+      "updatedAt": "2026-12-07",
+      "createdAt": "2022-12-27",
+      "trending": {
+        "dailyStars": 140,
+        "weeklyStars": 980,
+        "monthlyStars": 3800,
+        "yearlyScore": 8200,
+        "dailyRank": 7,
+        "weeklyRank": 7,
+        "monthlyRank": 7
+      }
+    },
+    {
+      "id": "immich",
+      "name": "Immich",
+      "repo": "immich-app/immich",
+      "tagline": "高性能自托管照片与视频备份管理平台，体验媲美 Google Photos",
+      "description": "Immich 是一套专为个人和家庭打造的自托管相册系统，包含强大的 Web 管理端以及支持后台自动备份的 iOS/Android 手机客户端。\n\n它具备基于 AI 的人脸识别聚合、自然语言语义搜图、地理位置地图足迹、RAW 格式预览及共享相册功能，让你把珍贵照片彻底存回自家 NAS 或服务器。",
+      "solves": [
+        "告别 iCloud 和 Google Photos 高昂的逐年云存储扩容订阅费",
+        "手机拍摄照片自动无损备份到私有服务器，支持时间轴毫秒级流畅滑动浏览",
+        "内置本地 AI 视觉搜索与人脸分类，用中文描述词即可快速搜出对应照片"
+      ],
+      "category": "self-hosted",
+      "tags": ["自托管相册", "照片备份", "NAS 必备", "AI 搜图"],
+      "platforms": ["Docker", "Web", "Android", "iOS", "Linux"],
+      "alternativeTo": ["Google Photos", "Apple iCloud Photos", "群晖 Photos"],
+      "urls": {
+        "repo": "https://github.com/immich-app/immich",
+        "download": "https://github.com/immich-app/immich/releases",
+        "docs": "https://immich.app/docs/overview/introduction",
+        "homepage": "https://immich.app"
+      },
+      "logo": "https://github.com/immich-app.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/immich-app/immich",
+      "license": "AGPL-3.0",
+      "language": "TypeScript",
+      "latestVersion": "v1.129.0",
+      "stars": 64000,
+      "forks": 3400,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2022-02-03",
+      "trending": {
+        "dailyStars": 220,
+        "weeklyStars": 1460,
+        "monthlyStars": 5100,
+        "yearlyScore": 8900,
+        "dailyRank": 4,
+        "weeklyRank": 4,
+        "monthlyRank": 4
+      }
+    },
+    {
+      "id": "affine",
+      "name": "AFFiNE",
+      "repo": "toeverything/AFFiNE",
+      "tagline": "融合文档、白板与数据库的下一代本地优先开源协同工作区",
+      "description": "AFFiNE 将 Notion 的结构化文档/多维表格与 Miro 的无限自由画布深度融为一体，采用本地优先（Local-First）架构，断网状态下依然可以秒开编辑所有笔记。\n\n既可作为纯本地桌面软件使用，也支持 Docker 私有化部署实现多设备云同步和团队实时协作。",
+      "solves": [
+        "解决纯文字笔记软件缺乏直观空间思维整理能力的问题，文档与白板一键切换",
+        "本地优先存储保障数据安全不锁定，网络波动时也不会丢失编辑内容",
+        "提供完整开源且可自部署的替代方案，告别 Notion 团队版高昂按人头收费"
+      ],
+      "category": "productivity",
+      "tags": ["知识库", "无限白板", "本地优先", "协同办公"],
+      "platforms": ["Windows", "macOS", "Linux", "Web", "Docker"],
+      "alternativeTo": ["Notion", "Miro", "Craft"],
+      "urls": {
+        "repo": "https://github.com/toeverything/AFFiNE",
+        "download": "https://github.com/toeverything/AFFiNE/releases",
+        "docs": "https://docs.affine.pro/",
+        "homepage": "https://affine.pro"
+      },
+      "logo": "https://github.com/toeverything.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/toeverything/AFFiNE",
+      "license": "MIT",
+      "language": "TypeScript",
+      "latestVersion": "v0.20.4",
+      "stars": 49500,
+      "forks": 3250,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2022-07-12",
+      "trending": {
+        "dailyStars": 160,
+        "weeklyStars": 1050,
+        "monthlyStars": 4400,
+        "yearlyScore": 8500,
+        "dailyRank": 6,
+        "weeklyRank": 6,
+        "monthlyRank": 5
+      }
+    },
+    {
+      "id": "siyuan",
+      "name": "思源笔记 (SiYuan)",
+      "repo": "siyuan-note/siyuan",
+      "tagline": "注重隐私、支持块级引用与离线全端加密同步的个人知识管理系统",
+      "description": "思源笔记是一款本地优先的个人知识管理工具，数据完全以开放的 JSON/Markdown 格式存储在本地设备中。它独具特色地支持细粒度内容块引用、双向链接、闪卡间隔重复记忆以及大纲/文档双模式。\n\n用户可通过 S3、WebDAV 或自建 Docker 服务完成全平台端到端加密同步。",
+      "solves": [
+        "解决云笔记服务商停服或账号封禁导致多年积累知识库无法导出的风险",
+        "通过块级双向链接与反链面板，将碎片化的阅读摘录自然编织成网状知识体系",
+        "支持中文全文秒级检索与端到端加密同步，兼顾移动端与桌面端深度写作"
+      ],
+      "category": "productivity",
+      "tags": ["双链笔记", "隐私优先", "知识管理", "Markdown"],
+      "platforms": ["Windows", "macOS", "Linux", "Docker", "Android", "iOS"],
+      "alternativeTo": ["Notion", "Obsidian", "印象笔记"],
+      "urls": {
+        "repo": "https://github.com/siyuan-note/siyuan",
+        "download": "https://github.com/siyuan-note/siyuan/releases",
+        "docs": "https://docs.b3log.org/siyuan/",
+        "homepage": "https://b3log.org/siyuan"
+      },
+      "logo": "https://github.com/siyuan-note.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/siyuan-note/siyuan",
+      "license": "AGPL-3.0",
+      "language": "Go",
+      "latestVersion": "v3.1.24",
+      "stars": 24000,
+      "forks": 1650,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2020-08-29",
+      "trending": {
+        "dailyStars": 75,
+        "weeklyStars": 490,
+        "monthlyStars": 1900,
+        "yearlyScore": 7200,
+        "dailyRank": 12,
+        "weeklyRank": 11,
+        "monthlyRank": 11
+      }
+    },
+    {
+      "id": "logseq",
+      "name": "Logseq",
+      "repo": "logseq/logseq",
+      "tagline": "以大纲和双向链接为核心的本地开源个人知识库与任务管理工具",
+      "description": "Logseq 专注于以每日日记（Daily Journal）和无序大纲列表的形式记录碎片灵感与项目待办，原生解析纯文本 Markdown 和 Org-mode 文件。\n\n内置 PDF 批注高亮联动、白板整理与丰富的社区插件生态，非常适合研究员、开发者和重度阅读者构建常青笔记。",
+      "solves": [
+        "缓解新建笔记不知道放哪个文件夹的目录焦虑，打开每日日记随手即写",
+        "支持直接在客户端阅读 PDF 论文并将高亮片段双向引用回个人笔记",
+        "所有笔记均为本地纯文本文件，配合 Git 或网盘即可实现永久自由掌控"
+      ],
+      "category": "productivity",
+      "tags": ["大纲笔记", "双向链接", "PDF 批注", "GTD"],
+      "platforms": ["Windows", "macOS", "Linux", "Android", "iOS"],
+      "alternativeTo": ["Roam Research", "Workflowy", "Obsidian"],
+      "urls": {
+        "repo": "https://github.com/logseq/logseq",
+        "download": "https://github.com/logseq/logseq/releases",
+        "docs": "https://docs.logseq.com/",
+        "homepage": "https://logseq.com"
+      },
+      "logo": "https://github.com/logseq.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/logseq/logseq",
+      "license": "AGPL-3.0",
+      "language": "Clojure",
+      "latestVersion": "v0.10.9",
+      "stars": 35500,
+      "forks": 2150,
+      "updatedAt": "2026-12-06",
+      "createdAt": "2020-03-31",
+      "trending": {
+        "dailyStars": 45,
+        "weeklyStars": 310,
+        "monthlyStars": 1200,
+        "yearlyScore": 6500,
+        "dailyRank": 18,
+        "weeklyRank": 18,
+        "monthlyRank": 17
+      }
+    },
+    {
+      "id": "obs-studio",
+      "name": "OBS Studio",
+      "repo": "obsproject/obs-studio",
+      "tagline": "全球主播与视频创作者首选的免费开源高清录屏与多源直播软件",
+      "description": "OBS Studio 是音视频录制与实时推流领域的行业事实标准。它支持无限数量的多场景切换、窗口/游戏/摄像头/音频混音器采集、绿幕抠像以及硬件编码加速。\n\n无论是游戏直播推流、高质量软件教程录制还是在线会议虚拟摄像头输出，OBS 都能提供专业级稳定性。",
+      "solves": [
+        "摆脱商业录屏软件的水印限制、时长限制与高昂的会员订阅费用",
+        "轻松实现画中画、多机位场景实时切换与降噪混音，提升视频录制专业度",
+        "支持丰富的社区插件（如多路推流、字幕识别），满足从入门到专业级制作需求"
+      ],
+      "category": "media",
+      "tags": ["录屏软件", "直播推流", "视频采集", "虚拟摄像头"],
+      "platforms": ["Windows", "macOS", "Linux"],
+      "alternativeTo": ["Bandicam", "Camtasia", "XSplit"],
+      "urls": {
+        "repo": "https://github.com/obsproject/obs-studio",
+        "download": "https://github.com/obsproject/obs-studio/releases",
+        "docs": "https://obsproject.com/kb",
+        "homepage": "https://obsproject.com"
+      },
+      "logo": "https://github.com/obsproject.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/obsproject/obs-studio",
+      "license": "GPL-2.0",
+      "language": "C",
+      "latestVersion": "31.0.2",
+      "stars": 63000,
+      "forks": 8300,
+      "updatedAt": "2026-12-08",
+      "createdAt": "2013-09-21",
+      "trending": {
+        "dailyStars": 65,
+        "weeklyStars": 420,
+        "monthlyStars": 1700,
+        "yearlyScore": 7400,
+        "dailyRank": 14,
+        "weeklyRank": 14,
+        "monthlyRank": 13
+      }
+    },
+    {
+      "id": "yt-dlp",
+      "name": "yt-dlp",
+      "repo": "yt-dlp/yt-dlp",
+      "tagline": "支持上千个主流视频网站的超高速命令行音视频下载神器",
+      "description": "yt-dlp 是基于 youtube-dl 深度增强的命令行视频下载工具，社区维护极其活跃，几乎每周都会适配最新网站协议变动。\n\n它支持最高 4K/8K 视频与无损音频流合并下载、自动嵌入字幕与封面、按播放列表批量抓取及断点续传，是配合媒体库或个人收藏不可或缺的工具。",
+      "solves": [
+        "解决主流视频平台没有离线下载按钮或客户端缓存加密无法导出的难题",
+        "支持精细选择画质、音轨与多语言字幕，并自动调用 FFmpeg 无损封装成 MP4/MKV",
+        "适配 B站、YouTube 等上千个站点，一条命令即可批量备份整套课程或播放列表"
+      ],
+      "category": "media",
+      "tags": ["视频下载", "命令行", "字幕提取", "流媒体"],
+      "platforms": ["Windows", "macOS", "Linux", "CLI"],
+      "alternativeTo": ["Downie", "4K Video Downloader", "IDM 视频嗅探"],
+      "urls": {
+        "repo": "https://github.com/yt-dlp/yt-dlp",
+        "download": "https://github.com/yt-dlp/yt-dlp/releases",
+        "docs": "https://github.com/yt-dlp/yt-dlp#usage-and-options",
+        "homepage": "https://github.com/yt-dlp/yt-dlp"
+      },
+      "logo": "https://github.com/yt-dlp.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/yt-dlp/yt-dlp",
+      "license": "Unlicense",
+      "language": "Python",
+      "latestVersion": "2026.12.01",
+      "stars": 106000,
+      "forks": 8300,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2020-10-26",
+      "trending": {
+        "dailyStars": 130,
+        "weeklyStars": 890,
+        "monthlyStars": 3400,
+        "yearlyScore": 8600,
+        "dailyRank": 8,
+        "weeklyRank": 8,
+        "monthlyRank": 8
+      }
+    },
+    {
+      "id": "handbrake",
+      "name": "HandBrake",
+      "repo": "HandBrake/HandBrake",
+      "tagline": "老牌跨平台全能视频转码与无损感知压缩图形化工具",
+      "description": "HandBrake 是一款经过二十余年打磨的开源视频转码器，拥有清晰友好的图形界面。它可以将体积庞大的手机原片、蓝光录像或专业剪辑导出文件高效压缩成体积小巧且画质几乎无损的 MP4/MKV 格式。\n\n内置面向网页、移动端及主流硬件编码器（NVENC/QSV/VideoToolbox）的丰富预设，新手也能一键上手。",
+      "solves": [
+        "解决手机或相机拍摄的 4K 视频体积过大、占用大量硬盘且难以通过社交软件发送的问题",
+        "轻松转换 MKV、AVI、MOV 等不兼容格式为全设备通用的 H.264/H.265 MP4",
+        "支持批量队列转码、硬解加速与内嵌硬字幕，无需记忆复杂的 FFmpeg 命令参数"
+      ],
+      "category": "media",
+      "tags": ["视频压缩", "格式转换", "硬件加速", "GUI"],
+      "platforms": ["Windows", "macOS", "Linux", "CLI"],
+      "alternativeTo": ["格式工厂", "Adobe Media Encoder", "Permute"],
+      "urls": {
+        "repo": "https://github.com/HandBrake/HandBrake",
+        "download": "https://github.com/HandBrake/HandBrake/releases",
+        "docs": "https://handbrake.fr/docs/",
+        "homepage": "https://handbrake.fr"
+      },
+      "logo": "https://github.com/HandBrake.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/HandBrake/HandBrake",
+      "license": "GPL-2.0",
+      "language": "C",
+      "latestVersion": "1.9.1",
+      "stars": 19200,
+      "forks": 1480,
+      "updatedAt": "2026-12-05",
+      "createdAt": "2016-08-31",
+      "trending": {
+        "dailyStars": 25,
+        "weeklyStars": 180,
+        "monthlyStars": 720,
+        "yearlyScore": 5200,
+        "dailyRank": 22,
+        "weeklyRank": 22,
+        "monthlyRank": 22
+      }
+    },
+    {
+      "id": "powertoys",
+      "name": "Microsoft PowerToys",
+      "repo": "microsoft/PowerToys",
+      "tagline": "微软官方出品的 Windows 高级效率工具集（分屏、快速启动、OCR、取色）",
+      "description": "Microsoft PowerToys 是微软为 Windows 高级用户打造的开源实用工具套件，集成超过 25 个高频提效小组件。\n\n包括类似 macOS Spotlight 的快速启动器（PowerToys Run）、屏幕任意区域文字提取（Text Extractor OCR）、高级窗口分屏（FancyZones）、批量图片缩放及键盘按键重映射等，几乎是装机必装的官方神器。",
+      "solves": [
+        "弥补 Windows 原生缺少全局快速启动器、屏幕取色器和轻量级 OCR 截字工具的不足",
+        "在超宽带鱼屏上通过 FancyZones 自定义多窗口吸附网格，告别手动拖拽对齐窗口",
+        "集成批量重命名、Hosts 文件可视化编辑与粘贴为纯文本，省去安装十几个零散小软件"
+      ],
+      "category": "system",
+      "tags": ["Windows 必备", "效率工具箱", "窗口分屏", "OCR 识字"],
+      "platforms": ["Windows"],
+      "alternativeTo": ["Alfred (Windows平替)", "Listary", "uTools"],
+      "urls": {
+        "repo": "https://github.com/microsoft/PowerToys",
+        "download": "https://github.com/microsoft/PowerToys/releases",
+        "docs": "https://learn.microsoft.com/windows/powertoys/",
+        "homepage": "https://github.com/microsoft/PowerToys"
+      },
+      "logo": "https://github.com/microsoft.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/microsoft/PowerToys",
+      "license": "MIT",
+      "language": "C#",
+      "latestVersion": "v0.89.0",
+      "stars": 116000,
+      "forks": 6850,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2019-05-01",
+      "trending": {
+        "dailyStars": 110,
+        "weeklyStars": 760,
+        "monthlyStars": 2900,
+        "yearlyScore": 8100,
+        "dailyRank": 9,
+        "weeklyRank": 9,
+        "monthlyRank": 9
+      }
+    },
+    {
+      "id": "bleachbit",
+      "name": "BleachBit",
+      "repo": "bleachbit/bleachbit",
+      "tagline": "轻量纯净、无捆绑的跨平台系统垃圾清理与隐私粉碎工具",
+      "description": "BleachBit 是一款专注于磁盘空间释放与隐私痕迹清理的开源工具，支持清理数千款常见浏览器、系统缓存及第三方应用残留文件。\n\n不同于常见的商业清理软件，BleachBit 没有任何广告弹窗、后台驻留服务或全家桶捆绑，同时支持文件彻底覆写粉碎以防数据恢复。",
+      "solves": [
+        "解决商业电脑管家类软件自带广告弹窗、拖慢开机速度与后台流氓驻留的问题",
+        "安全清除浏览器历史、系统临时更新缓存及应用日志，快速释放数 GB 磁盘空间",
+        "提供敏感文件粉碎与空闲磁盘空间覆写功能，防止旧硬盘转卖时隐私泄露"
+      ],
+      "category": "system",
+      "tags": ["系统清理", "隐私擦除", "绿色无广告", "磁盘优化"],
+      "platforms": ["Windows", "Linux", "CLI"],
+      "alternativeTo": ["CCleaner", "CleanMyMac (部分功能)"],
+      "urls": {
+        "repo": "https://github.com/bleachbit/bleachbit",
+        "download": "https://github.com/bleachbit/bleachbit/releases",
+        "docs": "https://docs.bleachbit.org/",
+        "homepage": "https://www.bleachbit.org"
+      },
+      "logo": "https://github.com/bleachbit.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/bleachbit/bleachbit",
+      "license": "GPL-3.0",
+      "language": "Python",
+      "latestVersion": "v4.6.2",
+      "stars": 4100,
+      "forks": 390,
+      "updatedAt": "2026-11-28",
+      "createdAt": "2013-07-04",
+      "trending": {
+        "dailyStars": 12,
+        "weeklyStars": 75,
+        "monthlyStars": 280,
+        "yearlyScore": 3600,
+        "dailyRank": 26,
+        "weeklyRank": 26,
+        "monthlyRank": 26
+      }
+    },
+    {
+      "id": "zed",
+      "name": "Zed",
+      "repo": "zed-industries/zed",
+      "tagline": "使用 Rust 打造、GPU 硬件加速的极速现代代码与文本编辑器",
+      "description": "Zed 由 Atom 与 Tree-sitter 原班核心作者倾力打造，利用 Rust 与 GPU 渲染管线带来丝滑跟手的零延迟编辑体验。\n\n它原生集成了多模型 AI 编码助手、内置终端、实时多人协作编码以及语言服务器（LSP）支持，启动速度远超传统 Electron 编辑器。",
+      "solves": [
+        "解决大型工程打开或快速滚动时传统 Electron 编辑器卡顿、内存占用过高的问题",
+        "内置原生 AI 对话与行内代码改写能力，同时保持极简专注的界面布局",
+        "支持一键邀请协作者进入同一工作区进行低延迟结对编程与语音沟通"
+      ],
+      "category": "dev-tools",
+      "tags": ["代码编辑器", "Rust", "GPU 加速", "AI 编程"],
+      "platforms": ["macOS", "Linux", "Windows"],
+      "alternativeTo": ["VS Code", "Sublime Text", "Cursor"],
+      "urls": {
+        "repo": "https://github.com/zed-industries/zed",
+        "download": "https://github.com/zed-industries/zed/releases",
+        "docs": "https://zed.dev/docs/",
+        "homepage": "https://zed.dev"
+      },
+      "logo": "https://github.com/zed-industries.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/zed-industries/zed",
+      "license": "GPL-3.0",
+      "language": "Rust",
+      "latestVersion": "v0.178.5",
+      "stars": 56000,
+      "forks": 3700,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2023-03-01",
+      "trending": {
+        "dailyStars": 95,
+        "weeklyStars": 640,
+        "monthlyStars": 2600,
+        "yearlyScore": 7900,
+        "dailyRank": 10,
+        "weeklyRank": 10,
+        "monthlyRank": 10
+      }
+    },
+    {
+      "id": "hoppscotch",
+      "name": "Hoppscotch",
+      "repo": "hoppscotch/hoppscotch",
+      "tagline": "轻量美观、支持团队自托管的开源 API 接口调试与测试平台",
+      "description": "Hoppscotch 是一款轻量级且功能完备的 API 开发调试生态，提供即开即用的网页端、桌面端以及命令行自动测试工具。\n\n完整支持 REST、GraphQL、WebSocket、SSE 与 gRPC 请求调试，支持环境变量管理、团队协作集与自动化脚本断言，摆脱臃肿的商业客户端强制联网同步。",
+      "solves": [
+        "替代越来越臃肿且强制登录同步云端的 Postman，支持纯本地及内网离线使用",
+        "支持 Docker 一键私有化部署团队 API 集合，避免企业内部接口元数据上传外部云端",
+        "界面清爽响应极快，一键生成多语言请求代码片段并支持 OpenAPI 导入"
+      ],
+      "category": "dev-tools",
+      "tags": ["API 调试", "Web/桌面端", "团队协作", "自托管"],
+      "platforms": ["Web", "Windows", "macOS", "Linux", "Docker", "CLI"],
+      "alternativeTo": ["Postman", "Insomnia", "Apifox"],
+      "urls": {
+        "repo": "https://github.com/hoppscotch/hoppscotch",
+        "download": "https://github.com/hoppscotch/hoppscotch/releases",
+        "docs": "https://docs.hoppscotch.io/",
+        "homepage": "https://hoppscotch.io"
+      },
+      "logo": "https://github.com/hoppscotch.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/hoppscotch/hoppscotch",
+      "license": "MIT",
+      "language": "TypeScript",
+      "latestVersion": "2025.2.0",
+      "stars": 69500,
+      "forks": 4750,
+      "updatedAt": "2026-12-08",
+      "createdAt": "2019-08-21",
+      "trending": {
+        "dailyStars": 60,
+        "weeklyStars": 410,
+        "monthlyStars": 1650,
+        "yearlyScore": 7100,
+        "dailyRank": 15,
+        "weeklyRank": 15,
+        "monthlyRank": 14
+      }
+    },
+    {
+      "id": "dbeaver",
+      "name": "DBeaver Community",
+      "repo": "dbeaver/dbeaver",
+      "tagline": "支持几乎所有主流关系型与大数据库的跨平台通用数据库客户端",
+      "description": "DBeaver 社区版是一款免费的通用数据库管理工具，通过 JDBC 驱动开箱支持 MySQL、PostgreSQL、SQLite、Oracle、SQL Server、ClickHouse 等上百种数据源。\n\n内置智能 SQL 编辑器、ER 实体关系图自动生成、数据可视化编辑及多种格式导入导出功能，是开发与数据分析人员的装机常备工具。",
+      "solves": [
+        "替代价格昂贵的商业数据库客户端 Navicat / DataGrip，免去破解版安全隐患",
+        "在一个统一软件内同时连接管理几十种不同数据库，无需安装多个专用端",
+        "自动生成表结构 ER 图并支持 CSV/JSON/SQL 批量数据迁移与对比"
+      ],
+      "category": "dev-tools",
+      "tags": ["数据库客户端", "SQL 编辑器", "ER 图", "跨平台"],
+      "platforms": ["Windows", "macOS", "Linux"],
+      "alternativeTo": ["Navicat", "DataGrip", "TablePlus"],
+      "urls": {
+        "repo": "https://github.com/dbeaver/dbeaver",
+        "download": "https://github.com/dbeaver/dbeaver/releases",
+        "docs": "https://dbeaver.com/docs/dbeaver/",
+        "homepage": "https://dbeaver.io"
+      },
+      "logo": "https://github.com/dbeaver.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/dbeaver/dbeaver",
+      "license": "Apache-2.0",
+      "language": "Java",
+      "latestVersion": "25.0.0",
+      "stars": 42500,
+      "forks": 3600,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2015-08-19",
+      "trending": {
+        "dailyStars": 40,
+        "weeklyStars": 280,
+        "monthlyStars": 1100,
+        "yearlyScore": 6200,
+        "dailyRank": 19,
+        "weeklyRank": 19,
+        "monthlyRank": 19
+      }
+    },
+    {
+      "id": "excalidraw",
+      "name": "Excalidraw",
+      "repo": "excalidraw/excalidraw",
+      "tagline": "极简手绘风格、开箱即用的开源虚拟白板与架构图绘制工具",
+      "description": "Excalidraw 以独特的手绘草图线条美学风靡技术与产品圈，打开浏览器即可直接绘图，无需注册账号。所有画布数据默认保存在浏览器本地并支持导出为 PNG/SVG/可编辑源文件。\n\n同时支持端到端加密的多人实时协作房间，内置海量架构图标库和 Mermaid 转流程图能力。",
+      "solves": [
+        "解决传统流程图工具排版刻板耗时的问题，几分钟即可画出美观易读的手绘草图",
+        "支持 Mermaid 文本一键生成可二次编辑的图形组件，大幅加速技术文档配图",
+        "支持端到端加密链接分享实时协作白板，并可轻松 Docker 私有化部署"
+      ],
+      "category": "design",
+      "tags": ["手绘白板", "架构图", "流程图", "实时协作"],
+      "platforms": ["Web", "Docker"],
+      "alternativeTo": ["Miro", "ProcessOn", "Lucidchart"],
+      "urls": {
+        "repo": "https://github.com/excalidraw/excalidraw",
+        "download": "https://github.com/excalidraw/excalidraw/releases",
+        "docs": "https://docs.excalidraw.com/",
+        "homepage": "https://excalidraw.com"
+      },
+      "logo": "https://github.com/excalidraw.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/excalidraw/excalidraw",
+      "license": "MIT",
+      "language": "TypeScript",
+      "latestVersion": "v0.18.0",
+      "stars": 95000,
+      "forks": 9400,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2020-01-01",
+      "trending": {
+        "dailyStars": 88,
+        "weeklyStars": 590,
+        "monthlyStars": 2350,
+        "yearlyScore": 7700,
+        "dailyRank": 11,
+        "weeklyRank": 12,
+        "monthlyRank": 12
+      }
+    },
+    {
+      "id": "penpot",
+      "name": "Penpot",
+      "repo": "penpot/penpot",
+      "tagline": "首个真正面向设计师与开发者的开源 Web 端 UI 原型设计协作平台",
+      "description": "Penpot 是一款基于开放 Web 标准（原生 SVG、CSS Grid/Flexbox 布局）构建的设计与原型工具，支持组件库、设计令牌（Design Tokens）及团队实时多人协作。\n\n企业可以将其完全自托管在内网服务器中，设计稿直接输出标准的 HTML/CSS 布局代码，打通设计与前端开发的协作最后一公里。",
+      "solves": [
+        "打破 Figma 对设计资产的云端锁定，支持完全私有化部署保障企业核心视觉稿安全",
+        "原生采用 CSS Flex/Grid 思维构建画板布局，前端工程师可以直接复用生成的代码规范",
+        "免去大型设计团队每年高昂的按席位授权费用，永久开源免费协作"
+      ],
+      "category": "design",
+      "tags": ["UI 设计", "原型协作", "Figma 平替", "自托管"],
+      "platforms": ["Web", "Docker", "Linux"],
+      "alternativeTo": ["Figma", "Sketch", "即时设计"],
+      "urls": {
+        "repo": "https://github.com/penpot/penpot",
+        "download": "https://github.com/penpot/penpot/releases",
+        "docs": "https://help.penpot.app/",
+        "homepage": "https://penpot.app"
+      },
+      "logo": "https://github.com/penpot.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/penpot/penpot",
+      "license": "MPL-2.0",
+      "language": "Clojure",
+      "latestVersion": "2.4.3",
+      "stars": 36500,
+      "forks": 1850,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2018-06-11",
+      "trending": {
+        "dailyStars": 55,
+        "weeklyStars": 380,
+        "monthlyStars": 1480,
+        "yearlyScore": 6900,
+        "dailyRank": 16,
+        "weeklyRank": 16,
+        "monthlyRank": 15
+      }
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "repo": "blender/blender",
+      "tagline": "集建模、雕刻、动画、渲染与视频剪辑于一体的免费专业 3D 创作套件",
+      "description": "Blender 是开源软件史上的里程碑作品，提供完整的 3D 创作全流程管线：多边形建模、物理流体模拟、Cycles 光线追踪渲染、Grease Pencil 2D 动画绘制以及非线性视频剪辑。\n\n如今已被全球独立创作者、游戏工作室与动画团队广泛采用于商业级影视与产品视觉创作。",
+      "solves": [
+        "替代动辄数万元年费的商业 3D 软件（Maya/3ds Max/C4D），个人与工作室零授权成本",
+        "单软件集成建模、材质、绑定、渲染与合成全流程，免去多软件倒腾文件损失",
+        "拥有海量免费教程与插件生态，配合 Eevee/Cycles 引擎即可在消费级显卡渲染大片"
+      ],
+      "category": "design",
+      "tags": ["3D 建模", "光线追踪渲染", "动画制作", "工业级开源"],
+      "platforms": ["Windows", "macOS", "Linux"],
+      "alternativeTo": ["Cinema 4D", "Autodesk Maya", "3ds Max"],
+      "urls": {
+        "repo": "https://github.com/blender/blender",
+        "download": "https://www.blender.org/download/",
+        "docs": "https://docs.blender.org/manual/zh-hans/latest/",
+        "homepage": "https://www.blender.org"
+      },
+      "logo": "https://github.com/blender.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/blender/blender",
+      "license": "GPL-3.0",
+      "language": "C++",
+      "latestVersion": "v4.3.2",
+      "stars": 14400,
+      "forks": 2400,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2014-08-05",
+      "trending": {
+        "dailyStars": 30,
+        "weeklyStars": 210,
+        "monthlyStars": 850,
+        "yearlyScore": 5800,
+        "dailyRank": 21,
+        "weeklyRank": 21,
+        "monthlyRank": 21
+      }
+    },
+    {
+      "id": "alist",
+      "name": "AList",
+      "repo": "AlistGo/alist",
+      "tagline": "支持挂载阿里云盘、百度网盘、夸克与 WebDAV 的多存储文件聚合列表程序",
+      "description": "AList 是一款使用 Go 语言编写的极轻量级文件列表与网盘聚合工具，支持将国内外数十种主流网盘、对象存储（S3/OSS）及本地磁盘统一挂载到一个简洁的网页端或 WebDAV 服务中。\n\n部署后不仅可以在浏览器直接在线播放网盘原画视频，还能通过 WebDAV 直接挂接 Infuse、Kodi、PotPlayer 打造私人流媒体中心。",
+      "solves": [
+        "解决多个网盘资源分散、需要安装多个臃肿官方客户端才能查看下载的问题",
+        "通过标准 WebDAV 协议将各大网盘变成电脑本地磁盘或电视播放器片源库",
+        "单文件二进制即可运行，内存占用极低，适合树莓派、软路由或低配 VPS"
+      ],
+      "category": "self-hosted",
+      "tags": ["网盘聚合", "WebDAV", "私有云", "影视挂载"],
+      "platforms": ["Windows", "macOS", "Linux", "Docker", "Web"],
+      "alternativeTo": ["CloudDrive2", "RaiDrive"],
+      "urls": {
+        "repo": "https://github.com/AlistGo/alist",
+        "download": "https://github.com/AlistGo/alist/releases",
+        "docs": "https://alist.nn.ci/zh/",
+        "homepage": "https://alist.nn.ci"
+      },
+      "logo": "https://github.com/AlistGo.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/AlistGo/alist",
+      "license": "AGPL-3.0",
+      "language": "Go",
+      "latestVersion": "v3.42.0",
+      "stars": 47200,
+      "forks": 6100,
+      "updatedAt": "2026-12-08",
+      "createdAt": "2021-01-13",
+      "trending": {
+        "dailyStars": 70,
+        "weeklyStars": 460,
+        "monthlyStars": 1820,
+        "yearlyScore": 7300,
+        "dailyRank": 13,
+        "weeklyRank": 13,
+        "monthlyRank": 16
+      }
+    },
+    {
+      "id": "vaultwarden",
+      "name": "Vaultwarden",
+      "repo": "dani-garcia/vaultwarden",
+      "tagline": "仅需极低内存即可自托管搭建的 Bitwarden 兼容密码库服务端",
+      "description": "Vaultwarden 是使用 Rust 重写的 Bitwarden 服务器非官方轻量级实现，100% 兼容官方各平台客户端与浏览器自动填充扩展。\n\n相比官方服务端动辄需要数 GB 内存的 SQL Server 依赖，Vaultwarden 单容器仅需几十 MB 内存并支持 SQLite，让个人和家庭能在低配服务器上免费享受全部付费版高级功能（如 TOTP 动态口令、家庭共享库）。",
+      "solves": [
+        "彻底消除把所有网站密码托管在第三方商业云服务器上的单点泄露担忧",
+        "免费解锁官方需付费的高级功能（内置 2FA 验证码生成器、组织密码共享与附件加密）",
+        "极低的资源占用，可在任意入门级 NAS、树莓派或百元 VPS 上稳定长年运行"
+      ],
+      "category": "self-hosted",
+      "tags": ["密码管理服务端", "Rust", "低内存", "自托管"],
+      "platforms": ["Docker", "Linux", "Web"],
+      "alternativeTo": ["1Password Server", "Bitwarden Official Server", "LastPass"],
+      "urls": {
+        "repo": "https://github.com/dani-garcia/vaultwarden",
+        "download": "https://github.com/dani-garcia/vaultwarden/releases",
+        "docs": "https://github.com/dani-garcia/vaultwarden/wiki",
+        "homepage": "https://github.com/dani-garcia/vaultwarden"
+      },
+      "logo": "https://github.com/dani-garcia.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/dani-garcia/vaultwarden",
+      "license": "GPL-3.0",
+      "language": "Rust",
+      "latestVersion": "1.33.2",
+      "stars": 42800,
+      "forks": 2050,
+      "updatedAt": "2026-12-07",
+      "createdAt": "2018-04-28",
+      "trending": {
+        "dailyStars": 50,
+        "weeklyStars": 340,
+        "monthlyStars": 1360,
+        "yearlyScore": 6700,
+        "dailyRank": 17,
+        "weeklyRank": 17,
+        "monthlyRank": 18
+      }
+    },
+    {
+      "id": "bitwarden-clients",
+      "name": "Bitwarden",
+      "repo": "bitwarden/clients",
+      "tagline": "经过独立安全审计的全平台开源密码管理器（支持浏览器自动填充与通行密钥）",
+      "description": "Bitwarden 是目前口碑最佳的开源端到端加密密码管理器，提供浏览器插件、桌面端、手机 App 及命令行工具。所有密码在离开你的设备前即通过 AES-256 与 PBKDF2/Argon2 算法完成本地加密。\n\n支持随机高强度密码生成、Passkey（通行密钥）管理、指纹/面容解锁，既可免费使用官方云同步，也能无缝切换对接自建 Vaultwarden 服务。",
+      "solves": [
+        "杜绝多个网站共用同一套简单密码导致的“撞库”盗号风险",
+        "跨电脑、手机与不同浏览器自动保存并安全填充账号密码，告别忘记密码重置烦恼",
+        "代码完全开源且定期接受第三方安全审计，无暗箱操作风险"
+      ],
+      "category": "security",
+      "tags": ["密码管理器", "端到端加密", "Passkey", "浏览器扩展"],
+      "platforms": ["Windows", "macOS", "Linux", "Web", "Android", "iOS", "CLI"],
+      "alternativeTo": ["1Password", "LastPass", "Enpass"],
+      "urls": {
+        "repo": "https://github.com/bitwarden/clients",
+        "download": "https://bitwarden.com/download/",
+        "docs": "https://bitwarden.com/help/",
+        "homepage": "https://bitwarden.com"
+      },
+      "logo": "https://github.com/bitwarden.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/bitwarden/clients",
+      "license": "GPL-3.0",
+      "language": "TypeScript",
+      "latestVersion": "2025.2.0",
+      "stars": 16200,
+      "forks": 2050,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2022-03-04",
+      "trending": {
+        "dailyStars": 28,
+        "weeklyStars": 195,
+        "monthlyStars": 780,
+        "yearlyScore": 5400,
+        "dailyRank": 20,
+        "weeklyRank": 20,
+        "monthlyRank": 20
+      }
+    },
+    {
+      "id": "keepassxc",
+      "name": "KeePassXC",
+      "repo": "keepassxc/keepassxc",
+      "tagline": "100% 纯本地离线存储的跨平台开源高安全密码库管理器",
+      "description": "KeePassXC 是专为隐私极客与安全要求极高人群打造的纯离线密码管理器，将所有凭据加密保存为单个本地 `.kdbx` 数据库文件，程序本身完全不具备联网传输能力。\n\n支持配合 YubiKey 等硬件安全密钥进行双重解锁，提供浏览器自动填充扩展、TOTP 验证码生成与 SSH 密钥代理集成。",
+      "solves": [
+        "适合绝对不信任任何云端密码服务器、坚持密码库文件完全离线保存在本地的用户",
+        "支持绑定物理硬件密钥（YubiKey）与密钥文件，即便主密码泄露也无法解密密码库",
+        "原生 C++ 构建启动飞快，且通用标准 kdbx 格式确保几十年后仍可读取"
+      ],
+      "category": "security",
+      "tags": ["离线密码库", "硬件密钥", "零联网", "高安全"],
+      "platforms": ["Windows", "macOS", "Linux", "CLI"],
+      "alternativeTo": ["1Password", "KeePass", "SafeInCloud"],
+      "urls": {
+        "repo": "https://github.com/keepassxc/keepassxc",
+        "download": "https://github.com/keepassxc/keepassxc/releases",
+        "docs": "https://keepassxc.org/docs/",
+        "homepage": "https://keepassxc.org"
+      },
+      "logo": "https://github.com/keepassxc.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/keepassxc/keepassxc",
+      "license": "GPL-3.0",
+      "language": "C++",
+      "latestVersion": "v2.7.9",
+      "stars": 22300,
+      "forks": 1650,
+      "updatedAt": "2026-12-06",
+      "createdAt": "2016-10-20",
+      "trending": {
+        "dailyStars": 22,
+        "weeklyStars": 150,
+        "monthlyStars": 610,
+        "yearlyScore": 4900,
+        "dailyRank": 23,
+        "weeklyRank": 23,
+        "monthlyRank": 23
+      }
+    },
+    {
+      "id": "veracrypt",
+      "name": "VeraCrypt",
+      "repo": "veracrypt/VeraCrypt",
+      "tagline": "基于 TrueCrypt 强化的军工级开源磁盘分区与 U 盘加密软件",
+      "description": "VeraCrypt 是经过多轮独立代码安全审计的磁盘加密软件，能够创建加密的虚拟磁盘文件（即插即用如真实硬盘），也可以对整个 U 盘、移动硬盘甚至 Windows 系统分区进行透明实时加密。\n\n独创的“隐藏加密卷（Hidden Volume）”机制，可在极端胁迫场景下提供可合理否认的隐私保护。",
+      "solves": [
+        "防止笔记本电脑或移动硬盘意外丢失后，内部敏感工作文档与个人隐私被直接读取",
+        "提供隐藏加密卷技术，在需要交出密码时展示表层普通文件从而保护核心加密数据",
+        "跨平台通用挂载，在 Windows 加密的移动硬盘可在 macOS 和 Linux 上无缝解密打开"
+      ],
+      "category": "security",
+      "tags": ["磁盘加密", "U盘加密", "隐私保护", "隐藏卷"],
+      "platforms": ["Windows", "macOS", "Linux", "CLI"],
+      "alternativeTo": ["BitLocker (跨平台平替)", "Cryptomator", "Folder Lock"],
+      "urls": {
+        "repo": "https://github.com/veracrypt/VeraCrypt",
+        "download": "https://github.com/veracrypt/VeraCrypt/releases",
+        "docs": "https://www.veracrypt.fr/en/Documentation.html",
+        "homepage": "https://www.veracrypt.fr"
+      },
+      "logo": "https://github.com/veracrypt.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/veracrypt/VeraCrypt",
+      "license": "Apache-2.0",
+      "language": "C++",
+      "latestVersion": "1.26.20",
+      "stars": 7600,
+      "forks": 980,
+      "updatedAt": "2026-11-30",
+      "createdAt": "2015-03-04",
+      "trending": {
+        "dailyStars": 10,
+        "weeklyStars": 68,
+        "monthlyStars": 250,
+        "yearlyScore": 3200,
+        "dailyRank": 27,
+        "weeklyRank": 27,
+        "monthlyRank": 27
+      }
+    },
+    {
+      "id": "frp",
+      "name": "frp",
+      "repo": "fatedier/frp",
+      "tagline": "专注于内网穿透的高性能反向代理工具，轻松从外网访问家庭 NAS 与本地服务",
+      "description": "frp（Fast Reverse Proxy）是一款使用 Go 语言开发的经典内网穿透工具，支持 TCP、UDP、HTTP、HTTPS 等多种协议转发。\n\n只要你有一台具备公网 IP 的云主机作为中转，就能安全稳定地把没有公网 IP 的家庭 NAS、开发机 Web 服务或 SSH 端口映射到公网域名或端口上访问。",
+      "solves": [
+        "解决家庭宽带或公司内网没有公网 IPv4 地址、无法在外面直接连接家里 NAS 的问题",
+        "代替高价且限流量的商业内网穿透服务（花生壳等），速率完全跑满自家服务器带宽",
+        "支持点对点（XTCP）P2P 直连模式与 TLS 传输加密，兼顾速度与安全"
+      ],
+      "category": "network",
+      "tags": ["内网穿透", "反向代理", "Go", "家庭服务器"],
+      "platforms": ["Windows", "macOS", "Linux", "Docker", "CLI"],
+      "alternativeTo": ["ngrok", "花生壳", "cpolar"],
+      "urls": {
+        "repo": "https://github.com/fatedier/frp",
+        "download": "https://github.com/fatedier/frp/releases",
+        "docs": "https://gofrp.org/zh-cn/docs/",
+        "homepage": "https://gofrp.org"
+      },
+      "logo": "https://github.com/fatedier.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/fatedier/frp",
+      "license": "Apache-2.0",
+      "language": "Go",
+      "latestVersion": "v0.61.1",
+      "stars": 91000,
+      "forks": 13800,
+      "updatedAt": "2026-12-08",
+      "createdAt": "2015-12-21",
+      "trending": {
+        "dailyStars": 35,
+        "weeklyStars": 240,
+        "monthlyStars": 960,
+        "yearlyScore": 6100,
+        "dailyRank": 24,
+        "weeklyRank": 24,
+        "monthlyRank": 24
+      }
+    },
+    {
+      "id": "clash-verge-rev",
+      "name": "Clash Verge Rev",
+      "repo": "clash-verge-rev/clash-verge-rev",
+      "tagline": "基于 Tauri 框架构建的轻量美观跨平台网络代理图形客户端",
+      "description": "Clash Verge Rev 是社区持续活跃维护的现代跨平台代理桌面端，采用 Rust + Tauri 技术栈大幅降低了内存与体积占用，并内置强大的脚本规则覆写（Merge/Script）和可视化网络测速界面。\n\n完整支持系统代理与虚拟网卡 TUN 模式，提供流畅流畅的暗黑模式与多语言界面。",
+      "solves": [
+        "解决传统 Electron 代理软件内存占用高、界面陈旧以及核心停止维护的困扰",
+        "支持可视化的规则分流配置与便携式配置备份同步，方便开发测试网络环境切换",
+        "支持 TUN 全局接管模式，让终端命令行、Docker 等不走系统代理的程序也能顺畅工作"
+      ],
+      "category": "network",
+      "tags": ["网络客户端", "Tauri", "Rust", "跨平台"],
+      "platforms": ["Windows", "macOS", "Linux"],
+      "alternativeTo": ["Clash for Windows", "ClashX Pro"],
+      "urls": {
+        "repo": "https://github.com/clash-verge-rev/clash-verge-rev",
+        "download": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
+        "docs": "https://clash-verge-rev.github.io/",
+        "homepage": "https://clash-verge-rev.github.io"
+      },
+      "logo": "https://github.com/clash-verge-rev.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/clash-verge-rev/clash-verge-rev",
+      "license": "GPL-3.0",
+      "language": "TypeScript",
+      "latestVersion": "v2.1.2",
+      "stars": 50800,
+      "forks": 3950,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2023-11-04",
+      "trending": {
+        "dailyStars": 18,
+        "weeklyStars": 120,
+        "monthlyStars": 480,
+        "yearlyScore": 4500,
+        "dailyRank": 25,
+        "weeklyRank": 25,
+        "monthlyRank": 25
+      }
+    }
+  ]
+}

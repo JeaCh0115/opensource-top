@@ -1,0 +1,30 @@
+name: PR 数据与构建门禁检查
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout 仓库
+        uses: actions/checkout@v4
+
+      - name: 配置 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: 安装依赖
+        run: npm ci
+
+      - name: 校验软件数据模型
+        run: npm run validate:data
+
+      - name: TypeScript 类型检查
+        run: npm run typecheck
+
+      - name: 测试静态构建
+        run: npm run build

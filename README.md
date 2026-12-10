@@ -1,0 +1,45 @@
+# 开源软件 TOP 榜 (Open-Source App Discovery)
+
+面向泛技术用户与效率追求者的**开源应用发现平台**，聚焦开箱即用、可直接安装或部署的优质开源软件（桌面应用、CLI 工具、自托管服务 Self-hosted 等）。
+
+## 核心特性
+
+- **五大客观榜单**：日榜（Daily）、周榜（Weekly）、月榜（Monthly）、年榜（Yearly）、总榜（All-Time），纯外部客观数据驱动（映射 GitHub Trending 与 GitHub Stars），防刷榜。
+- **结构化实用视角**：每款软件均呈现**功能介绍**、**能够解决用户哪些问题**、**可平替商业软件**、**支持平台**、**使用文档链接**、**开源地址**与**直达下载入口**。
+- **多维筛选与即时检索**：支持 9 大场景化分类、运行平台、开源协议过滤，以及基于 `Fuse.js` 的前端即时模糊搜索（快捷键 `/`）。
+- **无数据库极简静态架构**：基于 Next.js 静态导出（Static Export），支持明暗双主题（Light/Dark Mode）与独立 SEO 静态详情页，零服务器运维成本部署于 GitHub Pages。
+- **严格 PR 审核自动化工作流**：GitHub Actions 每日抓取 GitHub Trending 并调用 OpenAI 兼容大模型过滤非应用仓库、提炼中文信息，生成带变更表格的 Pull Request 供人工审核后上线。
+
+## 本地开发与校验
+
+```bash
+# 安装依赖
+npm install
+
+# 校验 data/software.json 数据格式与唯一性
+npm run validate:data
+
+# 本地启动开发服务器
+npm run dev
+
+# 执行静态构建（产物输出至 out/ 目录）
+npm run build
+```
+
+如需本地测试同步 GitHub 实时榜单（可选配置 `.env` 中的 `LLM_API_KEY`）：
+
+```bash
+npm run sync:data
+```
+
+## GitHub 仓库部署与自动化配置
+
+1. 在仓库 **Settings -> Pages -> Build and deployment -> Source** 中选择 **GitHub Actions**。
+2. 如需开启每日 AI 自动发现并提炼新候选软件，在 **Settings -> Secrets and variables -> Actions** 中配置：
+   - **Secrets**：`LLM_API_KEY`（支持 OpenAI / DeepSeek / Gemini 等兼容接口密钥）
+   - **Variables（可选）**：
+     - `LLM_BASE_URL`（默认 `https://api.openai.com/v1`）
+     - `LLM_MODEL`（默认 `gpt-4o-mini`）
+     - `MAX_NEW_CANDIDATES`（默认 `8`）
+     - `CUSTOM_BASE_PATH`（若绑定了自定义域名需部署在根路径，可设置为 `root`；其他子路径填如 `/opensource-top`）
+3. 每天自动生成的 PR 位于 `chore/daily-sync` 分支，确认审核无误后点击 **Merge pull request** 即可自动触发 GitHub Pages 重新部署。
