@@ -213,11 +213,11 @@ export function NicheBoard({ items, lastSyncedAt }: NicheBoardProps) {
 
       {/* 小众排序维度 Tabs */}
       <section className="space-y-4">
-        <div className="flex flex-col justify-between gap-3 lg:flex-row lg:items-center">
+        <div className="flex flex-col items-center justify-between gap-3 lg:flex-row">
           <div
             role="tablist"
             aria-label="小众榜排序维度"
-            className="inline-flex shrink-0 flex-wrap gap-1.5 rounded-2xl border border-border bg-muted/50 p-1.5 sm:flex-nowrap"
+            className="inline-flex max-w-full shrink-0 flex-wrap justify-center gap-1.5 rounded-2xl border border-border bg-muted/50 p-1.5 sm:flex-nowrap"
           >
             {NICHE_SORT_OPTIONS.map((opt) => {
               const isActive = sortBy === opt.id;
@@ -243,7 +243,7 @@ export function NicheBoard({ items, lastSyncedAt }: NicheBoardProps) {
             })}
           </div>
 
-          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted-foreground lg:flex-nowrap lg:whitespace-nowrap">
+          <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center text-xs text-muted-foreground lg:flex-nowrap lg:justify-end lg:whitespace-nowrap lg:text-right">
             <span>{activeSortMeta.subtitle}</span>
             <span className="text-border">|</span>
             <span className="tabular-nums" title="北京时间 (UTC+8)">
