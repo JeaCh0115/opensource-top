@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSyncedAt": "2026-12-10T03:46:34.321Z",
-    "totalCount": 34,
+    "lastSyncedAt": "2026-12-10T05:23:08.993Z",
+    "totalCount": 45,
     "sources": [
       "GitHub Trending (Daily/Weekly/Monthly)",
       "GitHub REST API",
@@ -49,7 +49,7 @@
       "license": "MIT",
       "language": "Go",
       "latestVersion": "v0.40.21",
-      "stars": 189775,
+      "stars": 189780,
       "forks": 19497,
       "updatedAt": "2026-12-10",
       "createdAt": "2023-06-26",
@@ -212,8 +212,8 @@
       "license": "AGPL-3.0",
       "language": "Rust",
       "latestVersion": "1.5.5",
-      "stars": 134315,
-      "forks": 22028,
+      "stars": 134327,
+      "forks": 22031,
       "updatedAt": "2026-12-10",
       "createdAt": "2020-09-28",
       "trending": {
@@ -267,8 +267,8 @@
       "license": "Apache-2.0",
       "language": "Dart",
       "latestVersion": "v1.19.0",
-      "stars": 103084,
-      "forks": 6009,
+      "stars": 103093,
+      "forks": 6010,
       "updatedAt": "2026-12-10",
       "createdAt": "2022-12-16",
       "trending": {
@@ -322,9 +322,9 @@
       "license": "AGPL-3.0",
       "language": "TypeScript",
       "latestVersion": "v3.4.2",
-      "stars": 121195,
-      "forks": 7819,
-      "updatedAt": "2026-12-09",
+      "stars": 121198,
+      "forks": 7821,
+      "updatedAt": "2026-12-10",
       "createdAt": "2022-02-03",
       "trending": {
         "dailyStars": 220,
@@ -377,7 +377,7 @@
       "license": "MIT",
       "language": "TypeScript",
       "latestVersion": "v0.27.4",
-      "stars": 82693,
+      "stars": 82697,
       "forks": 6103,
       "updatedAt": "2026-12-10",
       "createdAt": "2022-07-31",
@@ -541,8 +541,8 @@
       "license": "GPL-2.0",
       "language": "C",
       "latestVersion": "33.0.3",
-      "stars": 80714,
-      "forks": 11547,
+      "stars": 80717,
+      "forks": 11548,
       "updatedAt": "2026-12-10",
       "createdAt": "2013-10-01",
       "trending": {
@@ -595,8 +595,8 @@
       "license": "Unlicense",
       "language": "Python",
       "latestVersion": "2026.12.06",
-      "stars": 214280,
-      "forks": 19071,
+      "stars": 214299,
+      "forks": 19072,
       "updatedAt": "2026-12-09",
       "createdAt": "2020-10-26",
       "trending": {
@@ -649,8 +649,8 @@
       "license": "GPL-2.0",
       "language": "C",
       "latestVersion": "1.11.2",
-      "stars": 25311,
-      "forks": 1780,
+      "stars": 25313,
+      "forks": 1781,
       "updatedAt": "2026-12-09",
       "createdAt": "2015-08-22",
       "trending": {
@@ -700,7 +700,7 @@
       "license": "MIT",
       "language": "C",
       "latestVersion": "v0.102.3290",
-      "stars": 142017,
+      "stars": 142020,
       "forks": 8797,
       "updatedAt": "2026-12-10",
       "createdAt": "2019-05-01",
@@ -752,7 +752,7 @@
       "license": "GPL-3.0",
       "language": "Python",
       "latestVersion": "v6.0.6",
-      "stars": 7732,
+      "stars": 7735,
       "forks": 495,
       "updatedAt": "2026-12-09",
       "createdAt": "2014-03-10",
@@ -805,8 +805,8 @@
       "license": "GPL-3.0",
       "language": "Rust",
       "latestVersion": "v1.32.0",
-      "stars": 96623,
-      "forks": 12080,
+      "stars": 96625,
+      "forks": 12077,
       "updatedAt": "2026-12-10",
       "createdAt": "2021-02-20",
       "trending": {
@@ -861,7 +861,7 @@
       "license": "MIT",
       "language": "TypeScript",
       "latestVersion": "2026.11.1",
-      "stars": 81082,
+      "stars": 81086,
       "forks": 6302,
       "updatedAt": "2026-11-30",
       "createdAt": "2019-08-21",
@@ -914,7 +914,7 @@
       "license": "Apache-2.0",
       "language": "Java",
       "latestVersion": "26.3.0",
-      "stars": 52662,
+      "stars": 52663,
       "forks": 4486,
       "updatedAt": "2026-12-09",
       "createdAt": "2015-10-21",
@@ -966,7 +966,7 @@
       "license": "MIT",
       "language": "TypeScript",
       "latestVersion": "v0.18.1",
-      "stars": 137178,
+      "stars": 137179,
       "forks": 16548,
       "updatedAt": "2026-12-09",
       "createdAt": "2020-01-02",
@@ -1019,8 +1019,8 @@
       "license": "MPL-2.0",
       "language": "Clojure",
       "latestVersion": "2.20.0",
-      "stars": 63344,
-      "forks": 4551,
+      "stars": 63348,
+      "forks": 4552,
       "updatedAt": "2026-12-09",
       "createdAt": "2015-12-29",
       "trending": {
@@ -1072,7 +1072,7 @@
       "license": "GPL-3.0",
       "language": "C++",
       "latestVersion": "v4.3.2",
-      "stars": 23313,
+      "stars": 23319,
       "forks": 3834,
       "updatedAt": "2026-12-10",
       "createdAt": "2019-10-09",
@@ -1126,7 +1126,7 @@
       "license": "AGPL-3.0",
       "language": "Go",
       "latestVersion": "v3.66.0",
-      "stars": 50539,
+      "stars": 50540,
       "forks": 7874,
       "updatedAt": "2026-12-02",
       "createdAt": "2020-12-23",
@@ -1179,7 +1179,7 @@
       "license": "AGPL-3.0",
       "language": "Rust",
       "latestVersion": "1.37.5",
-      "stars": 72363,
+      "stars": 72365,
       "forks": 3638,
       "updatedAt": "2026-12-09",
       "createdAt": "2018-02-17",
@@ -1237,7 +1237,7 @@
       "language": "TypeScript",
       "latestVersion": "web-v2026.11.2",
       "stars": 14417,
-      "forks": 2302,
+      "forks": 2303,
       "updatedAt": "2026-12-10",
       "createdAt": "2016-03-09",
       "trending": {
@@ -1399,8 +1399,8 @@
       "license": "Apache-2.0",
       "language": "Go",
       "latestVersion": "v0.72.0",
-      "stars": 111137,
-      "forks": 15362,
+      "stars": 111138,
+      "forks": 15361,
       "updatedAt": "2026-12-09",
       "createdAt": "2015-12-21",
       "trending": {
@@ -1451,9 +1451,9 @@
       "license": "GPL-3.0",
       "language": "TypeScript",
       "latestVersion": "v2.5.10",
-      "stars": 163468,
+      "stars": 163477,
       "forks": 11738,
-      "updatedAt": "2026-12-09",
+      "updatedAt": "2026-12-10",
       "createdAt": "2023-11-21",
       "trending": {
         "dailyStars": 18,
@@ -1508,15 +1508,15 @@
       "license": "Apache-2.0",
       "language": "Rust",
       "latestVersion": "@magnitudedev/cli@0.3.24",
-      "stars": 15054,
-      "forks": 1265,
+      "stars": 15151,
+      "forks": 1269,
       "updatedAt": "2026-12-10",
       "createdAt": "2026-06-12",
       "trending": {
         "dailyStars": 1598,
         "weeklyStars": 4609,
         "monthlyStars": 0,
-        "yearlyScore": 7269,
+        "yearlyScore": 7274,
         "dailyRank": 1,
         "weeklyRank": 3,
         "monthlyRank": null
@@ -1563,15 +1563,15 @@
       "license": "Apache-2.0",
       "language": "Python",
       "latestVersion": "v2.2.2",
-      "stars": 10070,
-      "forks": 1900,
+      "stars": 10125,
+      "forks": 1908,
       "updatedAt": "2026-12-09",
       "createdAt": "2025-06-06",
       "trending": {
         "dailyStars": 601,
         "weeklyStars": 0,
         "monthlyStars": 0,
-        "yearlyScore": 5524,
+        "yearlyScore": 5527,
         "dailyRank": 2,
         "weeklyRank": null,
         "monthlyRank": null
@@ -1619,15 +1619,15 @@
       "license": "Apache-2.0",
       "language": "Python",
       "latestVersion": "v0.1.931-beta",
-      "stars": 82935,
-      "forks": 7977,
+      "stars": 82957,
+      "forks": 7979,
       "updatedAt": "2026-12-10",
       "createdAt": "2023-11-29",
       "trending": {
         "dailyStars": 344,
         "weeklyStars": 0,
         "monthlyStars": 0,
-        "yearlyScore": 5902,
+        "yearlyScore": 5903,
         "dailyRank": 3,
         "weeklyRank": null,
         "monthlyRank": null
@@ -1676,7 +1676,7 @@
       "license": "MIT",
       "language": "TypeScript",
       "latestVersion": "v3.85.5",
-      "stars": 83862,
+      "stars": 83886,
       "forks": 9890,
       "updatedAt": "2026-12-10",
       "createdAt": "2025-06-02",
@@ -1728,8 +1728,8 @@
       "license": "Open Source",
       "language": "JavaScript",
       "latestVersion": "v2.2.11",
-      "stars": 35465,
-      "forks": 2445,
+      "stars": 35491,
+      "forks": 2446,
       "updatedAt": "2026-12-10",
       "createdAt": "2026-02-23",
       "trending": {
@@ -1783,15 +1783,15 @@
       "license": "AGPL-3.0",
       "language": "TypeScript",
       "latestVersion": "v3.1.6",
-      "stars": 6477,
-      "forks": 959,
+      "stars": 6543,
+      "forks": 963,
       "updatedAt": "2026-12-09",
       "createdAt": "2026-03-24",
       "trending": {
         "dailyStars": 504,
         "weeklyStars": 0,
         "monthlyStars": 0,
-        "yearlyScore": 6632,
+        "yearlyScore": 6639,
         "dailyRank": 7,
         "weeklyRank": null,
         "monthlyRank": null
@@ -1839,17 +1839,585 @@
       "license": "Apache-2.0",
       "language": "Python",
       "latestVersion": "v4.12.1",
-      "stars": 20754,
-      "forks": 1951,
+      "stars": 20815,
+      "forks": 1957,
       "updatedAt": "2026-12-10",
       "createdAt": "2022-12-07",
       "trending": {
         "dailyStars": 265,
         "weeklyStars": 0,
         "monthlyStars": 0,
-        "yearlyScore": 5181,
+        "yearlyScore": 5182,
         "dailyRank": 8,
         "weeklyRank": null,
+        "monthlyRank": null
+      }
+    },
+    {
+      "id": "hindsight",
+      "name": "Hindsight",
+      "repo": "hindsightai/hindsight",
+      "tagline": "能持续学习的 AI 智能体长期记忆系统，支持自托管部署与 MCP 接入",
+      "description": "Hindsight 是一款开源的 AI 智能体（Agent）长期记忆系统，致力于让 AI 不仅能回忆历史对话，还能随着交互不断学习与演进。相比传统的 RAG 检索增强和知识图谱方案，Hindsight 通过 Retain、Recall、Reflect 核心机制与观察/心智模型，在 LongMemEval 等长程记忆基准测试中表现出色。\n\n支持一键启动本地或生产级自托管服务端，并提供免服务端的 Python 嵌入式运行模式。用户既可以通过极简的 LLM 封装快速增强现有 AI 应用，也能借助内置的 MCP Server 将长期记忆能力直接接入各类 AI 编程助手与效率工具中。",
+      "solves": [
+        "AI 助手与智能体缺乏跨会话长期记忆，难以随时间积累用户偏好与经验",
+        "传统 RAG 和知识图谱在复杂长程记忆任务中检索准确度与推理深度不足",
+        "AI 编程助手等工具需要在不同会话间共享持久化的上下文与决策模型"
+      ],
+      "category": "ai",
+      "tags": [
+        "AI 记忆",
+        "MCP",
+        "智能体"
+      ],
+      "platforms": [
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "alternativeTo": [
+        "Mem0",
+        "Zep"
+      ],
+      "urls": {
+        "repo": "https://github.com/hindsightai/hindsight",
+        "download": "https://github.com/hindsightai/hindsight/releases",
+        "docs": "https://hindsight.ai/oss",
+        "homepage": "https://hindsight.ai/oss"
+      },
+      "logo": "https://github.com/hindsightai.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/hindsightai/hindsight",
+      "license": "MIT",
+      "language": "Python",
+      "latestVersion": "v1.3.1",
+      "stars": 68610,
+      "forks": 8240,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2025-10-30",
+      "trending": {
+        "dailyStars": 1573,
+        "weeklyStars": 0,
+        "monthlyStars": 0,
+        "yearlyScore": 6674,
+        "dailyRank": 4,
+        "weeklyRank": null,
+        "monthlyRank": null
+      }
+    },
+    {
+      "id": "rancher",
+      "name": "Rancher",
+      "repo": "rancher/rancher",
+      "tagline": "开箱即用的开源多集群 Kubernetes 容器管理平台",
+      "description": "Rancher 是一款专为生产环境打造的开源容器管理平台，提供直观的 Web 控制台。它支持通过 Docker 快速部署，帮助用户轻松在本地服务器、公有云或边缘节点上创建、导入和运维 Kubernetes 集群。\n\n借助集中化的权限控制、监控告警以及内置应用目录，Rancher 能够将复杂的容器集群管理化繁为简，助力 DevOps 与运维团队高效实现多集群的统一治理与自动化运维。",
+      "solves": [
+        "多云与本地混合环境下多个 Kubernetes 集群分散管理难的问题",
+        "原生 Kubernetes 命令行操作门槛高、缺乏直观可视化管理界面的痛点",
+        "企业级容器环境中统一身份认证、权限分配及安全策略落地的难题"
+      ],
+      "category": "dev-tools",
+      "tags": [
+        "Kubernetes",
+        "容器管理",
+        "DevOps"
+      ],
+      "platforms": [
+        "Docker",
+        "Linux",
+        "Web"
+      ],
+      "alternativeTo": [
+        "Red Hat OpenShift",
+        "VMware Tanzu"
+      ],
+      "urls": {
+        "repo": "https://github.com/rancher/rancher",
+        "download": "https://github.com/rancher/rancher/releases",
+        "docs": "https://ranchermanager.docs.rancher.com/",
+        "homepage": "http://rancher.com"
+      },
+      "logo": "https://github.com/rancher.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/rancher/rancher",
+      "license": "Apache-2.0",
+      "language": "Go",
+      "latestVersion": "v2.16.0",
+      "stars": 26403,
+      "forks": 3279,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2014-11-07",
+      "trending": {
+        "dailyStars": 169,
+        "weeklyStars": 0,
+        "monthlyStars": 0,
+        "yearlyScore": 5306,
+        "dailyRank": 10,
+        "weeklyRank": null,
+        "monthlyRank": null
+      }
+    },
+    {
+      "id": "elasticsearch",
+      "name": "Elasticsearch",
+      "repo": "elastic/elasticsearch",
+      "tagline": "开源分布式全文搜索、数据分析与向量检索引擎",
+      "description": "Elasticsearch 是一款高可扩展的分布式搜索与分析引擎，同时也是高性能的数据存储和向量数据库。作为 Elastic Stack 的核心组件，它能够针对海量数据提供近实时的检索与聚合分析能力，在速度与相关性上均针对生产级负载进行了深度优化。\n\n无论是构建全站全文搜索、处理大规模系统日志与性能监控指标（APM），还是为生成式 AI 应用提供向量检索与检索增强生成（RAG）支持，Elasticsearch 都能稳定胜任。用户可以通过官方提供的脚本在本地使用 Docker 一键启动服务，或直接下载安装包进行自托管部署。",
+      "solves": [
+        "解决海量数据下实时全文检索响应慢、匹配精度不足的难题",
+        "统一收集与实时分析分散的系统日志、指标及应用性能监控数据",
+        "为 AI 应用提供开箱即用的向量数据库与 RAG 检索基础设施"
+      ],
+      "category": "dev-tools",
+      "tags": [
+        "搜索引擎",
+        "向量数据库",
+        "日志分析"
+      ],
+      "platforms": [
+        "Linux",
+        "macOS",
+        "Windows",
+        "Docker"
+      ],
+      "alternativeTo": [
+        "Splunk",
+        "Algolia",
+        "Pinecone"
+      ],
+      "urls": {
+        "repo": "https://github.com/elastic/elasticsearch",
+        "download": "https://www.elastic.co/downloads/elasticsearch",
+        "docs": "https://www.elastic.co/products/elasticsearch",
+        "homepage": "https://www.elastic.co/products/elasticsearch"
+      },
+      "logo": "https://github.com/elastic.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/elastic/elasticsearch",
+      "license": "Open Source",
+      "language": "Java",
+      "latestVersion": "v9.6.0",
+      "stars": 79267,
+      "forks": 26188,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2010-02-08",
+      "trending": {
+        "dailyStars": 202,
+        "weeklyStars": 0,
+        "monthlyStars": 0,
+        "yearlyScore": 5879,
+        "dailyRank": 12,
+        "weeklyRank": null,
+        "monthlyRank": null
+      }
+    },
+    {
+      "id": "basalt",
+      "name": "Basalt",
+      "repo": "jesdga95/basalt",
+      "tagline": "专为 NVIDIA Blackwell 优化的本地大模型推理引擎，支持内存卸载与网页交互。",
+      "description": "Basalt 是一款面向本地部署的高性能大语言模型推理引擎，针对 NVIDIA Blackwell 架构显卡（包括桌面端、DGX Spark 与 RTX Spark 平台）进行了深度底层优化。它支持 Qwen、DeepSeek、Gemma、GLM 等多款主流开源模型，并支持将显存无法容纳的混合专家（MoE）模型权重智能分配至系统内存中运行，同时支持多卡协同推理。\n\n该软件提供开箱即用的预编译程序与内置网页对话界面（Web UI），用户无需编写代码即可在本地流畅体验流式对话。此外，Basalt 原生兼容标准的 OpenAI 和 Anthropic API 接口协议，方便用户无缝接入各类第三方 AI 客户端或本地工作流，兼顾数据隐私与极致的本地硬件性能。",
+      "solves": [
+        "解决单卡显存容量有限、难以在本地流畅运行大型混合专家（MoE）模型的痛点",
+        "提供开箱即用的网页界面及 OpenAI / Anthropic 兼容接口，轻松对接各类本地 AI 应用",
+        "针对最新 NVIDIA Blackwell 硬件架构深度优化，充分释放本地计算性能"
+      ],
+      "category": "ai",
+      "tags": [
+        "本地大模型",
+        "推理引擎",
+        "OpenAI兼容"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "CLI",
+        "Web",
+        "Docker"
+      ],
+      "alternativeTo": [
+        "LM Studio"
+      ],
+      "urls": {
+        "repo": "https://github.com/jesdga95/basalt",
+        "download": "https://github.com/jesdga95/basalt/releases",
+        "docs": "https://github.com/jesdga95/basalt#readme",
+        "homepage": "https://basalt.jgulfo.com"
+      },
+      "logo": "https://github.com/jesdga95.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/jesdga95/basalt",
+      "license": "MIT",
+      "language": "C++",
+      "latestVersion": "v0.7.2",
+      "stars": 5222,
+      "forks": 996,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2026-10-06",
+      "trending": {
+        "dailyStars": 0,
+        "weeklyStars": 2308,
+        "monthlyStars": 0,
+        "yearlyScore": 6469,
+        "dailyRank": null,
+        "weeklyRank": 4,
+        "monthlyRank": null
+      }
+    },
+    {
+      "id": "openworker",
+      "name": "OpenWorker",
+      "repo": "andrewyng/openworker",
+      "tagline": "本地运行的桌面端 AI 工作助手，支持连接常用工具与安全审批",
+      "description": "OpenWorker 是一款运行在本地电脑上的桌面端 AI 协同助手，能够协助处理日常研究调研、文档与报告撰写、代码审查以及跨工具任务执行。用户可以直接填入云端大模型 API 密钥，或连接本地 Ollama 模型驱动任务。\n\n该软件原生注重安全与可控性，命令支持在沙箱环境中运行，并允许用户精细设置 Agent 权限及人工审批节点。通过支持 MCP 协议以及集成 GitHub、Slack、邮件和日历等常用工具，你可以把繁琐的跨平台事务直接委托给它处理。",
+      "solves": [
+        "跨平台整理资料、撰写简报与审阅代码耗费大量人工精力",
+        "担心 AI 助手本地执行命令存在安全风险且缺乏人工审批机制",
+        "需要在工作流程中灵活切换云端大模型与本地 Ollama 私有模型"
+      ],
+      "category": "ai",
+      "tags": [
+        "AI 助手",
+        "桌面应用",
+        "工作流自动化"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "alternativeTo": [
+        "Microsoft Copilot",
+        "Claude Desktop"
+      ],
+      "urls": {
+        "repo": "https://github.com/andrewyng/openworker",
+        "download": "https://github.com/andrewyng/openworker#download",
+        "docs": "https://github.com/andrewyng/openworker#readme",
+        "homepage": "http://openworker.com"
+      },
+      "logo": "https://github.com/andrewyng.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/andrewyng/openworker",
+      "license": "MIT",
+      "language": "Python",
+      "latestVersion": "v0.3.1",
+      "stars": 22637,
+      "forks": 3331,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2026-07-20",
+      "trending": {
+        "dailyStars": 0,
+        "weeklyStars": 2660,
+        "monthlyStars": 0,
+        "yearlyScore": 7577,
+        "dailyRank": null,
+        "weeklyRank": 5,
+        "monthlyRank": null
+      }
+    },
+    {
+      "id": "strata",
+      "name": "Strata",
+      "repo": "Niko1221/Strata",
+      "tagline": "在消费级硬件上一键部署并本地运行大模型的桌面应用",
+      "description": "Strata 是一款免费开源的本地 AI 桌面应用与推理引擎，支持在 Windows、macOS 和 Linux 上一键安装使用。无需注册账号或依赖云端服务器，用户即可在个人电脑上直接运行强大的开源大模型，进行日常对话、代码辅助以及图像处理任务。\n\n该软件针对消费级硬件进行了深度适配，全面兼容 Intel、AMD、NVIDIA 显卡及 Apple 芯片设备，即便是 6GB 显存的普通显卡或 16GB 内存的 Mac 也能流畅运行大型模型。同时，它支持直接对接各类本地编程开发工具，并提供多种量化模型包供不同配置设备灵活选择。",
+      "solves": [
+        "突破高端算力限制，让普通消费级显卡和个人电脑也能流畅运行大模型",
+        "本地离线运行对话、编程与图像任务，无需账号且充分保护数据隐私",
+        "提供一键安装包与全硬件平台兼容，免去繁琐的环境配置与驱动调优"
+      ],
+      "category": "ai",
+      "tags": [
+        "本地大模型",
+        "AI桌面客户端",
+        "硬件加速"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "alternativeTo": [
+        "LM Studio",
+        "ChatGPT"
+      ],
+      "urls": {
+        "repo": "https://github.com/Niko1221/Strata",
+        "download": "https://github.com/Niko1221/Strata/releases/latest",
+        "docs": "https://github.com/Niko1221/Strata#readme"
+      },
+      "logo": "https://github.com/Niko1221.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/Niko1221/Strata",
+      "license": "MIT",
+      "language": "C++",
+      "latestVersion": "v0.2.29",
+      "stars": 59078,
+      "forks": 6827,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2026-09-24",
+      "trending": {
+        "dailyStars": 0,
+        "weeklyStars": 8593,
+        "monthlyStars": 0,
+        "yearlyScore": 8302,
+        "dailyRank": null,
+        "weeklyRank": 6,
+        "monthlyRank": null
+      }
+    },
+    {
+      "id": "orca",
+      "name": "Orca",
+      "repo": "stablyai/orca",
+      "tagline": "基于自有订阅的开源 AI 智能体 IDE，支持多端远程协作与并发编排",
+      "description": "Orca 是一款开源的智能体集成开发环境（Agent IDE），允许开发者直接使用自己已有的 AI 订阅或本地、远程计算资源（如 Claude Code、Codex、Grok 等）来运行和管理一群自动化编程机器人。你可以将大型开发任务交给主智能体，由它自动拆解工作并在各自独立的工作空间中启动多个子智能体并行执行，最后将测试通过的成果汇总给你。\n\n该软件同时提供桌面端、移动端及远程运行时支持，让你随时随地都能高效调度开发工作流。你可以直接通过 Slack、Linear、GitHub 或手机端向机器人下达修复 Bug 等指令，还能在可视化聊天界面与原生终端命令行之间无缝切换并保留完整上下文，随时接入审查进度或接管操作。",
+      "solves": [
+        "告别昂贵的额外代理服务订阅，直接复用现有的 Claude Code 或 Codex 账号驱动自动化任务",
+        "解决单线程 AI 编程效率低下的问题，支持多智能体在独立工作区并行拆解与处理复杂工程",
+        "打破电脑前办公的限制，支持通过手机端、Slack 或 GitHub 远程派发任务并随时审查 PR 结果"
+      ],
+      "category": "ai",
+      "tags": [
+        "AI编程",
+        "多智能体编排",
+        "Agent IDE"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android",
+        "iOS",
+        "CLI"
+      ],
+      "alternativeTo": [
+        "Devin",
+        "Cursor",
+        "Windsurf"
+      ],
+      "urls": {
+        "repo": "https://github.com/stablyai/orca",
+        "download": "https://orca.dev/download",
+        "docs": "https://github.com/stablyai/orca#readme",
+        "homepage": "https://orca.dev"
+      },
+      "logo": "https://github.com/stablyai.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/stablyai/orca",
+      "license": "MIT",
+      "language": "TypeScript",
+      "latestVersion": "v1.4.302",
+      "stars": 170211,
+      "forks": 10928,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2026-03-17",
+      "trending": {
+        "dailyStars": 0,
+        "weeklyStars": 17969,
+        "monthlyStars": 0,
+        "yearlyScore": 9102,
+        "dailyRank": null,
+        "weeklyRank": 7,
+        "monthlyRank": null
+      }
+    },
+    {
+      "id": "omlx",
+      "name": "oMLX",
+      "repo": "jundot/omlx",
+      "tagline": "专为 Apple Silicon 打造的本地大模型推理与菜单栏管理工具",
+      "description": "oMLX 是一款专为搭载 Apple Silicon 芯片的 Mac 设计的本地大语言模型（LLM）推理服务器，提供原生 macOS 菜单栏控制中心与 Web 管理面板。它内置连续批处理（Continuous Batching）与分层 KV 缓存机制，可将热上下文保留在内存中并将历史上下文持久化至 SSD，显著提升多轮对话与代码辅助场景下的响应效率。\n\n用户可通过官方 DMG 安装包一键部署并支持应用内自动更新，自由设置模型常驻内存、按需自动切换重型模型以及上下文长度限制。同时软件附带轻量级命令行工具与可选 MCP 协议支持，方便配合 Apple 快捷指令或 Claude Code 等工具打造高效可靠的本地 AI 工作流。",
+      "solves": [
+        "解决本地大模型在多轮对话与长上下文场景下重复计算慢、延迟高的问题",
+        "解决多模型内存常驻、按需自动换入换出与上下文限制缺乏直观控制的问题",
+        "满足 Mac 用户通过菜单栏和命令行低门槛运行本地模型并接入 AI 工具的需求"
+      ],
+      "category": "ai",
+      "tags": [
+        "本地大模型",
+        "Apple Silicon",
+        "LLM推理服务"
+      ],
+      "platforms": [
+        "macOS",
+        "CLI"
+      ],
+      "alternativeTo": [
+        "LM Studio"
+      ],
+      "urls": {
+        "repo": "https://github.com/jundot/omlx",
+        "download": "https://github.com/jundot/omlx/releases",
+        "docs": "https://omlx.ai",
+        "homepage": "https://omlx.ai"
+      },
+      "logo": "https://github.com/jundot.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/jundot/omlx",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "latestVersion": "v0.8.6rc1",
+      "stars": 25305,
+      "forks": 2620,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2026-02-13",
+      "trending": {
+        "dailyStars": 0,
+        "weeklyStars": 1097,
+        "monthlyStars": 0,
+        "yearlyScore": 7662,
+        "dailyRank": null,
+        "weeklyRank": 8,
+        "monthlyRank": null
+      }
+    },
+    {
+      "id": "bitcoin",
+      "name": "Bitcoin Core",
+      "repo": "bitcoin/bitcoin",
+      "tagline": "比特币官方参考实现与全节点客户端，集成了桌面钱包与完整区块验证功能。",
+      "description": "Bitcoin Core 是比特币网络的官方参考客户端，支持用户直接连接到比特币点对点（P2P）网络，自主下载并完整验证历史区块与交易记录。它提供了图形化桌面界面（GUI）以及命令行守护进程（bitcoind），既适合普通用户作为桌面钱包管理资产，也适合技术用户部署独立全节点。\n\n通过运行 Bitcoin Core，用户无需信任任何中心化服务器或第三方区块浏览器即可独立确认交易有效性，同时为整个比特币网络的去中心化与安全性提供支持。软件内置高安全性钱包模块，支持私钥管理、交易签名及硬件钱包协同工作。",
+      "solves": [
+        "无需依赖第三方服务即可独立验证比特币交易与区块真实性",
+        "提供自主掌控私钥的本地桌面钱包，降低资产托管风险",
+        "支持一键部署比特币全节点，增强个人隐私保护并支持网络共识"
+      ],
+      "category": "security",
+      "tags": [
+        "比特币",
+        "数字钱包",
+        "全节点"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "CLI"
+      ],
+      "alternativeTo": [
+        "Exodus",
+        "Coinbase Wallet"
+      ],
+      "urls": {
+        "repo": "https://github.com/bitcoin/bitcoin",
+        "download": "https://bitcoincore.org/en/download/",
+        "docs": "https://github.com/bitcoin/bitcoin/tree/master/doc",
+        "homepage": "https://bitcoincore.org/en/download"
+      },
+      "logo": "https://github.com/bitcoin.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/bitcoin/bitcoin",
+      "license": "MIT",
+      "language": "C++",
+      "latestVersion": "v32.1",
+      "stars": 92285,
+      "forks": 39871,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2010-12-19",
+      "trending": {
+        "dailyStars": 0,
+        "weeklyStars": 1541,
+        "monthlyStars": 0,
+        "yearlyScore": 5958,
+        "dailyRank": null,
+        "weeklyRank": 9,
+        "monthlyRank": null
+      }
+    },
+    {
+      "id": "wacrm",
+      "name": "wacrm",
+      "repo": "ArnasDon/wacrm",
+      "tagline": "可自托管的开源 WhatsApp CRM，集共享收件箱、销售漏斗与自动化于一体",
+      "description": "wacrm 是一款基于 MIT 协议开源、支持完全自托管的 WhatsApp 客户关系管理（CRM）系统。它基于 Next.js 与 Supabase 构建并直连官方 WhatsApp Business API，让你无需承担按席位计费的高昂商业 SaaS 订阅，即可将全部客户对话与业务数据安全掌握在自己的数据库中。\n\n开箱即提供多客服共享收件箱、看板式销售漏斗、联系人标签与 CSV 去重导入、支持变量替换的模板群发，以及可视化无代码自动化工作流。此外，它还内置了支持自带密钥（BYOK）的 AI 回复助手与专属知识库检索，既能一键生成回复草稿，也能在必要时无缝转接人工客服，适合跨境电商、出海团队与中小企业高效管理客户沟通。",
+      "solves": [
+        "摆脱商业 WhatsApp CRM 按席位和套餐分级的高额订阅费用",
+        "解决多客服共用单个 WhatsApp 官方账号时的协作分配与状态追踪难题",
+        "通过无代码自动化与自带密钥的 AI 知识库回复提升客服响应与转化效率"
+      ],
+      "category": "self-hosted",
+      "tags": [
+        "WhatsApp",
+        "CRM",
+        "自动化"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "alternativeTo": [
+        "Kommo",
+        "Trengo",
+        "respond.io",
+        "WATI"
+      ],
+      "urls": {
+        "repo": "https://github.com/ArnasDon/wacrm",
+        "download": "https://github.com/ArnasDon/wacrm",
+        "docs": "https://wacrm.tech/docs",
+        "homepage": "https://wacrm.tech"
+      },
+      "logo": "https://github.com/ArnasDon.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/ArnasDon/wacrm",
+      "license": "MIT",
+      "language": "TypeScript",
+      "latestVersion": "latest",
+      "stars": 4154,
+      "forks": 7767,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2026-04-16",
+      "trending": {
+        "dailyStars": 0,
+        "weeklyStars": 1118,
+        "monthlyStars": 0,
+        "yearlyScore": 6296,
+        "dailyRank": null,
+        "weeklyRank": 13,
+        "monthlyRank": null
+      }
+    },
+    {
+      "id": "archify",
+      "name": "Archify",
+      "repo": "tt-a1i/archify",
+      "tagline": "将想法、计划或代码库一键转化为交互式图表与单页可视化解读",
+      "description": "Archify 是一款面向 Claude Code、Codex、Cursor、OpenCode 和 GitHub Copilot 等 AI 编程与智能体工具的可安装技能插件。你只需向 AI 助手描述一个想法、问题、旅行计划或代码仓库，它就能自动生成可交互、可自定义的 HTML 可视化页面，帮助你更直观地理解、规划与分享复杂信息。\n\n该工具内置 10 种专业图表类型与 4 种风格的单页解答模板，不仅支持个人学习地图与方案规划，还提供系统架构诊断、1080p 故事演进视频演示以及 PR/MR 代码变更导览等深度功能，让技术评审与非技术沟通都更加高效清晰。",
+      "solves": [
+        "手工绘制架构图、流程图或信息图耗时费力且难以同步更新",
+        "复杂代码库架构和 PR/MR 变更难以向团队成员直观讲解",
+        "长篇纯文本规划或技术方案缺乏交互性，阅读和理解门槛高"
+      ],
+      "category": "ai",
+      "tags": [
+        "AI Agent 技能",
+        "交互式图表",
+        "架构可视化"
+      ],
+      "platforms": [
+        "CLI",
+        "Windows",
+        "macOS",
+        "Linux",
+        "Web"
+      ],
+      "alternativeTo": [
+        "Whimsical",
+        "Miro",
+        "Lucidchart"
+      ],
+      "urls": {
+        "repo": "https://github.com/tt-a1i/archify",
+        "download": "https://github.com/tt-a1i/archify/releases",
+        "docs": "https://archify.si/guide.html",
+        "homepage": "https://archify.si"
+      },
+      "logo": "https://github.com/tt-a1i.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/tt-a1i/archify",
+      "license": "Apache-2.0",
+      "language": "JavaScript",
+      "latestVersion": "v3.3.5",
+      "stars": 107015,
+      "forks": 7407,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2026-04-15",
+      "trending": {
+        "dailyStars": 0,
+        "weeklyStars": 4378,
+        "monthlyStars": 0,
+        "yearlyScore": 8751,
+        "dailyRank": null,
+        "weeklyRank": 14,
         "monthlyRank": null
       }
     }
