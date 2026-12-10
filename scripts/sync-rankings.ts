@@ -395,9 +395,13 @@ async function main() {
 
   console.log("2. 正在刷新已收录软件的 GitHub 元数据与榜单映射...");
   let updatedCount = 0;
+  const hoursSinceLastSync =
+    (Date.now() - new Date(catalog.meta.lastSyncedAt).getTime()) /
+    (1000 * 60 * 60);
 
   for (const item of catalog.items) {
     const key = item.repo.toLowerCase();
+    const prevStars = item.stars;
     const meta = await fetchRepoMeta(item.repo);
 
     if (meta) {
@@ -422,9 +426,47 @@ async function main() {
     item.trending.weeklyRank = w ? w.rank : null;
     item.trending.monthlyRank = m ? m.rank : null;
 
-    if (d) item.trending.dailyStars = d.periodStars;
-    if (w) item.trending.weeklyStars = w.periodStars;
-    if (m) item.trending.monthlyStars = m.periodStars;
+    if (d) {
+      item.trending.dailyStars = d.periodStars;
+    } else if (hoursSinceLastSync >= 12) {
+      item.trending.dailyStars =
+        hoursSinceLastSync <= 48 && meta
+          ? Math.max(0, meta.stargazers_count - prevStars)
+          : 0;
+    }
+
+    if (w) {
+      item.trending.weeklyStars = Math.max(
+        w.periodStars,
+        item.trending.dailyStars
+      );
+    } else if (hoursSinceLastSync >= 12) {
+      item.trending.weeklyStars = item.trending.dailyStars;
+    } else {
+      item.trending.weeklyStars = Math.max(
+        item.trending.weeklyStars,
+        item.trending.dailyStars
+      );
+    }
+
+    if (m) {
+      item.trending.monthlyStars = Math.max(
+        m.periodStars,
+        item.trending.weeklyStars,
+        item.trending.dailyStars
+      );
+    } else if (hoursSinceLastSync >= 12) {
+      item.trending.monthlyStars = Math.max(
+        item.trending.weeklyStars,
+        item.trending.dailyStars
+      );
+    } else {
+      item.trending.monthlyStars = Math.max(
+        item.trending.monthlyStars,
+        item.trending.weeklyStars,
+        item.trending.dailyStars
+      );
+    }
 
     item.trending.yearlyScore = computeYearlyScore(
       item.stars,
@@ -519,11 +561,19 @@ async function main() {
         createdAt: meta.created_at.slice(0, 10),
         trending: {
           dailyStars: d?.periodStars ?? 0,
-          weeklyStars: w?.periodStars ?? 0,
-          monthlyStars: m?.periodStars ?? 0,
+          weeklyStars: Math.max(w?.periodStars ?? 0, d?.periodStars ?? 0),
+          monthlyStars: Math.max(
+            m?.periodStars ?? 0,
+            w?.periodStars ?? 0,
+            d?.periodStars ?? 0
+          ),
           yearlyScore: computeYearlyScore(
             meta.stargazers_count,
-            m?.periodStars ?? 0,
+            Math.max(
+              m?.periodStars ?? 0,
+              w?.periodStars ?? 0,
+              d?.periodStars ?? 0
+            ),
             meta.created_at.slice(0, 10),
             meta.pushed_at.slice(0, 10)
           ),
@@ -585,10 +635,13 @@ async function main() {
 
   const top5Daily = [...catalog.items]
     .sort((a, b) => {
+      if (b.trending.dailyStars !== a.trending.dailyStars) {
+        return b.trending.dailyStars - a.trending.dailyStars;
+      }
       const ra = a.trending.dailyRank ?? Number.MAX_SAFE_INTEGER;
       const rb = b.trending.dailyRank ?? Number.MAX_SAFE_INTEGER;
       if (ra !== rb) return ra - rb;
-      return b.trending.dailyStars - a.trending.dailyStars;
+      return b.stars - a.stars;
     })
     .slice(0, 5);
 

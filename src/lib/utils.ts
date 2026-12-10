@@ -38,32 +38,32 @@ export function sortByPeriod(
   switch (period) {
     case "daily":
       return cloned.sort((a, b) => {
-        const rankA = a.trending.dailyRank ?? Number.MAX_SAFE_INTEGER;
-        const rankB = b.trending.dailyRank ?? Number.MAX_SAFE_INTEGER;
-        if (rankA !== rankB) return rankA - rankB;
         if (b.trending.dailyStars !== a.trending.dailyStars) {
           return b.trending.dailyStars - a.trending.dailyStars;
         }
+        const rankA = a.trending.dailyRank ?? Number.MAX_SAFE_INTEGER;
+        const rankB = b.trending.dailyRank ?? Number.MAX_SAFE_INTEGER;
+        if (rankA !== rankB) return rankA - rankB;
         return b.stars - a.stars;
       });
     case "weekly":
       return cloned.sort((a, b) => {
-        const rankA = a.trending.weeklyRank ?? Number.MAX_SAFE_INTEGER;
-        const rankB = b.trending.weeklyRank ?? Number.MAX_SAFE_INTEGER;
-        if (rankA !== rankB) return rankA - rankB;
         if (b.trending.weeklyStars !== a.trending.weeklyStars) {
           return b.trending.weeklyStars - a.trending.weeklyStars;
         }
+        const rankA = a.trending.weeklyRank ?? Number.MAX_SAFE_INTEGER;
+        const rankB = b.trending.weeklyRank ?? Number.MAX_SAFE_INTEGER;
+        if (rankA !== rankB) return rankA - rankB;
         return b.stars - a.stars;
       });
     case "monthly":
       return cloned.sort((a, b) => {
-        const rankA = a.trending.monthlyRank ?? Number.MAX_SAFE_INTEGER;
-        const rankB = b.trending.monthlyRank ?? Number.MAX_SAFE_INTEGER;
-        if (rankA !== rankB) return rankA - rankB;
         if (b.trending.monthlyStars !== a.trending.monthlyStars) {
           return b.trending.monthlyStars - a.trending.monthlyStars;
         }
+        const rankA = a.trending.monthlyRank ?? Number.MAX_SAFE_INTEGER;
+        const rankB = b.trending.monthlyRank ?? Number.MAX_SAFE_INTEGER;
+        if (rankA !== rankB) return rankA - rankB;
         return b.stars - a.stars;
       });
     case "yearly":
