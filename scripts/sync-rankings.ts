@@ -19,7 +19,19 @@ const LLM_BASE_URL = (
   process.env.LLM_BASE_URL || "https://api.openai.com/v1"
 ).replace(/\/+$/, "");
 const LLM_MODEL = process.env.LLM_MODEL || "gpt-4o-mini";
+const LLM_FALLBACK_MODEL =
+  process.env.LLM_FALLBACK_MODEL ||
+  (LLM_BASE_URL.includes("generativelanguage.googleapis.com") &&
+  LLM_MODEL !== "gemini-3.5-flash-lite"
+    ? "gemini-3.5-flash-lite"
+    : "");
 const MAX_NEW_CANDIDATES = Number(process.env.MAX_NEW_CANDIDATES || "8");
+
+const RETRYABLE_HTTP_STATUS = new Set([429, 500, 502, 503, 504]);
+
+function sleep(ms: number): Promise<void> {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
 
 interface TrendingEntry {
   repo: string;
@@ -197,7 +209,71 @@ interface LLMEnrichmentResult {
 }
 
 /**
- * 调用通用 OpenAI 兼容接口进行项目过滤与结构化中文提炼
+ * 向 OpenAI 兼容接口发送单模型请求，遇到 429/503 等临时错误自动指数退避重试
+ */
+async function callChatCompletionWithRetry(
+  repo: string,
+  model: string,
+  systemPrompt: string,
+  userPrompt: string,
+  maxAttempts = 3
+): Promise<{ content: string | null; retryableFailure: boolean }> {
+  for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    try {
+      const res = await fetch(`${LLM_BASE_URL}/chat/completions`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${LLM_API_KEY}`,
+        },
+        body: JSON.stringify({
+          model,
+          temperature: 0.2,
+          response_format: { type: "json_object" },
+          messages: [
+            { role: "system", content: systemPrompt },
+            { role: "user", content: userPrompt },
+          ],
+        }),
+      });
+
+      if (res.ok) {
+        const data = (await res.json()) as {
+          choices?: Array<{ message?: { content?: string } }>;
+        };
+        return {
+          content: data.choices?.[0]?.message?.content ?? null,
+          retryableFailure: false,
+        };
+      }
+
+      const errText = await res.text();
+      const isRetryable = RETRYABLE_HTTP_STATUS.has(res.status);
+      console.warn(
+        `LLM 请求失败 (${repo}, 模型=${model}, 第 ${attempt}/${maxAttempts} 次): HTTP ${res.status} - ${errText}`
+      );
+
+      if (!isRetryable) {
+        return { content: null, retryableFailure: res.status === 404 };
+      }
+    } catch (err) {
+      console.warn(
+        `LLM 网络异常 (${repo}, 模型=${model}, 第 ${attempt}/${maxAttempts} 次):`,
+        err
+      );
+    }
+
+    if (attempt < maxAttempts) {
+      const delayMs = 3000 * 2 ** (attempt - 1) + Math.floor(Math.random() * 1000);
+      await sleep(delayMs);
+    }
+  }
+
+  return { content: null, retryableFailure: true };
+}
+
+/**
+ * 调用通用 OpenAI 兼容接口进行项目过滤与结构化中文提炼（含重试与备用模型降级）
  */
 async function enrichWithLLM(
   repo: string,
@@ -237,37 +313,36 @@ Stars: ${meta.stargazers_count}
 README 摘要:
 ${readme || "无 README 内容"}`;
 
-  const res = await fetch(`${LLM_BASE_URL}/chat/completions`, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      Authorization: `Bearer ${LLM_API_KEY}`,
-    },
-    body: JSON.stringify({
-      model: LLM_MODEL,
-      temperature: 0.2,
-      response_format: { type: "json_object" },
-      messages: [
-        { role: "system", content: systemPrompt },
-        { role: "user", content: userPrompt },
-      ],
-    }),
-  });
+  let result = await callChatCompletionWithRetry(
+    repo,
+    LLM_MODEL,
+    systemPrompt,
+    userPrompt,
+    3
+  );
 
-  if (!res.ok) {
-    const errText = await res.text();
-    console.warn(`LLM 请求失败 (${repo}): HTTP ${res.status} - ${errText}`);
-    return null;
+  if (
+    !result.content &&
+    result.retryableFailure &&
+    LLM_FALLBACK_MODEL &&
+    LLM_FALLBACK_MODEL !== LLM_MODEL
+  ) {
+    console.log(
+      `主模型 (${LLM_MODEL}) 暂时不可用，尝试切换备用模型 (${LLM_FALLBACK_MODEL}) 处理 ${repo}...`
+    );
+    result = await callChatCompletionWithRetry(
+      repo,
+      LLM_FALLBACK_MODEL,
+      systemPrompt,
+      userPrompt,
+      2
+    );
   }
 
-  const data = (await res.json()) as {
-    choices?: Array<{ message?: { content?: string } }>;
-  };
-  const content = data.choices?.[0]?.message?.content;
-  if (!content) return null;
+  if (!result.content) return null;
 
   try {
-    return JSON.parse(content) as LLMEnrichmentResult;
+    return JSON.parse(result.content) as LLMEnrichmentResult;
   } catch {
     console.warn(`LLM 返回非合法 JSON (${repo})`);
     return null;
@@ -386,6 +461,7 @@ async function main() {
 
       const readme = await fetchRepoReadme(cand.repo);
       const aiRes = await enrichWithLLM(cand.repo, meta, readme);
+      await sleep(1500);
       if (!aiRes || !aiRes.isEndUserApp) {
         console.log(`跳过非终端应用候选: ${cand.repo}`);
         continue;

@@ -32,6 +32,7 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL || 'https://api.openai.com/v1' }}
           LLM_MODEL: ${{ vars.LLM_MODEL || 'gpt-4o-mini' }}
+          LLM_FALLBACK_MODEL: ${{ vars.LLM_FALLBACK_MODEL || '' }}
           MAX_NEW_CANDIDATES: ${{ vars.MAX_NEW_CANDIDATES || '8' }}
         run: npm run sync:data
 
