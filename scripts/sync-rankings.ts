@@ -19,18 +19,51 @@ const LLM_BASE_URL = (
   process.env.LLM_BASE_URL || "https://api.openai.com/v1"
 ).replace(/\/+$/, "");
 const LLM_MODEL = process.env.LLM_MODEL || "gpt-4o-mini";
-const LLM_FALLBACK_MODEL =
+const IS_GEMINI_ENDPOINT = LLM_BASE_URL.includes(
+  "generativelanguage.googleapis.com"
+);
+const LLM_MIN_INTERVAL_MS = Number(
+  process.env.LLM_MIN_INTERVAL_MS || (IS_GEMINI_ENDPOINT ? "13500" : "1500")
+);
+const RAW_FALLBACK_MODELS =
   process.env.LLM_FALLBACK_MODEL ||
-  (LLM_BASE_URL.includes("generativelanguage.googleapis.com") &&
-  LLM_MODEL !== "gemini-3.5-flash-lite"
-    ? "gemini-3.5-flash-lite"
+  (IS_GEMINI_ENDPOINT
+    ? "gemini-3.8-flash,gemini-3.5-flash-lite,gemini-4-hydrogen"
     : "");
+const MODEL_CHAIN = Array.from(
+  new Set(
+    [
+      LLM_MODEL,
+      ...RAW_FALLBACK_MODELS.split(",")
+        .map((m) => m.trim())
+        .filter(Boolean),
+    ].filter(Boolean)
+  )
+);
 const MAX_NEW_CANDIDATES = Number(process.env.MAX_NEW_CANDIDATES || "8");
 
 const RETRYABLE_HTTP_STATUS = new Set([429, 500, 502, 503, 504]);
+const lastRequestAtByModel = new Map<string, number>();
+const exhaustedModels = new Set<string>();
 
 function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+function isObviouslyNonApp(repo: string, description: string): boolean {
+  const haystack = `${repo} ${description}`.toLowerCase();
+  const nonAppPatterns = [
+    /\bawesome[-_\s]/,
+    /\broadmap\b/,
+    /\bcheatsheet\b/,
+    /\binterview\b/,
+    /\btutorials?\b/,
+    /\bstudy[-_\s]plan\b/,
+    /\bsystem[-_\s]design\b/,
+    /\bpublic[-_\s]apis\b/,
+    /\bfree[-_\s]programming[-_\s]books\b/,
+  ];
+  return nonAppPatterns.some((re) => re.test(haystack));
 }
 
 interface TrendingEntry {
@@ -209,16 +242,37 @@ interface LLMEnrichmentResult {
 }
 
 /**
- * 向 OpenAI 兼容接口发送单模型请求，遇到 429/503 等临时错误自动指数退避重试
+ * 按模型维度限速，确保同一模型的连续请求严格低于 RPM 上限（如 Gemini 5 RPM）
+ */
+async function waitForModelRateLimit(model: string): Promise<void> {
+  const lastAt = lastRequestAtByModel.get(model) ?? 0;
+  const elapsed = Date.now() - lastAt;
+  if (elapsed < LLM_MIN_INTERVAL_MS) {
+    const waitMs = LLM_MIN_INTERVAL_MS - elapsed;
+    await sleep(waitMs);
+  }
+  lastRequestAtByModel.set(model, Date.now());
+}
+
+/**
+ * 向 OpenAI 兼容接口发送单模型请求，遇到 429/503 等临时错误按限速策略退避重试
  */
 async function callChatCompletionWithRetry(
   repo: string,
   model: string,
   systemPrompt: string,
   userPrompt: string,
-  maxAttempts = 3
-): Promise<{ content: string | null; retryableFailure: boolean }> {
+  maxAttempts = 2
+): Promise<{
+  content: string | null;
+  retryableFailure: boolean;
+  rateLimited: boolean;
+}> {
+  let sawRateLimit = false;
+
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
+    await waitForModelRateLimit(model);
+
     try {
       const res = await fetch(`${LLM_BASE_URL}/chat/completions`, {
         method: "POST",
@@ -244,36 +298,47 @@ async function callChatCompletionWithRetry(
         return {
           content: data.choices?.[0]?.message?.content ?? null,
           retryableFailure: false,
+          rateLimited: false,
         };
       }
 
       const errText = await res.text();
       const isRetryable = RETRYABLE_HTTP_STATUS.has(res.status);
+      if (res.status === 429) sawRateLimit = true;
+
       console.warn(
         `LLM 请求失败 (${repo}, 模型=${model}, 第 ${attempt}/${maxAttempts} 次): HTTP ${res.status} - ${errText}`
       );
 
       if (!isRetryable) {
-        return { content: null, retryableFailure: res.status === 404 };
+        return {
+          content: null,
+          retryableFailure: res.status === 404,
+          rateLimited: false,
+        };
+      }
+
+      if (attempt < maxAttempts) {
+        // 429 至少等待 15 秒跨过 RPM 窗口；503 等临时拥堵等待 5 秒
+        const baseDelay = res.status === 429 ? 15000 : 5000;
+        await sleep(baseDelay + Math.floor(Math.random() * 1500));
       }
     } catch (err) {
       console.warn(
         `LLM 网络异常 (${repo}, 模型=${model}, 第 ${attempt}/${maxAttempts} 次):`,
         err
       );
-    }
-
-    if (attempt < maxAttempts) {
-      const delayMs = 3000 * 2 ** (attempt - 1) + Math.floor(Math.random() * 1000);
-      await sleep(delayMs);
+      if (attempt < maxAttempts) {
+        await sleep(4000);
+      }
     }
   }
 
-  return { content: null, retryableFailure: true };
+  return { content: null, retryableFailure: true, rateLimited: sawRateLimit };
 }
 
 /**
- * 调用通用 OpenAI 兼容接口进行项目过滤与结构化中文提炼（含重试与备用模型降级）
+ * 调用通用 OpenAI 兼容接口进行项目过滤与结构化中文提炼（按模型独立限速 + 多模型降级链）
  */
 async function enrichWithLLM(
   repo: string,
@@ -313,36 +378,38 @@ Stars: ${meta.stargazers_count}
 README 摘要:
 ${readme || "无 README 内容"}`;
 
-  let result = await callChatCompletionWithRetry(
-    repo,
-    LLM_MODEL,
-    systemPrompt,
-    userPrompt,
-    3
-  );
+  let finalContent: string | null = null;
 
-  if (
-    !result.content &&
-    result.retryableFailure &&
-    LLM_FALLBACK_MODEL &&
-    LLM_FALLBACK_MODEL !== LLM_MODEL
-  ) {
-    console.log(
-      `主模型 (${LLM_MODEL}) 暂时不可用，尝试切换备用模型 (${LLM_FALLBACK_MODEL}) 处理 ${repo}...`
-    );
-    result = await callChatCompletionWithRetry(
+  for (const model of MODEL_CHAIN) {
+    if (exhaustedModels.has(model)) continue;
+
+    const result = await callChatCompletionWithRetry(
       repo,
-      LLM_FALLBACK_MODEL,
+      model,
       systemPrompt,
       userPrompt,
       2
     );
+
+    if (result.content) {
+      finalContent = result.content;
+      break;
+    }
+
+    if (result.rateLimited) {
+      console.warn(
+        `模型 (${model}) 连续触发限流/日配额耗尽，本轮后续候选将自动跳过该模型并切换备用模型。`
+      );
+      exhaustedModels.add(model);
+    } else if (!result.retryableFailure) {
+      break;
+    }
   }
 
-  if (!result.content) return null;
+  if (!finalContent) return null;
 
   try {
-    return JSON.parse(result.content) as LLMEnrichmentResult;
+    return JSON.parse(finalContent) as LLMEnrichmentResult;
   } catch {
     console.warn(`LLM 返回非合法 JSON (${repo})`);
     return null;
@@ -484,11 +551,17 @@ async function main() {
   const newlyAdded: SoftwareItem[] = [];
 
   if (LLM_API_KEY) {
-    console.log("3. 检测到 LLM_API_KEY，开始筛选并提炼新候选软件...");
+    console.log(
+      `3. 检测到 LLM_API_KEY，启用模型队列 [${MODEL_CHAIN.join(" -> ")}]，最小请求间隔 ${LLM_MIN_INTERVAL_MS}ms...`
+    );
     const candidateMap = new Map<string, TrendingEntry>();
     for (const entry of [...dailyList, ...weeklyList]) {
       const key = entry.repo.toLowerCase();
-      if (!existingRepos.has(key) && !candidateMap.has(key)) {
+      if (
+        !existingRepos.has(key) &&
+        !candidateMap.has(key) &&
+        !isObviouslyNonApp(entry.repo, entry.description)
+      ) {
         candidateMap.set(key, entry);
       }
     }
@@ -503,7 +576,6 @@ async function main() {
 
       const readme = await fetchRepoReadme(cand.repo);
       const aiRes = await enrichWithLLM(cand.repo, meta, readme);
-      await sleep(1500);
       if (!aiRes || !aiRes.isEndUserApp) {
         console.log(`跳过非终端应用候选: ${cand.repo}`);
         continue;
