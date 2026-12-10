@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSyncedAt": "2026-12-10T00:00:00.000Z",
-    "totalCount": 27,
+    "lastSyncedAt": "2026-12-10T03:46:34.321Z",
+    "totalCount": 34,
     "sources": [
       "GitHub Trending (Daily/Weekly/Monthly)",
       "GitHub REST API",
@@ -21,9 +21,23 @@
         "为 Cherry Studio、Open WebUI 等前端客户端提供统一的本地模型后端"
       ],
       "category": "ai",
-      "tags": ["本地大模型", "LLM", "离线AI", "推理引擎"],
-      "platforms": ["Windows", "macOS", "Linux", "Docker", "CLI"],
-      "alternativeTo": ["LM Studio", "云端 ChatGPT API"],
+      "tags": [
+        "本地大模型",
+        "LLM",
+        "离线AI",
+        "推理引擎"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Docker",
+        "CLI"
+      ],
+      "alternativeTo": [
+        "LM Studio",
+        "云端 ChatGPT API"
+      ],
       "urls": {
         "repo": "https://github.com/ollama/ollama",
         "download": "https://github.com/ollama/ollama/releases",
@@ -34,19 +48,19 @@
       "previewImage": "https://opengraph.githubassets.com/1/ollama/ollama",
       "license": "MIT",
       "language": "Go",
-      "latestVersion": "v0.6.0",
-      "stars": 135000,
-      "forks": 11200,
-      "updatedAt": "2026-12-09",
+      "latestVersion": "v0.40.21",
+      "stars": 189775,
+      "forks": 19497,
+      "updatedAt": "2026-12-10",
       "createdAt": "2023-06-26",
       "trending": {
         "dailyStars": 420,
         "weeklyStars": 2350,
         "monthlyStars": 8900,
-        "yearlyScore": 9800,
-        "dailyRank": 1,
-        "weeklyRank": 2,
-        "monthlyRank": 1
+        "yearlyScore": 10339,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -61,9 +75,23 @@
         "支持多模型同屏对比、提示词模板管理与团队多账号分级权限控制"
       ],
       "category": "ai",
-      "tags": ["AI 界面", "RAG 知识库", "自托管", "WebUI"],
-      "platforms": ["Web", "Docker", "Linux", "macOS", "Windows"],
-      "alternativeTo": ["ChatGPT Plus Web", "LibreChat"],
+      "tags": [
+        "AI 界面",
+        "RAG 知识库",
+        "自托管",
+        "WebUI"
+      ],
+      "platforms": [
+        "Web",
+        "Docker",
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "alternativeTo": [
+        "ChatGPT Plus Web",
+        "LibreChat"
+      ],
       "urls": {
         "repo": "https://github.com/open-webui/open-webui",
         "download": "https://github.com/open-webui/open-webui/releases",
@@ -74,19 +102,19 @@
       "previewImage": "https://opengraph.githubassets.com/1/open-webui/open-webui",
       "license": "MIT",
       "language": "Svelte",
-      "latestVersion": "v0.5.20",
-      "stars": 88000,
-      "forks": 10800,
-      "updatedAt": "2026-12-09",
+      "latestVersion": "v0.14.0",
+      "stars": 160680,
+      "forks": 23302,
+      "updatedAt": "2026-12-10",
       "createdAt": "2023-10-06",
       "trending": {
         "dailyStars": 310,
         "weeklyStars": 1820,
         "monthlyStars": 6400,
-        "yearlyScore": 9100,
-        "dailyRank": 2,
-        "weeklyRank": 3,
-        "monthlyRank": 3
+        "yearlyScore": 9127,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -101,9 +129,22 @@
         "提供开箱即用的跨平台桌面安装包，零代码门槛即可接入各类 API Key"
       ],
       "category": "ai",
-      "tags": ["桌面客户端", "多模型聚合", "AI 助手", "知识库"],
-      "platforms": ["Windows", "macOS", "Linux"],
-      "alternativeTo": ["ChatBox", "Poe", "Cursor Chat"],
+      "tags": [
+        "桌面客户端",
+        "多模型聚合",
+        "AI 助手",
+        "知识库"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "alternativeTo": [
+        "ChatBox",
+        "Poe",
+        "Cursor Chat"
+      ],
       "urls": {
         "repo": "https://github.com/CherryHQ/cherry-studio",
         "download": "https://github.com/CherryHQ/cherry-studio/releases",
@@ -112,21 +153,21 @@
       },
       "logo": "https://github.com/CherryHQ.png?size=128",
       "previewImage": "https://opengraph.githubassets.com/1/CherryHQ/cherry-studio",
-      "license": "Apache-2.0",
+      "license": "AGPL-3.0",
       "language": "TypeScript",
-      "latestVersion": "v1.1.8",
-      "stars": 36000,
-      "forks": 3300,
-      "updatedAt": "2026-12-09",
-      "createdAt": "2024-06-15",
+      "latestVersion": "v2.2.7",
+      "stars": 54295,
+      "forks": 5354,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2024-05-24",
       "trending": {
         "dailyStars": 295,
         "weeklyStars": 2480,
         "monthlyStars": 7800,
-        "yearlyScore": 9650,
-        "dailyRank": 3,
-        "weeklyRank": 1,
-        "monthlyRank": 2
+        "yearlyScore": 9192,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -141,9 +182,25 @@
         "覆盖桌面与移动端全平台，电脑与手机之间均可流畅互相远程协助"
       ],
       "category": "network",
-      "tags": ["远程桌面", "远程协助", "Rust", "支持自建中继"],
-      "platforms": ["Windows", "macOS", "Linux", "Android", "iOS", "Docker"],
-      "alternativeTo": ["TeamViewer", "AnyDesk", "向日葵"],
+      "tags": [
+        "远程桌面",
+        "远程协助",
+        "Rust",
+        "支持自建中继"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android",
+        "iOS",
+        "Docker"
+      ],
+      "alternativeTo": [
+        "TeamViewer",
+        "AnyDesk",
+        "向日葵"
+      ],
       "urls": {
         "repo": "https://github.com/rustdesk/rustdesk",
         "download": "https://github.com/rustdesk/rustdesk/releases",
@@ -154,19 +211,19 @@
       "previewImage": "https://opengraph.githubassets.com/1/rustdesk/rustdesk",
       "license": "AGPL-3.0",
       "language": "Rust",
-      "latestVersion": "v1.3.8",
-      "stars": 84500,
-      "forks": 11900,
-      "updatedAt": "2026-12-08",
-      "createdAt": "2020-09-12",
+      "latestVersion": "1.5.5",
+      "stars": 134315,
+      "forks": 22028,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2020-09-28",
       "trending": {
         "dailyStars": 185,
         "weeklyStars": 1150,
         "monthlyStars": 4200,
-        "yearlyScore": 8400,
-        "dailyRank": 5,
-        "weeklyRank": 5,
-        "monthlyRank": 6
+        "yearlyScore": 8044,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -181,9 +238,24 @@
         "完全离线局域网通信，无需注册账号也不消耗公网流量，保障隐私安全"
       ],
       "category": "system",
-      "tags": ["局域网传输", "跨平台", "文件分享", "隔空投送平替"],
-      "platforms": ["Windows", "macOS", "Linux", "Android", "iOS"],
-      "alternativeTo": ["AirDrop", "Snapdrop", "微信文件传输助手"],
+      "tags": [
+        "局域网传输",
+        "跨平台",
+        "文件分享",
+        "隔空投送平替"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android",
+        "iOS"
+      ],
+      "alternativeTo": [
+        "AirDrop",
+        "Snapdrop",
+        "微信文件传输助手"
+      ],
       "urls": {
         "repo": "https://github.com/localsend/localsend",
         "download": "https://github.com/localsend/localsend/releases",
@@ -192,21 +264,21 @@
       },
       "logo": "https://github.com/localsend.png?size=128",
       "previewImage": "https://opengraph.githubassets.com/1/localsend/localsend",
-      "license": "MIT",
+      "license": "Apache-2.0",
       "language": "Dart",
-      "latestVersion": "v1.17.0",
-      "stars": 59000,
-      "forks": 3100,
-      "updatedAt": "2026-12-07",
-      "createdAt": "2022-12-27",
+      "latestVersion": "v1.19.0",
+      "stars": 103084,
+      "forks": 6009,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2022-12-16",
       "trending": {
         "dailyStars": 140,
         "weeklyStars": 980,
         "monthlyStars": 3800,
-        "yearlyScore": 8200,
-        "dailyRank": 7,
-        "weeklyRank": 7,
-        "monthlyRank": 7
+        "yearlyScore": 7726,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -221,9 +293,24 @@
         "内置本地 AI 视觉搜索与人脸分类，用中文描述词即可快速搜出对应照片"
       ],
       "category": "self-hosted",
-      "tags": ["自托管相册", "照片备份", "NAS 必备", "AI 搜图"],
-      "platforms": ["Docker", "Web", "Android", "iOS", "Linux"],
-      "alternativeTo": ["Google Photos", "Apple iCloud Photos", "群晖 Photos"],
+      "tags": [
+        "自托管相册",
+        "照片备份",
+        "NAS 必备",
+        "AI 搜图"
+      ],
+      "platforms": [
+        "Docker",
+        "Web",
+        "Android",
+        "iOS",
+        "Linux"
+      ],
+      "alternativeTo": [
+        "Google Photos",
+        "Apple iCloud Photos",
+        "群晖 Photos"
+      ],
       "urls": {
         "repo": "https://github.com/immich-app/immich",
         "download": "https://github.com/immich-app/immich/releases",
@@ -234,19 +321,19 @@
       "previewImage": "https://opengraph.githubassets.com/1/immich-app/immich",
       "license": "AGPL-3.0",
       "language": "TypeScript",
-      "latestVersion": "v1.129.0",
-      "stars": 64000,
-      "forks": 3400,
+      "latestVersion": "v3.4.2",
+      "stars": 121195,
+      "forks": 7819,
       "updatedAt": "2026-12-09",
       "createdAt": "2022-02-03",
       "trending": {
         "dailyStars": 220,
         "weeklyStars": 1460,
         "monthlyStars": 5100,
-        "yearlyScore": 8900,
-        "dailyRank": 4,
-        "weeklyRank": 4,
-        "monthlyRank": 4
+        "yearlyScore": 8395,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -261,9 +348,24 @@
         "提供完整开源且可自部署的替代方案，告别 Notion 团队版高昂按人头收费"
       ],
       "category": "productivity",
-      "tags": ["知识库", "无限白板", "本地优先", "协同办公"],
-      "platforms": ["Windows", "macOS", "Linux", "Web", "Docker"],
-      "alternativeTo": ["Notion", "Miro", "Craft"],
+      "tags": [
+        "知识库",
+        "无限白板",
+        "本地优先",
+        "协同办公"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Web",
+        "Docker"
+      ],
+      "alternativeTo": [
+        "Notion",
+        "Miro",
+        "Craft"
+      ],
       "urls": {
         "repo": "https://github.com/toeverything/AFFiNE",
         "download": "https://github.com/toeverything/AFFiNE/releases",
@@ -274,19 +376,19 @@
       "previewImage": "https://opengraph.githubassets.com/1/toeverything/AFFiNE",
       "license": "MIT",
       "language": "TypeScript",
-      "latestVersion": "v0.20.4",
-      "stars": 49500,
-      "forks": 3250,
-      "updatedAt": "2026-12-09",
-      "createdAt": "2022-07-12",
+      "latestVersion": "v0.27.4",
+      "stars": 82693,
+      "forks": 6103,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2022-07-31",
       "trending": {
         "dailyStars": 160,
         "weeklyStars": 1050,
         "monthlyStars": 4400,
-        "yearlyScore": 8500,
-        "dailyRank": 6,
-        "weeklyRank": 6,
-        "monthlyRank": 5
+        "yearlyScore": 7881,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -301,9 +403,25 @@
         "支持中文全文秒级检索与端到端加密同步，兼顾移动端与桌面端深度写作"
       ],
       "category": "productivity",
-      "tags": ["双链笔记", "隐私优先", "知识管理", "Markdown"],
-      "platforms": ["Windows", "macOS", "Linux", "Docker", "Android", "iOS"],
-      "alternativeTo": ["Notion", "Obsidian", "印象笔记"],
+      "tags": [
+        "双链笔记",
+        "隐私优先",
+        "知识管理",
+        "Markdown"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Docker",
+        "Android",
+        "iOS"
+      ],
+      "alternativeTo": [
+        "Notion",
+        "Obsidian",
+        "印象笔记"
+      ],
       "urls": {
         "repo": "https://github.com/siyuan-note/siyuan",
         "download": "https://github.com/siyuan-note/siyuan/releases",
@@ -313,20 +431,20 @@
       "logo": "https://github.com/siyuan-note.png?size=128",
       "previewImage": "https://opengraph.githubassets.com/1/siyuan-note/siyuan",
       "license": "AGPL-3.0",
-      "language": "Go",
-      "latestVersion": "v3.1.24",
-      "stars": 24000,
-      "forks": 1650,
-      "updatedAt": "2026-12-09",
-      "createdAt": "2020-08-29",
+      "language": "TypeScript",
+      "latestVersion": "v3.9.0",
+      "stars": 47626,
+      "forks": 3154,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2020-08-30",
       "trending": {
         "dailyStars": 75,
         "weeklyStars": 490,
         "monthlyStars": 1900,
-        "yearlyScore": 7200,
-        "dailyRank": 12,
-        "weeklyRank": 11,
-        "monthlyRank": 11
+        "yearlyScore": 6468,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -341,9 +459,24 @@
         "所有笔记均为本地纯文本文件，配合 Git 或网盘即可实现永久自由掌控"
       ],
       "category": "productivity",
-      "tags": ["大纲笔记", "双向链接", "PDF 批注", "GTD"],
-      "platforms": ["Windows", "macOS", "Linux", "Android", "iOS"],
-      "alternativeTo": ["Roam Research", "Workflowy", "Obsidian"],
+      "tags": [
+        "大纲笔记",
+        "双向链接",
+        "PDF 批注",
+        "GTD"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android",
+        "iOS"
+      ],
+      "alternativeTo": [
+        "Roam Research",
+        "Workflowy",
+        "Obsidian"
+      ],
       "urls": {
         "repo": "https://github.com/logseq/logseq",
         "download": "https://github.com/logseq/logseq/releases",
@@ -354,19 +487,19 @@
       "previewImage": "https://opengraph.githubassets.com/1/logseq/logseq",
       "license": "AGPL-3.0",
       "language": "Clojure",
-      "latestVersion": "v0.10.9",
-      "stars": 35500,
-      "forks": 2150,
-      "updatedAt": "2026-12-06",
-      "createdAt": "2020-03-31",
+      "latestVersion": "2.0.4",
+      "stars": 45841,
+      "forks": 2901,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2020-05-23",
       "trending": {
         "dailyStars": 45,
         "weeklyStars": 310,
         "monthlyStars": 1200,
-        "yearlyScore": 6500,
-        "dailyRank": 18,
-        "weeklyRank": 18,
-        "monthlyRank": 17
+        "yearlyScore": 6134,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -381,9 +514,22 @@
         "支持丰富的社区插件（如多路推流、字幕识别），满足从入门到专业级制作需求"
       ],
       "category": "media",
-      "tags": ["录屏软件", "直播推流", "视频采集", "虚拟摄像头"],
-      "platforms": ["Windows", "macOS", "Linux"],
-      "alternativeTo": ["Bandicam", "Camtasia", "XSplit"],
+      "tags": [
+        "录屏软件",
+        "直播推流",
+        "视频采集",
+        "虚拟摄像头"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "alternativeTo": [
+        "Bandicam",
+        "Camtasia",
+        "XSplit"
+      ],
       "urls": {
         "repo": "https://github.com/obsproject/obs-studio",
         "download": "https://github.com/obsproject/obs-studio/releases",
@@ -394,19 +540,19 @@
       "previewImage": "https://opengraph.githubassets.com/1/obsproject/obs-studio",
       "license": "GPL-2.0",
       "language": "C",
-      "latestVersion": "31.0.2",
-      "stars": 63000,
-      "forks": 8300,
-      "updatedAt": "2026-12-08",
-      "createdAt": "2013-09-21",
+      "latestVersion": "33.0.3",
+      "stars": 80714,
+      "forks": 11547,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2013-10-01",
       "trending": {
         "dailyStars": 65,
         "weeklyStars": 420,
         "monthlyStars": 1700,
-        "yearlyScore": 7400,
-        "dailyRank": 14,
-        "weeklyRank": 14,
-        "monthlyRank": 13
+        "yearlyScore": 6653,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -421,9 +567,23 @@
         "适配 B站、YouTube 等上千个站点，一条命令即可批量备份整套课程或播放列表"
       ],
       "category": "media",
-      "tags": ["视频下载", "命令行", "字幕提取", "流媒体"],
-      "platforms": ["Windows", "macOS", "Linux", "CLI"],
-      "alternativeTo": ["Downie", "4K Video Downloader", "IDM 视频嗅探"],
+      "tags": [
+        "视频下载",
+        "命令行",
+        "字幕提取",
+        "流媒体"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "CLI"
+      ],
+      "alternativeTo": [
+        "Downie",
+        "4K Video Downloader",
+        "IDM 视频嗅探"
+      ],
       "urls": {
         "repo": "https://github.com/yt-dlp/yt-dlp",
         "download": "https://github.com/yt-dlp/yt-dlp/releases",
@@ -434,19 +594,19 @@
       "previewImage": "https://opengraph.githubassets.com/1/yt-dlp/yt-dlp",
       "license": "Unlicense",
       "language": "Python",
-      "latestVersion": "2026.12.01",
-      "stars": 106000,
-      "forks": 8300,
+      "latestVersion": "2026.12.06",
+      "stars": 214280,
+      "forks": 19071,
       "updatedAt": "2026-12-09",
       "createdAt": "2020-10-26",
       "trending": {
         "dailyStars": 130,
         "weeklyStars": 890,
         "monthlyStars": 3400,
-        "yearlyScore": 8600,
-        "dailyRank": 8,
-        "weeklyRank": 8,
-        "monthlyRank": 8
+        "yearlyScore": 7927,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -461,9 +621,23 @@
         "支持批量队列转码、硬解加速与内嵌硬字幕，无需记忆复杂的 FFmpeg 命令参数"
       ],
       "category": "media",
-      "tags": ["视频压缩", "格式转换", "硬件加速", "GUI"],
-      "platforms": ["Windows", "macOS", "Linux", "CLI"],
-      "alternativeTo": ["格式工厂", "Adobe Media Encoder", "Permute"],
+      "tags": [
+        "视频压缩",
+        "格式转换",
+        "硬件加速",
+        "GUI"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "CLI"
+      ],
+      "alternativeTo": [
+        "格式工厂",
+        "Adobe Media Encoder",
+        "Permute"
+      ],
       "urls": {
         "repo": "https://github.com/HandBrake/HandBrake",
         "download": "https://github.com/HandBrake/HandBrake/releases",
@@ -474,19 +648,19 @@
       "previewImage": "https://opengraph.githubassets.com/1/HandBrake/HandBrake",
       "license": "GPL-2.0",
       "language": "C",
-      "latestVersion": "1.9.1",
-      "stars": 19200,
-      "forks": 1480,
-      "updatedAt": "2026-12-05",
-      "createdAt": "2016-08-31",
+      "latestVersion": "1.11.2",
+      "stars": 25311,
+      "forks": 1780,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2015-08-22",
       "trending": {
         "dailyStars": 25,
         "weeklyStars": 180,
         "monthlyStars": 720,
-        "yearlyScore": 5200,
-        "dailyRank": 22,
-        "weeklyRank": 22,
-        "monthlyRank": 22
+        "yearlyScore": 5608,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -501,9 +675,20 @@
         "集成批量重命名、Hosts 文件可视化编辑与粘贴为纯文本，省去安装十几个零散小软件"
       ],
       "category": "system",
-      "tags": ["Windows 必备", "效率工具箱", "窗口分屏", "OCR 识字"],
-      "platforms": ["Windows"],
-      "alternativeTo": ["Alfred (Windows平替)", "Listary", "uTools"],
+      "tags": [
+        "Windows 必备",
+        "效率工具箱",
+        "窗口分屏",
+        "OCR 识字"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "alternativeTo": [
+        "Alfred (Windows平替)",
+        "Listary",
+        "uTools"
+      ],
       "urls": {
         "repo": "https://github.com/microsoft/PowerToys",
         "download": "https://github.com/microsoft/PowerToys/releases",
@@ -513,20 +698,20 @@
       "logo": "https://github.com/microsoft.png?size=128",
       "previewImage": "https://opengraph.githubassets.com/1/microsoft/PowerToys",
       "license": "MIT",
-      "language": "C#",
-      "latestVersion": "v0.89.0",
-      "stars": 116000,
-      "forks": 6850,
-      "updatedAt": "2026-12-09",
+      "language": "C",
+      "latestVersion": "v0.102.3290",
+      "stars": 142017,
+      "forks": 8797,
+      "updatedAt": "2026-12-10",
       "createdAt": "2019-05-01",
       "trending": {
         "dailyStars": 110,
         "weeklyStars": 760,
         "monthlyStars": 2900,
-        "yearlyScore": 8100,
-        "dailyRank": 9,
-        "weeklyRank": 9,
-        "monthlyRank": 9
+        "yearlyScore": 7488,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -541,9 +726,21 @@
         "提供敏感文件粉碎与空闲磁盘空间覆写功能，防止旧硬盘转卖时隐私泄露"
       ],
       "category": "system",
-      "tags": ["系统清理", "隐私擦除", "绿色无广告", "磁盘优化"],
-      "platforms": ["Windows", "Linux", "CLI"],
-      "alternativeTo": ["CCleaner", "CleanMyMac (部分功能)"],
+      "tags": [
+        "系统清理",
+        "隐私擦除",
+        "绿色无广告",
+        "磁盘优化"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "CLI"
+      ],
+      "alternativeTo": [
+        "CCleaner",
+        "CleanMyMac (部分功能)"
+      ],
       "urls": {
         "repo": "https://github.com/bleachbit/bleachbit",
         "download": "https://github.com/bleachbit/bleachbit/releases",
@@ -554,19 +751,19 @@
       "previewImage": "https://opengraph.githubassets.com/1/bleachbit/bleachbit",
       "license": "GPL-3.0",
       "language": "Python",
-      "latestVersion": "v4.6.2",
-      "stars": 4100,
-      "forks": 390,
-      "updatedAt": "2026-11-28",
-      "createdAt": "2013-07-04",
+      "latestVersion": "v6.0.6",
+      "stars": 7732,
+      "forks": 495,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2014-03-10",
       "trending": {
         "dailyStars": 12,
         "weeklyStars": 75,
         "monthlyStars": 280,
-        "yearlyScore": 3600,
-        "dailyRank": 26,
-        "weeklyRank": 26,
-        "monthlyRank": 26
+        "yearlyScore": 4792,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -581,9 +778,22 @@
         "支持一键邀请协作者进入同一工作区进行低延迟结对编程与语音沟通"
       ],
       "category": "dev-tools",
-      "tags": ["代码编辑器", "Rust", "GPU 加速", "AI 编程"],
-      "platforms": ["macOS", "Linux", "Windows"],
-      "alternativeTo": ["VS Code", "Sublime Text", "Cursor"],
+      "tags": [
+        "代码编辑器",
+        "Rust",
+        "GPU 加速",
+        "AI 编程"
+      ],
+      "platforms": [
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "alternativeTo": [
+        "VS Code",
+        "Sublime Text",
+        "Cursor"
+      ],
       "urls": {
         "repo": "https://github.com/zed-industries/zed",
         "download": "https://github.com/zed-industries/zed/releases",
@@ -594,19 +804,19 @@
       "previewImage": "https://opengraph.githubassets.com/1/zed-industries/zed",
       "license": "GPL-3.0",
       "language": "Rust",
-      "latestVersion": "v0.178.5",
-      "stars": 56000,
-      "forks": 3700,
-      "updatedAt": "2026-12-09",
-      "createdAt": "2023-03-01",
+      "latestVersion": "v1.32.0",
+      "stars": 96623,
+      "forks": 12080,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2021-02-20",
       "trending": {
         "dailyStars": 95,
         "weeklyStars": 640,
         "monthlyStars": 2600,
-        "yearlyScore": 7900,
-        "dailyRank": 10,
-        "weeklyRank": 10,
-        "monthlyRank": 10
+        "yearlyScore": 7152,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -621,9 +831,25 @@
         "界面清爽响应极快，一键生成多语言请求代码片段并支持 OpenAPI 导入"
       ],
       "category": "dev-tools",
-      "tags": ["API 调试", "Web/桌面端", "团队协作", "自托管"],
-      "platforms": ["Web", "Windows", "macOS", "Linux", "Docker", "CLI"],
-      "alternativeTo": ["Postman", "Insomnia", "Apifox"],
+      "tags": [
+        "API 调试",
+        "Web/桌面端",
+        "团队协作",
+        "自托管"
+      ],
+      "platforms": [
+        "Web",
+        "Windows",
+        "macOS",
+        "Linux",
+        "Docker",
+        "CLI"
+      ],
+      "alternativeTo": [
+        "Postman",
+        "Insomnia",
+        "Apifox"
+      ],
       "urls": {
         "repo": "https://github.com/hoppscotch/hoppscotch",
         "download": "https://github.com/hoppscotch/hoppscotch/releases",
@@ -634,19 +860,19 @@
       "previewImage": "https://opengraph.githubassets.com/1/hoppscotch/hoppscotch",
       "license": "MIT",
       "language": "TypeScript",
-      "latestVersion": "2025.2.0",
-      "stars": 69500,
-      "forks": 4750,
-      "updatedAt": "2026-12-08",
+      "latestVersion": "2026.11.1",
+      "stars": 81082,
+      "forks": 6302,
+      "updatedAt": "2026-11-30",
       "createdAt": "2019-08-21",
       "trending": {
         "dailyStars": 60,
         "weeklyStars": 410,
         "monthlyStars": 1650,
-        "yearlyScore": 7100,
-        "dailyRank": 15,
-        "weeklyRank": 15,
-        "monthlyRank": 14
+        "yearlyScore": 6633,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -661,9 +887,22 @@
         "自动生成表结构 ER 图并支持 CSV/JSON/SQL 批量数据迁移与对比"
       ],
       "category": "dev-tools",
-      "tags": ["数据库客户端", "SQL 编辑器", "ER 图", "跨平台"],
-      "platforms": ["Windows", "macOS", "Linux"],
-      "alternativeTo": ["Navicat", "DataGrip", "TablePlus"],
+      "tags": [
+        "数据库客户端",
+        "SQL 编辑器",
+        "ER 图",
+        "跨平台"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "alternativeTo": [
+        "Navicat",
+        "DataGrip",
+        "TablePlus"
+      ],
       "urls": {
         "repo": "https://github.com/dbeaver/dbeaver",
         "download": "https://github.com/dbeaver/dbeaver/releases",
@@ -674,19 +913,19 @@
       "previewImage": "https://opengraph.githubassets.com/1/dbeaver/dbeaver",
       "license": "Apache-2.0",
       "language": "Java",
-      "latestVersion": "25.0.0",
-      "stars": 42500,
-      "forks": 3600,
+      "latestVersion": "26.3.0",
+      "stars": 52662,
+      "forks": 4486,
       "updatedAt": "2026-12-09",
-      "createdAt": "2015-08-19",
+      "createdAt": "2015-10-21",
       "trending": {
         "dailyStars": 40,
         "weeklyStars": 280,
         "monthlyStars": 1100,
-        "yearlyScore": 6200,
-        "dailyRank": 19,
-        "weeklyRank": 19,
-        "monthlyRank": 19
+        "yearlyScore": 6161,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -701,9 +940,21 @@
         "支持端到端加密链接分享实时协作白板，并可轻松 Docker 私有化部署"
       ],
       "category": "design",
-      "tags": ["手绘白板", "架构图", "流程图", "实时协作"],
-      "platforms": ["Web", "Docker"],
-      "alternativeTo": ["Miro", "ProcessOn", "Lucidchart"],
+      "tags": [
+        "手绘白板",
+        "架构图",
+        "流程图",
+        "实时协作"
+      ],
+      "platforms": [
+        "Web",
+        "Docker"
+      ],
+      "alternativeTo": [
+        "Miro",
+        "ProcessOn",
+        "Lucidchart"
+      ],
       "urls": {
         "repo": "https://github.com/excalidraw/excalidraw",
         "download": "https://github.com/excalidraw/excalidraw/releases",
@@ -714,19 +965,19 @@
       "previewImage": "https://opengraph.githubassets.com/1/excalidraw/excalidraw",
       "license": "MIT",
       "language": "TypeScript",
-      "latestVersion": "v0.18.0",
-      "stars": 95000,
-      "forks": 9400,
+      "latestVersion": "v0.18.1",
+      "stars": 137178,
+      "forks": 16548,
       "updatedAt": "2026-12-09",
-      "createdAt": "2020-01-01",
+      "createdAt": "2020-01-02",
       "trending": {
         "dailyStars": 88,
         "weeklyStars": 590,
         "monthlyStars": 2350,
-        "yearlyScore": 7700,
-        "dailyRank": 11,
-        "weeklyRank": 12,
-        "monthlyRank": 12
+        "yearlyScore": 7222,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -741,9 +992,22 @@
         "免去大型设计团队每年高昂的按席位授权费用，永久开源免费协作"
       ],
       "category": "design",
-      "tags": ["UI 设计", "原型协作", "Figma 平替", "自托管"],
-      "platforms": ["Web", "Docker", "Linux"],
-      "alternativeTo": ["Figma", "Sketch", "即时设计"],
+      "tags": [
+        "UI 设计",
+        "原型协作",
+        "Figma 平替",
+        "自托管"
+      ],
+      "platforms": [
+        "Web",
+        "Docker",
+        "Linux"
+      ],
+      "alternativeTo": [
+        "Figma",
+        "Sketch",
+        "即时设计"
+      ],
       "urls": {
         "repo": "https://github.com/penpot/penpot",
         "download": "https://github.com/penpot/penpot/releases",
@@ -754,19 +1018,19 @@
       "previewImage": "https://opengraph.githubassets.com/1/penpot/penpot",
       "license": "MPL-2.0",
       "language": "Clojure",
-      "latestVersion": "2.4.3",
-      "stars": 36500,
-      "forks": 1850,
+      "latestVersion": "2.20.0",
+      "stars": 63344,
+      "forks": 4551,
       "updatedAt": "2026-12-09",
-      "createdAt": "2018-06-11",
+      "createdAt": "2015-12-29",
       "trending": {
         "dailyStars": 55,
         "weeklyStars": 380,
         "monthlyStars": 1480,
-        "yearlyScore": 6900,
-        "dailyRank": 16,
-        "weeklyRank": 16,
-        "monthlyRank": 15
+        "yearlyScore": 6428,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -781,9 +1045,22 @@
         "拥有海量免费教程与插件生态，配合 Eevee/Cycles 引擎即可在消费级显卡渲染大片"
       ],
       "category": "design",
-      "tags": ["3D 建模", "光线追踪渲染", "动画制作", "工业级开源"],
-      "platforms": ["Windows", "macOS", "Linux"],
-      "alternativeTo": ["Cinema 4D", "Autodesk Maya", "3ds Max"],
+      "tags": [
+        "3D 建模",
+        "光线追踪渲染",
+        "动画制作",
+        "工业级开源"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "alternativeTo": [
+        "Cinema 4D",
+        "Autodesk Maya",
+        "3ds Max"
+      ],
       "urls": {
         "repo": "https://github.com/blender/blender",
         "download": "https://www.blender.org/download/",
@@ -795,18 +1072,18 @@
       "license": "GPL-3.0",
       "language": "C++",
       "latestVersion": "v4.3.2",
-      "stars": 14400,
-      "forks": 2400,
-      "updatedAt": "2026-12-09",
-      "createdAt": "2014-08-05",
+      "stars": 23313,
+      "forks": 3834,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2019-10-09",
       "trending": {
         "dailyStars": 30,
         "weeklyStars": 210,
         "monthlyStars": 850,
-        "yearlyScore": 5800,
-        "dailyRank": 21,
-        "weeklyRank": 21,
-        "monthlyRank": 21
+        "yearlyScore": 5624,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -821,9 +1098,23 @@
         "单文件二进制即可运行，内存占用极低，适合树莓派、软路由或低配 VPS"
       ],
       "category": "self-hosted",
-      "tags": ["网盘聚合", "WebDAV", "私有云", "影视挂载"],
-      "platforms": ["Windows", "macOS", "Linux", "Docker", "Web"],
-      "alternativeTo": ["CloudDrive2", "RaiDrive"],
+      "tags": [
+        "网盘聚合",
+        "WebDAV",
+        "私有云",
+        "影视挂载"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Docker",
+        "Web"
+      ],
+      "alternativeTo": [
+        "CloudDrive2",
+        "RaiDrive"
+      ],
       "urls": {
         "repo": "https://github.com/AlistGo/alist",
         "download": "https://github.com/AlistGo/alist/releases",
@@ -834,19 +1125,19 @@
       "previewImage": "https://opengraph.githubassets.com/1/AlistGo/alist",
       "license": "AGPL-3.0",
       "language": "Go",
-      "latestVersion": "v3.42.0",
-      "stars": 47200,
-      "forks": 6100,
-      "updatedAt": "2026-12-08",
-      "createdAt": "2021-01-13",
+      "latestVersion": "v3.66.0",
+      "stars": 50539,
+      "forks": 7874,
+      "updatedAt": "2026-12-02",
+      "createdAt": "2020-12-23",
       "trending": {
         "dailyStars": 70,
         "weeklyStars": 460,
         "monthlyStars": 1820,
-        "yearlyScore": 7300,
-        "dailyRank": 13,
-        "weeklyRank": 13,
-        "monthlyRank": 16
+        "yearlyScore": 6463,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -861,9 +1152,22 @@
         "极低的资源占用，可在任意入门级 NAS、树莓派或百元 VPS 上稳定长年运行"
       ],
       "category": "self-hosted",
-      "tags": ["密码管理服务端", "Rust", "低内存", "自托管"],
-      "platforms": ["Docker", "Linux", "Web"],
-      "alternativeTo": ["1Password Server", "Bitwarden Official Server", "LastPass"],
+      "tags": [
+        "密码管理服务端",
+        "Rust",
+        "低内存",
+        "自托管"
+      ],
+      "platforms": [
+        "Docker",
+        "Linux",
+        "Web"
+      ],
+      "alternativeTo": [
+        "1Password Server",
+        "Bitwarden Official Server",
+        "LastPass"
+      ],
       "urls": {
         "repo": "https://github.com/dani-garcia/vaultwarden",
         "download": "https://github.com/dani-garcia/vaultwarden/releases",
@@ -872,21 +1176,21 @@
       },
       "logo": "https://github.com/dani-garcia.png?size=128",
       "previewImage": "https://opengraph.githubassets.com/1/dani-garcia/vaultwarden",
-      "license": "GPL-3.0",
+      "license": "AGPL-3.0",
       "language": "Rust",
-      "latestVersion": "1.33.2",
-      "stars": 42800,
-      "forks": 2050,
-      "updatedAt": "2026-12-07",
-      "createdAt": "2018-04-28",
+      "latestVersion": "1.37.5",
+      "stars": 72363,
+      "forks": 3638,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2018-02-17",
       "trending": {
         "dailyStars": 50,
         "weeklyStars": 340,
         "monthlyStars": 1360,
-        "yearlyScore": 6700,
-        "dailyRank": 17,
-        "weeklyRank": 17,
-        "monthlyRank": 18
+        "yearlyScore": 6443,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -901,9 +1205,26 @@
         "代码完全开源且定期接受第三方安全审计，无暗箱操作风险"
       ],
       "category": "security",
-      "tags": ["密码管理器", "端到端加密", "Passkey", "浏览器扩展"],
-      "platforms": ["Windows", "macOS", "Linux", "Web", "Android", "iOS", "CLI"],
-      "alternativeTo": ["1Password", "LastPass", "Enpass"],
+      "tags": [
+        "密码管理器",
+        "端到端加密",
+        "Passkey",
+        "浏览器扩展"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Web",
+        "Android",
+        "iOS",
+        "CLI"
+      ],
+      "alternativeTo": [
+        "1Password",
+        "LastPass",
+        "Enpass"
+      ],
       "urls": {
         "repo": "https://github.com/bitwarden/clients",
         "download": "https://bitwarden.com/download/",
@@ -914,19 +1235,19 @@
       "previewImage": "https://opengraph.githubassets.com/1/bitwarden/clients",
       "license": "GPL-3.0",
       "language": "TypeScript",
-      "latestVersion": "2025.2.0",
-      "stars": 16200,
-      "forks": 2050,
-      "updatedAt": "2026-12-09",
-      "createdAt": "2022-03-04",
+      "latestVersion": "web-v2026.11.2",
+      "stars": 14417,
+      "forks": 2302,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2016-03-09",
       "trending": {
         "dailyStars": 28,
         "weeklyStars": 195,
         "monthlyStars": 780,
-        "yearlyScore": 5400,
-        "dailyRank": 20,
-        "weeklyRank": 20,
-        "monthlyRank": 20
+        "yearlyScore": 5342,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -941,9 +1262,23 @@
         "原生 C++ 构建启动飞快，且通用标准 kdbx 格式确保几十年后仍可读取"
       ],
       "category": "security",
-      "tags": ["离线密码库", "硬件密钥", "零联网", "高安全"],
-      "platforms": ["Windows", "macOS", "Linux", "CLI"],
-      "alternativeTo": ["1Password", "KeePass", "SafeInCloud"],
+      "tags": [
+        "离线密码库",
+        "硬件密钥",
+        "零联网",
+        "高安全"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "CLI"
+      ],
+      "alternativeTo": [
+        "1Password",
+        "KeePass",
+        "SafeInCloud"
+      ],
       "urls": {
         "repo": "https://github.com/keepassxc/keepassxc",
         "download": "https://github.com/keepassxc/keepassxc/releases",
@@ -963,10 +1298,10 @@
         "dailyStars": 22,
         "weeklyStars": 150,
         "monthlyStars": 610,
-        "yearlyScore": 4900,
-        "dailyRank": 23,
-        "weeklyRank": 23,
-        "monthlyRank": 23
+        "yearlyScore": 5492,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -981,9 +1316,23 @@
         "跨平台通用挂载，在 Windows 加密的移动硬盘可在 macOS 和 Linux 上无缝解密打开"
       ],
       "category": "security",
-      "tags": ["磁盘加密", "U盘加密", "隐私保护", "隐藏卷"],
-      "platforms": ["Windows", "macOS", "Linux", "CLI"],
-      "alternativeTo": ["BitLocker (跨平台平替)", "Cryptomator", "Folder Lock"],
+      "tags": [
+        "磁盘加密",
+        "U盘加密",
+        "隐私保护",
+        "隐藏卷"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "CLI"
+      ],
+      "alternativeTo": [
+        "BitLocker (跨平台平替)",
+        "Cryptomator",
+        "Folder Lock"
+      ],
       "urls": {
         "repo": "https://github.com/veracrypt/VeraCrypt",
         "download": "https://github.com/veracrypt/VeraCrypt/releases",
@@ -993,20 +1342,20 @@
       "logo": "https://github.com/veracrypt.png?size=128",
       "previewImage": "https://opengraph.githubassets.com/1/veracrypt/VeraCrypt",
       "license": "Apache-2.0",
-      "language": "C++",
-      "latestVersion": "1.26.20",
-      "stars": 7600,
-      "forks": 980,
-      "updatedAt": "2026-11-30",
-      "createdAt": "2015-03-04",
+      "language": "C",
+      "latestVersion": "VeraCrypt_1.26.31",
+      "stars": 12308,
+      "forks": 1418,
+      "updatedAt": "2026-11-18",
+      "createdAt": "2014-11-08",
       "trending": {
         "dailyStars": 10,
         "weeklyStars": 68,
         "monthlyStars": 250,
-        "yearlyScore": 3200,
-        "dailyRank": 27,
-        "weeklyRank": 27,
-        "monthlyRank": 27
+        "yearlyScore": 5021,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -1021,9 +1370,24 @@
         "支持点对点（XTCP）P2P 直连模式与 TLS 传输加密，兼顾速度与安全"
       ],
       "category": "network",
-      "tags": ["内网穿透", "反向代理", "Go", "家庭服务器"],
-      "platforms": ["Windows", "macOS", "Linux", "Docker", "CLI"],
-      "alternativeTo": ["ngrok", "花生壳", "cpolar"],
+      "tags": [
+        "内网穿透",
+        "反向代理",
+        "Go",
+        "家庭服务器"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Docker",
+        "CLI"
+      ],
+      "alternativeTo": [
+        "ngrok",
+        "花生壳",
+        "cpolar"
+      ],
       "urls": {
         "repo": "https://github.com/fatedier/frp",
         "download": "https://github.com/fatedier/frp/releases",
@@ -1034,19 +1398,19 @@
       "previewImage": "https://opengraph.githubassets.com/1/fatedier/frp",
       "license": "Apache-2.0",
       "language": "Go",
-      "latestVersion": "v0.61.1",
-      "stars": 91000,
-      "forks": 13800,
-      "updatedAt": "2026-12-08",
+      "latestVersion": "v0.72.0",
+      "stars": 111137,
+      "forks": 15362,
+      "updatedAt": "2026-12-09",
       "createdAt": "2015-12-21",
       "trending": {
         "dailyStars": 35,
         "weeklyStars": 240,
         "monthlyStars": 960,
-        "yearlyScore": 6100,
-        "dailyRank": 24,
-        "weeklyRank": 24,
-        "monthlyRank": 24
+        "yearlyScore": 6487,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     },
     {
@@ -1061,9 +1425,21 @@
         "支持 TUN 全局接管模式，让终端命令行、Docker 等不走系统代理的程序也能顺畅工作"
       ],
       "category": "network",
-      "tags": ["网络客户端", "Tauri", "Rust", "跨平台"],
-      "platforms": ["Windows", "macOS", "Linux"],
-      "alternativeTo": ["Clash for Windows", "ClashX Pro"],
+      "tags": [
+        "网络客户端",
+        "Tauri",
+        "Rust",
+        "跨平台"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "alternativeTo": [
+        "Clash for Windows",
+        "ClashX Pro"
+      ],
       "urls": {
         "repo": "https://github.com/clash-verge-rev/clash-verge-rev",
         "download": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
@@ -1074,19 +1450,407 @@
       "previewImage": "https://opengraph.githubassets.com/1/clash-verge-rev/clash-verge-rev",
       "license": "GPL-3.0",
       "language": "TypeScript",
-      "latestVersion": "v2.1.2",
-      "stars": 50800,
-      "forks": 3950,
+      "latestVersion": "v2.5.10",
+      "stars": 163468,
+      "forks": 11738,
       "updatedAt": "2026-12-09",
-      "createdAt": "2023-11-04",
+      "createdAt": "2023-11-21",
       "trending": {
         "dailyStars": 18,
         "weeklyStars": 120,
         "monthlyStars": 480,
-        "yearlyScore": 4500,
-        "dailyRank": 25,
-        "weeklyRank": 25,
-        "monthlyRank": 25
+        "yearlyScore": 6472,
+        "dailyRank": null,
+        "weeklyRank": null,
+        "monthlyRank": null
+      }
+    },
+    {
+      "id": "magnitude",
+      "name": "Magnitude",
+      "repo": "magnitudedev/magnitude",
+      "tagline": "跨GPU、内存与SSD协同调度，在普通电脑上流畅运行百亿级开源大模型",
+      "description": "Magnitude 是一款专为消费级硬件打造的开源本地大模型推理引擎与桌面应用。通过先进的分层调度技术，它能将模型专家权重智能分布在显存、系统内存乃至高速 SSD 之间，彻底打破必须依赖高显存显卡的硬件限制，无论是 Apple Silicon、NVIDIA、AMD、Intel 还是纯 CPU 机器都能流畅运行大型开源模型。\n\n软件开箱即用，能针对用户的硬件环境自动编译最优化算子，无需手动调整繁琐参数。同时它专为多智能体（Agent）并发场景优化，具备灵活的 KV 缓存管理和共享前缀技术，并支持一键对接主流编码助手与 AI Agent，保障数据绝对私密且零 Token 费用。",
+      "solves": [
+        "普通电脑显存不足无法本地加载和运行超大 MoE 或高参数开源模型",
+        "本地部署推理引擎时编译参数复杂、环境依赖繁琐、调优门槛过高",
+        "使用商业大模型云端 API 成本高昂且存在敏感数据外泄的安全隐患"
+      ],
+      "category": "ai",
+      "tags": [
+        "本地大模型",
+        "LLM推理",
+        "显存优化",
+        "离线AI",
+        "AI应用"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Docker",
+        "CLI"
+      ],
+      "alternativeTo": [
+        "Ollama",
+        "LM Studio",
+        "Jan",
+        "vLLM"
+      ],
+      "urls": {
+        "repo": "https://github.com/magnitudedev/magnitude",
+        "download": "https://magnitude.dev/download",
+        "docs": "https://docs.magnitude.dev",
+        "homepage": "https://magnitude.dev"
+      },
+      "logo": "https://github.com/magnitudedev.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/magnitudedev/magnitude",
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "latestVersion": "@magnitudedev/cli@0.3.24",
+      "stars": 15054,
+      "forks": 1265,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2026-06-12",
+      "trending": {
+        "dailyStars": 1598,
+        "weeklyStars": 4609,
+        "monthlyStars": 0,
+        "yearlyScore": 7269,
+        "dailyRank": 1,
+        "weeklyRank": 3,
+        "monthlyRank": null
+      }
+    },
+    {
+      "id": "decepticon",
+      "name": "Decepticon",
+      "repo": "BitterSecurity/Decepticon",
+      "tagline": "面向红队安全人员的自主型 AI 渗透测试智能体平台",
+      "description": "Decepticon 是一款专为红队演练与渗透测试设计的自主化 AI Agent 工具。它突破了传统安全工具仅能运行简单扫描命令的局限，能够智能制定作战计划、自主调用安全工具链并在复杂网络环境中执行多步骤攻击利用测试。\n\n项目提供开箱即用的终端 CLI 与 Docker 自托管 Web 工作空间，集成了终端控制、浏览器会话以及 Ghidra、BloodHound 等专业逆向与内网渗透工具。用户可实时观察 AI 智能体的操作过程，进行全流程交互控制与行动复盘。",
+      "solves": [
+        "自动化编排复杂的渗透测试与漏洞挖掘流程，降低重复劳动",
+        "将命令行终端、浏览器自动化及逆向工具整合在统一的工作空间中",
+        "提供全自主行动计划与执行回放，提升红队演练与安全审计效率"
+      ],
+      "category": "security",
+      "tags": [
+        "AI Agent",
+        "渗透测试",
+        "红队工具",
+        "网络安全",
+        "自动化"
+      ],
+      "platforms": [
+        "Docker",
+        "CLI",
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "alternativeTo": [
+        "Cobalt Strike",
+        "Metasploit Pro"
+      ],
+      "urls": {
+        "repo": "https://github.com/BitterSecurity/Decepticon",
+        "download": "https://github.com/BitterSecurity/Decepticon/releases",
+        "docs": "https://docs.decepticon.red",
+        "homepage": "https://decepticon.red"
+      },
+      "logo": "https://github.com/BitterSecurity.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/BitterSecurity/Decepticon",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "latestVersion": "v2.2.2",
+      "stars": 10070,
+      "forks": 1900,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2025-06-06",
+      "trending": {
+        "dailyStars": 601,
+        "weeklyStars": 0,
+        "monthlyStars": 0,
+        "yearlyScore": 5524,
+        "dailyRank": 2,
+        "weeklyRank": null,
+        "monthlyRank": null
+      }
+    },
+    {
+      "id": "unsloth",
+      "name": "Unsloth",
+      "repo": "unslothai/unsloth",
+      "tagline": "在本地桌面端轻松运行、微调与训练大语言模型及扩散模型",
+      "description": "Unsloth 是一款集大语言模型（LLM）与扩散模型运行、训练及微调于一体的原生跨平台桌面应用。它摆脱了以往微调大模型所需繁琐的代码配置环境，提供开箱即用的图形界面，全面支持 NVIDIA、AMD、Intel GPU、Apple Silicon (MLX) 以及 CPU 算力，让普通用户和开发者在个人电脑上也能高速运行 DeepSeek、Qwen、FLUX 等前沿模型。\n\n软件不仅支持主流的 GGUF、FP8、NVFP4 等量化格式与多卡并行加速，还集成了 Agent 与 MCP 工具调用能力，能够联动本地代码执行与自动化操作。无论是构建本地私有化 AI 助手，还是使用自有数据高效微调专属大模型，Unsloth 都能提供极其流畅且资源消耗优化的使用体验。",
+      "solves": [
+        "降低大语言模型微调与训练门槛，无需繁琐配置深度学习底层环境与代码脚本",
+        "打破硬件显存限制，利用高效内核优化让消费级显卡和 Mac 也能高速运行与训练大模型",
+        "提供开箱即用的桌面图形界面，告别纯命令行操作，集成多模型推理、微调与工具调用"
+      ],
+      "category": "ai",
+      "tags": [
+        "LLM",
+        "模型微调",
+        "AI应用",
+        "本地部署",
+        "桌面客户端"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Docker",
+        "CLI"
+      ],
+      "alternativeTo": [
+        "LM Studio",
+        "Ollama",
+        "Jan"
+      ],
+      "urls": {
+        "repo": "https://github.com/unslothai/unsloth",
+        "download": "https://github.com/unslothai/unsloth/releases",
+        "docs": "https://unsloth.ai/docs",
+        "homepage": "https://unsloth.ai"
+      },
+      "logo": "https://github.com/unslothai.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/unslothai/unsloth",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "latestVersion": "v0.1.931-beta",
+      "stars": 82935,
+      "forks": 7977,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2023-11-29",
+      "trending": {
+        "dailyStars": 344,
+        "weeklyStars": 0,
+        "monthlyStars": 0,
+        "yearlyScore": 5902,
+        "dailyRank": 3,
+        "weeklyRank": null,
+        "monthlyRank": null
+      }
+    },
+    {
+      "id": "ruflo",
+      "name": "Ruflo",
+      "repo": "ruvnet/ruflo",
+      "tagline": "支持多智能体协作与自学习工作流的自主 AI 编排系统",
+      "description": "Ruflo（曾用名 Claude Flow）是一款强大的多智能体（Multi-Agent）编排框架与运行时系统，专为 Claude Code、Codex 等前沿 AI 开发工具打造。用户可以通过简单的命令行（npx ruflo）或桌面/Web 控制台，一键部署并协调多个自主协作的 AI 智能体集群，自动化完成复杂的软件开发、长链路任务编排与知识检索。\n\n系统内置了自适应记忆机制、向量 RAG 检索增强、分布式智能体联邦以及连续自学习能力。无论是需要多个专业 Agent 分工编写和审查代码，还是构建自动化企业工作流，Ruflo 都能提供轻量开箱即用的执行环境与可视化监控支持。",
+      "solves": [
+        "单一 AI 提示词难以胜任复杂长链条代码生成与架构设计任务",
+        "多 Agent 协作时状态缺乏持久化、记忆不连贯以及容易上下文丢失",
+        "缺乏与 Claude Code、Codex 等主流智能终端原生集成的标准化编排工具"
+      ],
+      "category": "ai",
+      "tags": [
+        "AI Agent",
+        "智能体协作",
+        "自动化工作流",
+        "Claude",
+        "CLI"
+      ],
+      "platforms": [
+        "CLI",
+        "Web",
+        "Docker",
+        "macOS",
+        "Linux",
+        "Windows"
+      ],
+      "alternativeTo": [
+        "CrewAI",
+        "AutoGen",
+        "LangGraph"
+      ],
+      "urls": {
+        "repo": "https://github.com/ruvnet/ruflo",
+        "download": "https://github.com/ruvnet/ruflo/releases",
+        "docs": "https://github.com/ruvnet/ruflo",
+        "homepage": "https://cognitum.one/ruPro"
+      },
+      "logo": "https://github.com/ruvnet.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/ruvnet/ruflo",
+      "license": "MIT",
+      "language": "TypeScript",
+      "latestVersion": "v3.85.5",
+      "stars": 83862,
+      "forks": 9890,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2025-06-02",
+      "trending": {
+        "dailyStars": 465,
+        "weeklyStars": 0,
+        "monthlyStars": 0,
+        "yearlyScore": 6795,
+        "dailyRank": 5,
+        "weeklyRank": null,
+        "monthlyRank": null
+      }
+    },
+    {
+      "id": "context-mode",
+      "name": "Context Mode",
+      "repo": "mksglu/context-mode",
+      "tagline": "为 AI 编程 Agent 节省 99% 上下文的本地沙箱与检索插件",
+      "description": "Context Mode 是一款面向 AI 编程 Agent（如 Claude Code、Gemini CLI、Copilot CLI 等）的免费本地效率插件。当 AI 执行读取大文件、运行命令或抓取网页等操作时，海量输出往往会迅速塞满上下文窗口并消耗大量 Token。Context Mode 会在本地沙箱中执行这些任务，并将完整输出存入本地 SQLite 数据库中，仅向 Agent 传递最核心的结果摘要。\n\n该工具完全在本地运行且零数据回传（Zero Telemetry），支持离线 FTS5 全文检索与 Code Mode 脚本过滤，能在长会话、大型项目重构与调试中大幅缩减 Agent 的上下文体积，显著降低调用成本并延长有效对话长度。",
+      "solves": [
+        "AI 编程助手因读取日志、构建输出或大型代码文件而瞬间撑爆上下文窗口",
+        "长会话中 Token 消耗过快导致 API 调用账单飙升",
+        "防止本地终端输出与调试敏感数据全部上传至大模型服务端"
+      ],
+      "category": "ai",
+      "tags": [
+        "AI编程",
+        "上下文优化",
+        "Token节省",
+        "Claude-Code",
+        "本地检索",
+        "CLI工具"
+      ],
+      "platforms": [
+        "macOS",
+        "Linux",
+        "Windows",
+        "CLI"
+      ],
+      "alternativeTo": [],
+      "urls": {
+        "repo": "https://github.com/mksglu/context-mode",
+        "download": "https://github.com/mksglu/context-mode",
+        "docs": "https://contextmode.ai",
+        "homepage": "https://contextmode.ai"
+      },
+      "logo": "https://github.com/mksglu.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/mksglu/context-mode",
+      "license": "Open Source",
+      "language": "JavaScript",
+      "latestVersion": "v2.2.11",
+      "stars": 35465,
+      "forks": 2445,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2026-02-23",
+      "trending": {
+        "dailyStars": 114,
+        "weeklyStars": 0,
+        "monthlyStars": 0,
+        "yearlyScore": 7917,
+        "dailyRank": 6,
+        "weeklyRank": null,
+        "monthlyRank": null
+      }
+    },
+    {
+      "id": "locally-uncensored",
+      "name": "Locally Uncensored",
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "tagline": "免命令行与 Docker 配置的桌面端全功能本地 AI 工作台",
+      "description": "Locally Uncensored 是一款开箱即用的一体化本地 AI 桌面应用，集成了大语言模型对话、图像与视频生成以及自动化编程智能体。用户无需安装 Docker、折腾终端命令行或编写繁琐配置文件，只需安装桌面端并选择心仪模型，即可完全在本地硬件上运行 AI 任务，确保所有数据与创意内容绝对私密且离线可用。\n\n除了基础的本地离线模型运行，它还提供了代码审查 Diff 预览的 Coding Agent 模式和多模态图像/视频生成流水线。针对硬件算力受限的用户，软件也内置了可选的云端 GPU 切换支持，兼顾低门槛与专业级多场景创作需求。",
+      "solves": [
+        "部署本地大模型和图像生成工具步骤繁琐，需折腾 Docker、Python 环境及终端配置",
+        "使用在线 AI 服务存在隐私泄露、数据被用作训练及内容审查限制的担忧",
+        "对话模型、图像生成和代码辅助分散在不同工具中，缺乏统一管理的桌面工作流"
+      ],
+      "category": "ai",
+      "tags": [
+        "本地大模型",
+        "AI客户端",
+        "文生图",
+        "代码智能体",
+        "隐私保护"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Android"
+      ],
+      "alternativeTo": [
+        "LM Studio",
+        "Jan",
+        "Chatbox"
+      ],
+      "urls": {
+        "repo": "https://github.com/PurpleDoubleD/locally-uncensored",
+        "download": "https://github.com/PurpleDoubleD/locally-uncensored/releases",
+        "docs": "https://locallyuncensored.com",
+        "homepage": "https://locallyuncensored.com"
+      },
+      "logo": "https://github.com/PurpleDoubleD.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/PurpleDoubleD/locally-uncensored",
+      "license": "AGPL-3.0",
+      "language": "TypeScript",
+      "latestVersion": "v3.1.6",
+      "stars": 6477,
+      "forks": 959,
+      "updatedAt": "2026-12-09",
+      "createdAt": "2026-03-24",
+      "trending": {
+        "dailyStars": 504,
+        "weeklyStars": 0,
+        "monthlyStars": 0,
+        "yearlyScore": 6632,
+        "dailyRank": 7,
+        "weeklyRank": null,
+        "monthlyRank": null
+      }
+    },
+    {
+      "id": "langbot",
+      "name": "LangBot",
+      "repo": "langbot-app/LangBot",
+      "tagline": "生产级多平台 AI 智能聊天机器人与工作流编排平台",
+      "description": "LangBot 是一款开源的企业级 AI 聊天机器人搭建与管理平台，旨在将大语言模型（LLM）能力无缝接入到主流即时通讯平台中。它原生支持微信、企业微信、飞书、钉钉、Discord、Slack、Telegram、QQ 等多端渠道，并配备直观的可视化 Web 管理后台，无需频繁修改复杂配置文件即可轻松完成部署与调试。\n\n该平台内置了可视化工作流画布、Agent 智能体调度、知识库（RAG）以及插件生态系统，深度打通了 Dify、Coze、n8n 等外部工作流与 MCP 协议。同时具备精细化的权限访问控制、敏感词过滤拦截、调用限流与实时监控能力，能够满足从个人效率助手到企业级自动化对话场景的全部需求。",
+      "solves": [
+        "免去为不同通讯平台（企业微信、飞书、钉钉、Telegram 等）重复开发接入机器人的繁琐流程",
+        "缺乏开箱即用的可视化界面来统一配置模型、知识库检索与外部插件",
+        "大模型接入企业 IM 环境时缺乏敏感词过滤、权限管控与限流监控等生产级安全保障"
+      ],
+      "category": "ai",
+      "tags": [
+        "AI机器人",
+        "工作流",
+        "即时通讯",
+        "自托管",
+        "Agent"
+      ],
+      "platforms": [
+        "Docker",
+        "Web",
+        "Linux",
+        "macOS",
+        "Windows"
+      ],
+      "alternativeTo": [
+        "Coze",
+        "Dify",
+        "FastGPT"
+      ],
+      "urls": {
+        "repo": "https://github.com/langbot-app/LangBot",
+        "download": "https://github.com/langbot-app/LangBot/releases",
+        "docs": "https://langbot.app/docs/en/insight/guide",
+        "homepage": "https://space.langbot.app/cloud"
+      },
+      "logo": "https://github.com/langbot-app.png?size=128",
+      "previewImage": "https://opengraph.githubassets.com/1/langbot-app/LangBot",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "latestVersion": "v4.12.1",
+      "stars": 20754,
+      "forks": 1951,
+      "updatedAt": "2026-12-10",
+      "createdAt": "2022-12-07",
+      "trending": {
+        "dailyStars": 265,
+        "weeklyStars": 0,
+        "monthlyStars": 0,
+        "yearlyScore": 5181,
+        "dailyRank": 8,
+        "weeklyRank": null,
+        "monthlyRank": null
       }
     }
   ]
