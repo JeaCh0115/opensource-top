@@ -23,7 +23,7 @@ import {
   PLATFORMS,
   RANKING_PERIODS,
 } from "@/lib/constants";
-import { cn, sortByPeriod } from "@/lib/utils";
+import { cn, formatDateTime, sortByPeriod } from "@/lib/utils";
 import { SoftwareRankCard } from "./software-rank-card";
 import { Button } from "./ui/button";
 
@@ -227,11 +227,11 @@ export function RankingBoard({ items, lastSyncedAt }: RankingBoardProps) {
             })}
           </div>
 
-          <div className="flex items-center gap-2 text-xs text-muted-foreground">
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted-foreground">
             <span>{activePeriodMeta.subtitle}</span>
-            <span className="hidden text-border sm:inline">|</span>
-            <span className="hidden sm:inline">
-              同步：{lastSyncedAt.slice(0, 10)}
+            <span className="text-border">|</span>
+            <span className="tabular-nums" title="北京时间 (UTC+8)">
+              同步：{formatDateTime(lastSyncedAt)}
             </span>
           </div>
         </div>

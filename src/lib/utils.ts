@@ -27,6 +27,25 @@ export function formatDate(dateStr: string): string {
 }
 
 /**
+ * 将 ISO 时间字符串格式化为北京时间（UTC+8）精确到时分秒的 YYYY-MM-DD HH:mm:ss
+ */
+export function formatDateTime(dateStr: string): string {
+  const timestamp = Date.parse(dateStr);
+  if (Number.isNaN(timestamp)) {
+    return dateStr.slice(0, 19).replace("T", " ");
+  }
+  const beijing = new Date(timestamp + 8 * 60 * 60 * 1000);
+  const pad = (n: number) => String(n).padStart(2, "0");
+  const yyyy = beijing.getUTCFullYear();
+  const mm = pad(beijing.getUTCMonth() + 1);
+  const dd = pad(beijing.getUTCDate());
+  const hh = pad(beijing.getUTCHours());
+  const mi = pad(beijing.getUTCMinutes());
+  const ss = pad(beijing.getUTCSeconds());
+  return `${yyyy}-${mm}-${dd} ${hh}:${mi}:${ss}`;
+}
+
+/**
  * 按指定榜单周期对软件进行排序
  */
 export function sortByPeriod(

@@ -682,10 +682,16 @@ async function main() {
   );
 
   // 生成 PR 变更摘要文件，方便人工 Review
+  const beijingTime = new Date(
+    Date.parse(catalog.meta.lastSyncedAt) + 8 * 60 * 60 * 1000
+  )
+    .toISOString()
+    .slice(0, 19)
+    .replace("T", " ");
   const summaryLines: string[] = [
     `## 开源软件 TOP 榜每日同步报告`,
     ``,
-    `- **同步时间**: ${catalog.meta.lastSyncedAt}`,
+    `- **同步时间**: ${beijingTime} (UTC+8)`,
     `- **刷新已收录软件**: ${updatedCount} 款`,
     `- **AI 发现拟新增软件**: ${newlyAdded.length} 款`,
     `- **软件库总规模**: ${catalog.items.length} 款`,

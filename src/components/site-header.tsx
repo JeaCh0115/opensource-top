@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Sparkles, Flame } from "lucide-react";
+import { formatDateTime } from "@/lib/utils";
 import { ThemeToggle } from "./theme-toggle";
 
 interface SiteHeaderProps {
@@ -8,7 +9,7 @@ interface SiteHeaderProps {
 }
 
 export function SiteHeader({ totalCount, lastSyncedAt }: SiteHeaderProps) {
-  const formattedDate = lastSyncedAt ? lastSyncedAt.slice(0, 10) : null;
+  const formattedDateTime = lastSyncedAt ? formatDateTime(lastSyncedAt) : null;
 
   return (
     <header className="sticky top-0 z-40 w-full border-b border-border/80 bg-background/85 backdrop-blur-md">
@@ -35,10 +36,12 @@ export function SiteHeader({ totalCount, lastSyncedAt }: SiteHeaderProps) {
             <div className="hidden items-center gap-1.5 rounded-full border border-border bg-muted/50 px-3 py-1 text-xs text-muted-foreground md:flex">
               <Sparkles className="h-3.5 w-3.5 text-primary" />
               <span>已收录 {totalCount} 款开箱即用开源应用</span>
-              {formattedDate && (
+              {formattedDateTime && (
                 <>
                   <span className="text-border">·</span>
-                  <span>同步于 {formattedDate}</span>
+                  <span className="tabular-nums" title="北京时间 (UTC+8)">
+                    同步于 {formattedDateTime}
+                  </span>
                 </>
               )}
             </div>
