@@ -37,6 +37,31 @@ export const RankingPeriodEnum = z.enum([
 
 export type RankingPeriod = z.infer<typeof RankingPeriodEnum>;
 
+export const SoftwareTierEnum = z.enum(["top", "niche"]);
+export type SoftwareTier = z.infer<typeof SoftwareTierEnum>;
+
+export const NicheDiscoverySourceEnum = z.enum([
+  "github-search",
+  "show-hn",
+  "curated",
+]);
+export type NicheDiscoverySource = z.infer<typeof NicheDiscoverySourceEnum>;
+
+export const NicheSortOptionEnum = z.enum(["gem", "recent", "stars"]);
+export type NicheSortOption = z.infer<typeof NicheSortOptionEnum>;
+
+export const NicheMetricsSchema = z.object({
+  gemScore: z.number().min(0).max(100).default(75),
+  utilityScore: z.number().min(0).max(100).default(80),
+  discoverySource: NicheDiscoverySourceEnum.default("curated"),
+  hnPoints: z.number().int().min(0).optional(),
+  hnUrl: z.string().url().optional(),
+  graduatedFromNiche: z.boolean().optional(),
+  graduatedAt: z.string().optional(),
+});
+
+export type NicheMetrics = z.infer<typeof NicheMetricsSchema>;
+
 export const SoftwareUrlsSchema = z.object({
   repo: z.string().url(),
   download: z.string().url(),
@@ -63,6 +88,7 @@ export const SoftwareItemSchema = z.object({
   repo: z
     .string()
     .regex(/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/, "必须为 owner/repo 格式"),
+  tier: SoftwareTierEnum.default("top"),
   tagline: z.string().min(4).max(120),
   description: z.string().min(20),
   solves: z.array(z.string().min(4)).min(2).max(6),
@@ -81,6 +107,7 @@ export const SoftwareItemSchema = z.object({
   updatedAt: z.string().min(10),
   createdAt: z.string().min(10),
   trending: TrendingMetricsSchema,
+  niche: NicheMetricsSchema.optional(),
 });
 
 export type SoftwareItem = z.infer<typeof SoftwareItemSchema>;

@@ -7,25 +7,32 @@ import {
   ArrowUpRight,
   CheckCircle2,
   TrendingUp,
+  Gem,
+  Award,
 } from "lucide-react";
 import type { RankingPeriod, SoftwareItem } from "@/lib/schema";
-import { CATEGORY_MAP } from "@/lib/constants";
+import { CATEGORY_MAP, NICHE_SOURCE_LABELS } from "@/lib/constants";
 import { cn, formatCompactNumber, getPeriodDeltaBadge } from "@/lib/utils";
 import { Badge } from "@/components/ui/badge";
 
 interface SoftwareRankCardProps {
   item: SoftwareItem;
   rank: number;
-  period: RankingPeriod;
+  period?: RankingPeriod;
+  mode?: "top" | "niche";
 }
 
 export function SoftwareRankCard({
   item,
   rank,
-  period,
+  period = "daily",
+  mode = "top",
 }: SoftwareRankCardProps) {
   const categoryMeta = CATEGORY_MAP[item.category];
   const delta = getPeriodDeltaBadge(item, period);
+  const nicheSourceLabel = item.niche?.discoverySource
+    ? NICHE_SOURCE_LABELS[item.niche.discoverySource]
+    : null;
 
   const rankBadgeStyle =
     rank === 1
@@ -83,6 +90,24 @@ export function SoftwareRankCard({
             <Badge variant="subtle" className="hidden text-[11px] sm:inline-flex">
               {item.license}
             </Badge>
+            {mode === "top" && item.niche?.graduatedFromNiche && (
+              <Badge
+                variant="outline"
+                className="border-violet-500/30 bg-violet-500/10 text-[11px] text-violet-700 dark:text-violet-300"
+                title="该软件曾入选小众宝藏榜，因关注度突破门槛已毕业晋升至 TOP 榜"
+              >
+                <Award className="mr-1 h-3 w-3" />
+                黑马晋升
+              </Badge>
+            )}
+            {mode === "niche" && nicheSourceLabel && (
+              <Badge
+                variant="outline"
+                className="border-violet-500/25 bg-violet-500/10 text-[11px] text-violet-700 dark:text-violet-300"
+              >
+                {nicheSourceLabel}
+              </Badge>
+            )}
           </div>
 
           <p className="line-clamp-2 text-sm leading-relaxed text-muted-foreground">
@@ -125,7 +150,23 @@ export function SoftwareRankCard({
       <div className="flex shrink-0 flex-row items-center justify-between gap-3 border-t border-border/60 pt-3 sm:flex-col sm:items-end sm:border-t-0 sm:pt-0">
         {/* 热度与 Star 指标 */}
         <div className="flex items-center gap-2 sm:flex-col sm:items-end sm:gap-1">
-          {period !== "all-time" ? (
+          {mode === "niche" ? (
+            <>
+              <div className="inline-flex items-center gap-1 rounded-lg border border-violet-500/25 bg-violet-500/10 px-2.5 py-1 text-xs font-semibold text-violet-700 tabular-nums dark:text-violet-300">
+                <Gem className="h-3.5 w-3.5" />
+                <span>宝藏分 {item.niche?.gemScore ?? 80}</span>
+              </div>
+              <div className="inline-flex items-center gap-1.5 text-xs text-muted-foreground tabular-nums">
+                <span className="inline-flex items-center gap-1">
+                  <Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />
+                  {formatCompactNumber(item.stars)}
+                </span>
+                {item.niche?.hnPoints ? (
+                  <span>· HN {item.niche.hnPoints}↑</span>
+                ) : null}
+              </div>
+            </>
+          ) : period !== "all-time" ? (
             <>
               <div className="inline-flex items-center gap-1 rounded-lg border border-primary/20 bg-primary/10 px-2.5 py-1 text-xs font-semibold text-primary tabular-nums">
                 <TrendingUp className="h-3.5 w-3.5" />

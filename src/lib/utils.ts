@@ -1,6 +1,10 @@
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import type { RankingPeriod, SoftwareItem } from "./schema";
+import type {
+  NicheSortOption,
+  RankingPeriod,
+  SoftwareItem,
+} from "./schema";
 
 export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
@@ -117,5 +121,80 @@ export function getPeriodDeltaBadge(
     case "all-time":
     default:
       return { label: "总 Stars", value: item.stars };
+  }
+}
+
+/**
+ * 计算小众榜宝藏综合分（0 ~ 100）：让低星但高实用、近期活跃的工具也能排到前面
+ */
+export function computeGemScore(params: {
+  utilityScore: number;
+  stars: number;
+  updatedAt: string;
+  hnPoints?: number;
+  dailyStars?: number;
+}): number {
+  const { utilityScore, stars, updatedAt, hnPoints = 0, dailyStars = 0 } = params;
+  const inactiveDays = Math.max(
+    0,
+    (Date.now() - new Date(updatedAt).getTime()) / (1000 * 60 * 60 * 24)
+  );
+  // 近期维护活跃度（0 ~ 25分）
+  const activityScore =
+    inactiveDays <= 7
+      ? 25
+      : inactiveDays <= 30
+        ? 21
+        : inactiveDays <= 90
+          ? 14
+          : 6;
+
+  // AI 垂直痛点实用度（占 55 分）
+  const clampedUtility = Math.max(0, Math.min(100, utilityScore));
+  const utilityPart = (clampedUtility / 100) * 55;
+
+  // 社区与黑马增速信号（占 20 分，对数平滑避免 4900 星压死 200 星）
+  const starSignal = Math.min(10, (Math.log10(Math.max(stars, 50)) - 1.7) * 5);
+  const momentumSignal = Math.min(
+    10,
+    hnPoints > 0 ? Math.log10(hnPoints + 1) * 4.5 : Math.log10(dailyStars + 1) * 4
+  );
+
+  return Math.min(
+    100,
+    Math.round((utilityPart + activityScore + Math.max(0, starSignal) + momentumSignal) * 10) / 10
+  );
+}
+
+/**
+ * 对小众榜软件进行排序
+ */
+export function sortNicheItems(
+  items: SoftwareItem[],
+  sortBy: NicheSortOption
+): SoftwareItem[] {
+  const cloned = [...items];
+  switch (sortBy) {
+    case "recent":
+      return cloned.sort((a, b) => {
+        if (b.updatedAt !== a.updatedAt) {
+          return b.updatedAt.localeCompare(a.updatedAt);
+        }
+        return (b.niche?.gemScore ?? 0) - (a.niche?.gemScore ?? 0);
+      });
+    case "stars":
+      return cloned.sort((a, b) => {
+        const scoreA = a.stars + (a.niche?.hnPoints ?? 0) * 5;
+        const scoreB = b.stars + (b.niche?.hnPoints ?? 0) * 5;
+        return scoreB - scoreA;
+      });
+    case "gem":
+    default:
+      return cloned.sort((a, b) => {
+        const ga = a.niche?.gemScore ?? 0;
+        const gb = b.niche?.gemScore ?? 0;
+        if (gb !== ga) return gb - ga;
+        return b.updatedAt.localeCompare(a.updatedAt);
+      });
   }
 }

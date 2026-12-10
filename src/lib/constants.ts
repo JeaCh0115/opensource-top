@@ -1,4 +1,10 @@
-import type { Category, Platform, RankingPeriod } from "./schema";
+import type {
+  Category,
+  NicheDiscoverySource,
+  NicheSortOption,
+  Platform,
+  RankingPeriod,
+} from "./schema";
 
 export interface CategoryMeta {
   id: Category;
@@ -116,5 +122,39 @@ export const RANKING_PERIODS: RankingPeriodMeta[] = [
     label: "总榜",
     englishLabel: "All-Time",
     subtitle: "历史累计 GitHub Stars 总榜殿堂级开源软件",
+  },
+];
+
+export const NICHE_GRADUATION_STARS = 5000;
+
+export const NICHE_SOURCE_LABELS: Record<NicheDiscoverySource, string> = {
+  "show-hn": "Show HN 极客新品",
+  "github-search": "GitHub 黑马挖掘",
+  curated: "编辑精选宝藏",
+};
+
+export const NICHE_SORT_OPTIONS: Array<{
+  id: NicheSortOption;
+  label: string;
+  englishLabel: string;
+  subtitle: string;
+}> = [
+  {
+    id: "gem",
+    label: "宝藏综合榜",
+    englishLabel: "Gem Score",
+    subtitle: "综合 AI 垂直实用分、近期维护活跃度与社区信号（100 ~ 5,000 Stars）",
+  },
+  {
+    id: "recent",
+    label: "近期最活跃",
+    englishLabel: "Recently Updated",
+    subtitle: "按代码仓库最近提交维护时间倒序排列，优先发现保持迭代的实用小工具",
+  },
+  {
+    id: "stars",
+    label: "小众人气榜",
+    englishLabel: "Rising Stars",
+    subtitle: "在未出圈区间（< 5,000 Stars）内按社区星标数与 HN 热度排列",
   },
 ];

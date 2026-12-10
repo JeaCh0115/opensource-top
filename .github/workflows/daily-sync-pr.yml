@@ -34,7 +34,8 @@ jobs:
           LLM_MODEL: ${{ vars.LLM_MODEL || 'gpt-4o-mini' }}
           LLM_FALLBACK_MODEL: ${{ vars.LLM_FALLBACK_MODEL || '' }}
           LLM_MIN_INTERVAL_MS: ${{ vars.LLM_MIN_INTERVAL_MS || '' }}
-          MAX_NEW_CANDIDATES: ${{ vars.MAX_NEW_CANDIDATES || '8' }}
+          MAX_NEW_CANDIDATES: ${{ vars.MAX_NEW_CANDIDATES || '5' }}
+          MAX_NICHE_CANDIDATES: ${{ vars.MAX_NICHE_CANDIDATES || '3' }}
         run: npm run sync:data
 
       - name: 校验数据 Schema

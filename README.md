@@ -42,6 +42,7 @@ npm run sync:data
      - `LLM_MODEL`（默认 `gpt-4o-mini`；Gemini 可填 `gemini-4-hydrogen` 或 `gemini-3.8-flash`）
      - `LLM_FALLBACK_MODEL`（可选，主模型遇到 `503/429` 限流或耗尽时的备用降级队列，支持逗号分隔，如 `gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite`）
      - `LLM_MIN_INTERVAL_MS`（可选，同一模型最小请求间隔毫秒数；Gemini 端点默认自动设为 `13500` 以适配 `5 RPM` 限额）
-     - `MAX_NEW_CANDIDATES`（默认 `8`，Gemini 免费层建议设为 `5~8`）
+     - `MAX_NEW_CANDIDATES`（TOP 榜每日最多 AI 审核候选数，默认 `5`）
+     - `MAX_NICHE_CANDIDATES`（小众宝藏榜每日最多 AI 审核候选数，默认 `3`，两者合计默认 8 次以适配 Gemini 限额）
      - `CUSTOM_BASE_PATH`（若绑定了自定义域名需部署在根路径，可设置为 `root`；其他子路径填如 `/opensource-top`）
 3. 每天自动生成的 PR 位于 `chore/daily-sync` 分支，确认审核无误后点击 **Merge pull request** 即可自动触发 GitHub Pages 重新部署。

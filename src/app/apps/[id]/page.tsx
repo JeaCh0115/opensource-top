@@ -16,14 +16,22 @@ import {
   Star,
   Tag,
   TrendingUp,
+  Gem,
+  Award,
+  MessageSquare,
 } from "lucide-react";
 import {
   getAllSoftware,
   getCatalog,
+  getNicheSoftware,
   getRelatedSoftware,
   getSoftwareById,
 } from "@/lib/catalog";
-import { CATEGORY_MAP } from "@/lib/constants";
+import {
+  CATEGORY_MAP,
+  NICHE_GRADUATION_STARS,
+  NICHE_SOURCE_LABELS,
+} from "@/lib/constants";
 import { formatCompactNumber, formatDate } from "@/lib/utils";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
@@ -64,6 +72,8 @@ export default async function AppDetailPage({ params }: AppDetailPageProps) {
   }
 
   const catalog = getCatalog();
+  const nicheCount = getNicheSoftware().length;
+  const isNiche = item.tier === "niche";
   const categoryMeta = CATEGORY_MAP[item.category];
   const related = getRelatedSoftware(item, 3);
   const paragraphs = item.description.split(/\n\s*\n/).filter(Boolean);
@@ -72,6 +82,7 @@ export default async function AppDetailPage({ params }: AppDetailPageProps) {
     <div className="flex min-h-screen flex-col">
       <SiteHeader
         totalCount={catalog.items.length}
+        nicheCount={nicheCount}
         lastSyncedAt={catalog.meta.lastSyncedAt}
       />
 
@@ -79,11 +90,13 @@ export default async function AppDetailPage({ params }: AppDetailPageProps) {
         {/* 返回导航 */}
         <div className="mb-6">
           <Link
-            href="/"
+            href={isNiche ? "/niche/" : "/"}
             className="inline-flex items-center gap-1.5 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
           >
             <ArrowLeft className="h-4 w-4" />
-            <span>返回开源软件 TOP 榜</span>
+            <span>
+              {isNiche ? "返回小众宝藏榜" : "返回开源软件 TOP 榜"}
+            </span>
           </Link>
         </div>
 
@@ -108,6 +121,24 @@ export default async function AppDetailPage({ params }: AppDetailPageProps) {
                     {item.latestVersion}
                   </Badge>
                   <Badge variant="outline">{categoryMeta.label}</Badge>
+                  {isNiche && (
+                    <Badge
+                      variant="outline"
+                      className="border-violet-500/30 bg-violet-500/10 text-violet-700 dark:text-violet-300"
+                    >
+                      <Gem className="mr-1 h-3 w-3" />
+                      小众宝藏榜
+                    </Badge>
+                  )}
+                  {!isNiche && item.niche?.graduatedFromNiche && (
+                    <Badge
+                      variant="outline"
+                      className="border-violet-500/30 bg-violet-500/10 text-violet-700 dark:text-violet-300"
+                    >
+                      <Award className="mr-1 h-3 w-3" />
+                      黑马晋升 TOP 榜
+                    </Badge>
+                  )}
                 </div>
                 <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">
                   {item.tagline}
@@ -164,6 +195,17 @@ export default async function AppDetailPage({ params }: AppDetailPageProps) {
               >
                 <Globe className="h-4 w-4" />
                 <span>官方网站</span>
+              </a>
+            )}
+            {item.niche?.hnUrl && (
+              <a
+                href={item.niche.hnUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex h-10 items-center gap-2 rounded-xl border border-orange-500/30 bg-orange-500/10 px-4 text-sm font-medium text-orange-700 transition-colors hover:bg-orange-500/15 dark:text-orange-300"
+              >
+                <MessageSquare className="h-4 w-4" />
+                <span>Show HN 讨论</span>
               </a>
             )}
           </div>
@@ -322,44 +364,92 @@ export default async function AppDetailPage({ params }: AppDetailPageProps) {
             </section>
 
             {/* 榜单排名概览 */}
-            <section className="rounded-2xl border border-border bg-card p-6 space-y-3">
-              <h2 className="text-base font-bold">各榜单表现</h2>
-              <div className="space-y-2 text-xs">
-                <div className="flex items-center justify-between rounded-lg bg-muted/50 px-3 py-2">
-                  <span className="text-muted-foreground">日榜热度增量</span>
-                  <span className="font-semibold tabular-nums">
-                    +{item.trending.dailyStars} Stars
-                    {item.trending.dailyRank
-                      ? ` (#${item.trending.dailyRank})`
-                      : ""}
-                  </span>
+            {isNiche && item.niche ? (
+              <section className="rounded-2xl border border-violet-500/25 bg-card p-6 space-y-3">
+                <h2 className="flex items-center gap-1.5 text-base font-bold">
+                  <Gem className="h-4 w-4 text-violet-500" />
+                  <span>小众宝藏指数</span>
+                </h2>
+                <div className="space-y-2 text-xs">
+                  <div className="flex items-center justify-between rounded-lg bg-violet-500/10 px-3 py-2">
+                    <span className="text-muted-foreground">宝藏综合分</span>
+                    <span className="font-bold text-violet-700 tabular-nums dark:text-violet-300">
+                      {item.niche.gemScore} / 100
+                    </span>
+                  </div>
+                  <div className="flex items-center justify-between rounded-lg bg-muted/50 px-3 py-2">
+                    <span className="text-muted-foreground">垂直实用评估</span>
+                    <span className="font-semibold tabular-nums">
+                      {item.niche.utilityScore} / 100
+                    </span>
+                  </div>
+                  <div className="flex items-center justify-between rounded-lg bg-muted/50 px-3 py-2">
+                    <span className="text-muted-foreground">发现渠道</span>
+                    <span className="font-semibold">
+                      {NICHE_SOURCE_LABELS[item.niche.discoverySource]}
+                    </span>
+                  </div>
+                  <div className="rounded-lg bg-muted/50 px-3 py-2.5 space-y-1.5">
+                    <div className="flex items-center justify-between">
+                      <span className="text-muted-foreground">
+                        晋升 TOP 榜进度
+                      </span>
+                      <span className="font-semibold tabular-nums">
+                        {item.stars.toLocaleString()} /{" "}
+                        {NICHE_GRADUATION_STARS.toLocaleString()} ★
+                      </span>
+                    </div>
+                    <div className="h-1.5 w-full overflow-hidden rounded-full bg-muted">
+                      <div
+                        className="h-full rounded-full bg-violet-500"
+                        style={{
+                          width: `${Math.min(100, Math.round((item.stars / NICHE_GRADUATION_STARS) * 100))}%`,
+                        }}
+                      />
+                    </div>
+                  </div>
                 </div>
-                <div className="flex items-center justify-between rounded-lg bg-muted/50 px-3 py-2">
-                  <span className="text-muted-foreground">周榜热度增量</span>
-                  <span className="font-semibold tabular-nums">
-                    +{item.trending.weeklyStars} Stars
-                    {item.trending.weeklyRank
-                      ? ` (#${item.trending.weeklyRank})`
-                      : ""}
-                  </span>
+              </section>
+            ) : (
+              <section className="rounded-2xl border border-border bg-card p-6 space-y-3">
+                <h2 className="text-base font-bold">各榜单表现</h2>
+                <div className="space-y-2 text-xs">
+                  <div className="flex items-center justify-between rounded-lg bg-muted/50 px-3 py-2">
+                    <span className="text-muted-foreground">日榜热度增量</span>
+                    <span className="font-semibold tabular-nums">
+                      +{item.trending.dailyStars} Stars
+                      {item.trending.dailyRank
+                        ? ` (#${item.trending.dailyRank})`
+                        : ""}
+                    </span>
+                  </div>
+                  <div className="flex items-center justify-between rounded-lg bg-muted/50 px-3 py-2">
+                    <span className="text-muted-foreground">周榜热度增量</span>
+                    <span className="font-semibold tabular-nums">
+                      +{item.trending.weeklyStars} Stars
+                      {item.trending.weeklyRank
+                        ? ` (#${item.trending.weeklyRank})`
+                        : ""}
+                    </span>
+                  </div>
+                  <div className="flex items-center justify-between rounded-lg bg-muted/50 px-3 py-2">
+                    <span className="text-muted-foreground">月榜热度增量</span>
+                    <span className="font-semibold tabular-nums">
+                      +{item.trending.monthlyStars} Stars
+                      {item.trending.monthlyRank
+                        ? ` (#${item.trending.monthlyRank})`
+                        : ""}
+                    </span>
+                  </div>
+                  <div className="flex items-center justify-between rounded-lg bg-muted/50 px-3 py-2">
+                    <span className="text-muted-foreground">年度综合热度</span>
+                    <span className="font-semibold tabular-nums">
+                      {Math.round(item.trending.yearlyScore)}
+                    </span>
+                  </div>
                 </div>
-                <div className="flex items-center justify-between rounded-lg bg-muted/50 px-3 py-2">
-                  <span className="text-muted-foreground">月榜热度增量</span>
-                  <span className="font-semibold tabular-nums">
-                    +{item.trending.monthlyStars} Stars
-                    {item.trending.monthlyRank
-                      ? ` (#${item.trending.monthlyRank})`
-                      : ""}
-                  </span>
-                </div>
-                <div className="flex items-center justify-between rounded-lg bg-muted/50 px-3 py-2">
-                  <span className="text-muted-foreground">年度综合热度</span>
-                  <span className="font-semibold tabular-nums">
-                    {Math.round(item.trending.yearlyScore)}
-                  </span>
-                </div>
-              </div>
-            </section>
+              </section>
+            )}
           </aside>
         </div>
 
