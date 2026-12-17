@@ -8,6 +8,10 @@ permissions:
   contents: write
   pull-requests: write
 
+concurrency:
+  group: "pr-moderate-${{ github.event.issue.number }}"
+  cancel-in-progress: false
+
 jobs:
   moderate-pr:
     if: |
@@ -70,8 +74,10 @@ jobs:
         env:
           MOD_ACTION: ${{ steps.parse.outputs.action }}
           MOD_TARGETS: ${{ steps.parse.outputs.targets }}
+          BASE_BRANCH: ${{ steps.parse.outputs.base_ref }}
           BASE_REF: origin/${{ steps.parse.outputs.base_ref }}
         run: |
+          git fetch origin "${BASE_BRANCH}:refs/remotes/origin/${BASE_BRANCH}"
           npx tsx scripts/moderate-software.ts "$MOD_ACTION" --targets "$MOD_TARGETS" --base-ref "$BASE_REF"
 
       - name: 校验数据与静态构建
