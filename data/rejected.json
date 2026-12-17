@@ -1,7 +1,141 @@
 {
   "meta": {
-    "updatedAt": "2026-12-16T00:00:00.000Z",
-    "totalCount": 0
+    "updatedAt": "2026-12-17T01:34:08.138Z",
+    "totalCount": 19
   },
-  "items": []
+  "items": [
+    {
+      "repo": "immich-app/immich",
+      "id": "immich",
+      "name": "Immich",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "dbeaver/dbeaver",
+      "id": "dbeaver",
+      "name": "DBeaver Community",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "AlistGo/alist",
+      "id": "alist",
+      "name": "AList",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "dani-garcia/vaultwarden",
+      "id": "vaultwarden",
+      "name": "Vaultwarden",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "bitwarden/clients",
+      "id": "bitwarden-clients",
+      "name": "Bitwarden",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "keepassxc/keepassxc",
+      "id": "keepassxc",
+      "name": "KeePassXC",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "id": "context-mode",
+      "name": "Context Mode",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "id": "locally-uncensored",
+      "name": "Locally Uncensored",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "jesdga95/basalt",
+      "id": "basalt",
+      "name": "Basalt",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "andrewyng/openworker",
+      "id": "openworker",
+      "name": "OpenWorker",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "jundot/omlx",
+      "id": "omlx",
+      "name": "oMLX",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "bitcoin/bitcoin",
+      "id": "bitcoin",
+      "name": "Bitcoin Core",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "ArnasDon/wacrm",
+      "id": "wacrm",
+      "name": "wacrm",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "ethanplusai/sellbird",
+      "id": "sellbird",
+      "name": "Sellbird",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "Infisical/infisical",
+      "id": "infisical",
+      "name": "Infisical",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "Asymptote-Labs/agent-beacon",
+      "id": "agent-beacon",
+      "name": "Beacon",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "id": "pathofbuilding-poe2",
+      "name": "Path of Building 2",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "id": "ponytail",
+      "name": "Ponytail",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "id": "hentai-park",
+      "name": "HentaiPark",
+      "reason": "部分软件设计色情、隐私等问题",
+      "rejectedAt": "2026-12-17"
+    }
+  ]
 }
