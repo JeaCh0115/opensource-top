@@ -1,0 +1,84 @@
+name: 下架并拉黑已发布软件
+
+on:
+  workflow_dispatch:
+    inputs:
+      targets:
+        description: "要下架的软件 ID 或 owner/repo（多个用逗号或空格分隔，如 unsloth, ruflo）"
+        required: true
+        type: string
+      add_to_blacklist:
+        description: "是否加入黑名单（防止每日抓榜再次推荐）"
+        required: true
+        default: true
+        type: boolean
+      reason:
+        description: "下架原因备注"
+        required: false
+        default: "人工下架清理"
+        type: string
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  remove-and-redeploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main 分支
+        uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: 配置 Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+          cache: "npm"
+
+      - name: 安装依赖
+        run: npm ci
+
+      - name: 执行软件下架与黑名单更新
+        env:
+          TARGETS: ${{ inputs.targets }}
+          REASON: ${{ inputs.reason }}
+          ADD_BLACKLIST: ${{ inputs.add_to_blacklist }}
+        run: |
+          if [ "$ADD_BLACKLIST" = "true" ]; then
+            npx tsx scripts/moderate-software.ts reject --targets "$TARGETS" --reason "$REASON"
+          else
+            npx tsx scripts/moderate-software.ts reject --targets "$TARGETS" --reason "$REASON" --no-blacklist
+          fi
+
+      - name: 校验数据与构建检查
+        run: |
+          npm run validate:data
+          npm run typecheck
+
+      - name: 提交下架变更至 main
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/software.json data/rejected.json
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "chore(data): 手动下架指定软件"
+            git push origin main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 触发 GitHub Pages 重新构建部署
+        if: steps.commit.outputs.changed == 'true'
+        uses: actions/github-script@v8
+        with:
+          script: |
+            await github.rest.actions.createWorkflowDispatch({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              workflow_id: "deploy-pages.yml",
+              ref: "main",
+            });

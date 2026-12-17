@@ -10,7 +10,8 @@
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
     "sync:data": "tsx scripts/sync-rankings.ts",
-    "validate:data": "tsx scripts/validate-data.ts"
+    "validate:data": "tsx scripts/validate-data.ts",
+    "remove:app": "tsx scripts/moderate-software.ts reject"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",

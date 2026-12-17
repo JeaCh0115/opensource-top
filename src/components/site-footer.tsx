@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export function SiteFooter() {
   return (
     <footer className="mt-16 border-t border-border/70 bg-muted/25 py-8">
@@ -13,7 +15,12 @@ export function SiteFooter() {
         <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
           <span>日/周/月榜映射 GitHub Trending</span>
           <span>·</span>
-          <span>静态构建于 Next.js</span>
+          <Link
+            href="/manage/"
+            className="font-medium text-foreground/80 underline-offset-4 transition-colors hover:text-primary hover:underline"
+          >
+            下架与审核管理
+          </Link>
         </div>
       </div>
     </footer>

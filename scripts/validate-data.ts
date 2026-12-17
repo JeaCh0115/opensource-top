@@ -1,8 +1,12 @@
 import fs from "node:fs";
 import path from "node:path";
-import { SoftwareCatalogSchema } from "../src/lib/schema";
+import {
+  RejectedCatalogSchema,
+  SoftwareCatalogSchema,
+} from "../src/lib/schema";
 
 const CATALOG_PATH = path.join(process.cwd(), "data", "software.json");
+const REJECTED_PATH = path.join(process.cwd(), "data", "rejected.json");
 
 function main() {
   if (!fs.existsSync(CATALOG_PATH)) {
@@ -34,6 +38,16 @@ function main() {
     throw new Error(
       `meta.totalCount (${parsed.meta.totalCount}) 与实际条目数 (${parsed.items.length}) 不一致`
     );
+  }
+
+  if (fs.existsSync(REJECTED_PATH)) {
+    const rawRejected = fs.readFileSync(REJECTED_PATH, "utf-8");
+    const parsedRejected = RejectedCatalogSchema.parse(JSON.parse(rawRejected));
+    if (parsedRejected.meta.totalCount !== parsedRejected.items.length) {
+      throw new Error(
+        `rejected.json meta.totalCount (${parsedRejected.meta.totalCount}) 与实际条目数 (${parsedRejected.items.length}) 不一致`
+      );
+    }
   }
 
   console.log(

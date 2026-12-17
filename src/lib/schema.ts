@@ -122,3 +122,25 @@ export const SoftwareCatalogSchema = z.object({
 });
 
 export type SoftwareCatalog = z.infer<typeof SoftwareCatalogSchema>;
+
+export const RejectedRepoEntrySchema = z.object({
+  repo: z
+    .string()
+    .regex(/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/, "必须为 owner/repo 格式"),
+  id: z.string().optional(),
+  name: z.string().optional(),
+  reason: z.string().optional(),
+  rejectedAt: z.string().min(10),
+});
+
+export type RejectedRepoEntry = z.infer<typeof RejectedRepoEntrySchema>;
+
+export const RejectedCatalogSchema = z.object({
+  meta: z.object({
+    updatedAt: z.string(),
+    totalCount: z.number().int().min(0),
+  }),
+  items: z.array(RejectedRepoEntrySchema),
+});
+
+export type RejectedCatalog = z.infer<typeof RejectedCatalogSchema>;

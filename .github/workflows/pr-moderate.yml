@@ -1,0 +1,106 @@
+name: PR 评论快捷剔除与保留 (/keep /reject)
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  moderate-pr:
+    if: |
+      github.event.issue.pull_request != null &&
+      (
+        github.event.comment.author_association == 'OWNER' ||
+        github.event.comment.author_association == 'MEMBER' ||
+        github.event.comment.author_association == 'COLLABORATOR'
+      ) &&
+      (
+        startsWith(github.event.comment.body, '/reject') ||
+        startsWith(github.event.comment.body, '/keep')
+      )
+    runs-on: ubuntu-latest
+    steps:
+      - name: 解析 PR 分支与评论指令
+        id: parse
+        uses: actions/github-script@v8
+        env:
+          COMMENT_BODY: ${{ github.event.comment.body }}
+        with:
+          script: |
+            const body = (process.env.COMMENT_BODY || "").trim();
+            const firstLine = body.split(/\r?\n/)[0].trim();
+            const match = firstLine.match(/^\/(reject|keep)\s+(.+)$/i);
+            if (!match) {
+              core.setFailed("指令格式不正确，请使用 `/keep id1, id2` 或 `/reject id3, id4`。");
+              return;
+            }
+            const pr = await github.rest.pulls.get({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              pull_number: context.issue.number,
+            });
+            if (pr.data.state !== "open") {
+              core.setFailed("当前 PR 已关闭，无法修改。");
+              return;
+            }
+            core.setOutput("action", match[1].toLowerCase());
+            core.setOutput("targets", match[2].trim());
+            core.setOutput("head_ref", pr.data.head.ref);
+            core.setOutput("base_ref", pr.data.base.ref);
+
+      - name: Checkout PR 分支
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ steps.parse.outputs.head_ref }}
+          fetch-depth: 0
+
+      - name: 配置 Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+          cache: "npm"
+
+      - name: 安装依赖
+        run: npm ci
+
+      - name: 执行软件裁剪与黑名单记录
+        env:
+          MOD_ACTION: ${{ steps.parse.outputs.action }}
+          MOD_TARGETS: ${{ steps.parse.outputs.targets }}
+          BASE_REF: origin/${{ steps.parse.outputs.base_ref }}
+        run: |
+          npx tsx scripts/moderate-software.ts "$MOD_ACTION" --targets "$MOD_TARGETS" --base-ref "$BASE_REF"
+
+      - name: 校验数据与静态构建
+        run: |
+          npm run validate:data
+          npm run typecheck
+          npm run build
+
+      - name: 提交变更回 PR 分支
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/software.json data/rejected.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): PR 审核筛选更新 (${{ steps.parse.outputs.action }})"
+            git push origin "HEAD:${{ steps.parse.outputs.head_ref }}"
+          fi
+
+      - name: 在 PR 评论区反馈处理结果
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const fs = require("node:fs");
+            const report = fs.existsSync("moderate-report.md")
+              ? fs.readFileSync("moderate-report.md", "utf8")
+              : "处理完成。";
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: `${report}\n数据校验与静态构建均已通过，可直接点击 **Merge pull request** 合并上线。`,
+            });

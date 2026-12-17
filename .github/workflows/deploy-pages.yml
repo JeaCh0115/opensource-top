@@ -49,6 +49,7 @@ jobs:
       - name: 静态导出 Next.js 站点
         env:
           NEXT_PUBLIC_BASE_PATH: ${{ steps.basepath.outputs.value }}
+          NEXT_PUBLIC_GITHUB_REPO: ${{ github.repository }}
         run: npm run build
 
       - name: 上传 Pages 构建产物

@@ -1,17 +1,31 @@
 import fs from "node:fs";
 import path from "node:path";
 import {
+  RejectedCatalogSchema,
   SoftwareCatalogSchema,
+  type RejectedCatalog,
   type SoftwareCatalog,
   type SoftwareItem,
 } from "./schema";
 
 const CATALOG_PATH = path.join(process.cwd(), "data", "software.json");
+const REJECTED_PATH = path.join(process.cwd(), "data", "rejected.json");
 
 export function getCatalog(): SoftwareCatalog {
   const raw = fs.readFileSync(CATALOG_PATH, "utf-8");
   const parsed = JSON.parse(raw);
   return SoftwareCatalogSchema.parse(parsed);
+}
+
+export function getRejectedCatalog(): RejectedCatalog {
+  if (!fs.existsSync(REJECTED_PATH)) {
+    return {
+      meta: { updatedAt: "", totalCount: 0 },
+      items: [],
+    };
+  }
+  const raw = fs.readFileSync(REJECTED_PATH, "utf-8");
+  return RejectedCatalogSchema.parse(JSON.parse(raw));
 }
 
 export function getAllSoftware(): SoftwareItem[] {

@@ -46,3 +46,9 @@ npm run sync:data
      - `MAX_NICHE_CANDIDATES`（小众宝藏榜每日最多 AI 审核候选数，默认 `3`，两者合计默认 8 次以适配 Gemini 限额）
      - `CUSTOM_BASE_PATH`（若绑定了自定义域名需部署在根路径，可设置为 `root`；其他子路径填如 `/opensource-top`）
 3. 每天自动生成的 PR 位于 `chore/daily-sync` 分支，确认审核无误后点击 **Merge pull request** 即可自动触发 GitHub Pages 重新部署。
+
+## 软件下架与 PR 审核裁剪
+
+- **PR 审核阶段快速筛选**：在每日 PR 评论区直接回复 `/keep id1, id2, ...`（仅保留选中软件，自动删除其余新增并加入黑名单）或 `/reject id3, id4`（剔除指定软件），机器人会自动清理 `data/software.json`、记录黑名单 `data/rejected.json` 并校验通过。
+- **已发布软件下架**：可访问站内 `/manage/` 页面勾选需要下架的软件，一键复制 ID 后在 GitHub **Actions -> 下架并拉黑已发布软件 -> Run workflow** 执行，自动从榜单移除并重新部署；也可在本地运行 `npm run remove:app -- <id或repo>`。
+- **黑名单防复发**：所有被下架或审核剔除的仓库均保存在 `data/rejected.json`，每日抓榜将自动跳过，如需恢复可运行 `npx tsx scripts/moderate-software.ts unblock owner/repo`。

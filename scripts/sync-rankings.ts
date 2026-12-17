@@ -4,6 +4,7 @@ import * as cheerio from "cheerio";
 import {
   CategoryEnum,
   PlatformEnum,
+  RejectedCatalogSchema,
   SoftwareCatalogSchema,
   SoftwareItemSchema,
   type NicheDiscoverySource,
@@ -15,6 +16,7 @@ import { NICHE_GRADUATION_STARS } from "../src/lib/constants";
 import { computeGemScore } from "../src/lib/utils";
 
 const CATALOG_PATH = path.join(process.cwd(), "data", "software.json");
+const REJECTED_PATH = path.join(process.cwd(), "data", "rejected.json");
 const PR_SUMMARY_PATH = path.join(process.cwd(), "pr-summary.md");
 
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN || "";
@@ -837,13 +839,27 @@ async function main() {
     }
   }
 
-  // 3. 发现并 AI 提炼新候选软件（TOP 榜 + 小众宝藏榜）
-  const existingRepos = new Set(
-    catalog.items.map((item) => item.repo.toLowerCase())
-  );
+  // 3. 发现并 AI 提炼新候选软件（TOP 榜 + 小众宝藏榜），自动排除已入库与黑名单仓库
+  const rejectedRepos = new Set<string>();
+  if (fs.existsSync(REJECTED_PATH)) {
+    const rejected = RejectedCatalogSchema.parse(
+      JSON.parse(fs.readFileSync(REJECTED_PATH, "utf-8"))
+    );
+    for (const r of rejected.items) {
+      rejectedRepos.add(r.repo.toLowerCase());
+    }
+  }
+  const existingRepos = new Set<string>([
+    ...catalog.items.map((item) => item.repo.toLowerCase()),
+    ...rejectedRepos,
+  ]);
   const existingIds = new Set(catalog.items.map((item) => item.id));
   const newlyAddedTop: SoftwareItem[] = [];
   const newlyAddedNiche: SoftwareItem[] = [];
+
+  if (rejectedRepos.size > 0) {
+    console.log(`已加载黑名单仓库 ${rejectedRepos.size} 个，抓榜时将自动跳过。`);
+  }
 
   if (LLM_API_KEY) {
     console.log(
@@ -1023,11 +1039,13 @@ async function main() {
   if (newlyAddedTop.length > 0) {
     summaryLines.push(`### TOP 榜新增候选审核清单`);
     summaryLines.push(``);
-    summaryLines.push(`| 软件名 | 仓库 | 分类 | Stars | 简介 | 平替商业软件 |`);
-    summaryLines.push(`| --- | --- | --- | --- | --- | --- |`);
+    summaryLines.push(
+      `| ID | 软件名 | 仓库 | 分类 | Stars | 简介 | 平替商业软件 |`
+    );
+    summaryLines.push(`| --- | --- | --- | --- | --- | --- | --- |`);
     for (const item of newlyAddedTop) {
       summaryLines.push(
-        `| **${item.name}** | [${item.repo}](${item.urls.repo}) | \`${item.category}\` | ${item.stars.toLocaleString()} | ${item.tagline.replace(/\|/g, "\\|")} | ${item.alternativeTo.join(", ") || "-"} |`
+        `| \`${item.id}\` | **${item.name}** | [${item.repo}](${item.urls.repo}) | \`${item.category}\` | ${item.stars.toLocaleString()} | ${item.tagline.replace(/\|/g, "\\|")} | ${item.alternativeTo.join(", ") || "-"} |`
       );
     }
     summaryLines.push(``);
@@ -1037,14 +1055,30 @@ async function main() {
     summaryLines.push(`### 小众宝藏榜新增候选审核清单`);
     summaryLines.push(``);
     summaryLines.push(
-      `| 软件名 | 仓库 | 发现来源 | Stars | 宝藏分 | 简介 |`
+      `| ID | 软件名 | 仓库 | 发现来源 | Stars | 宝藏分 | 简介 |`
     );
-    summaryLines.push(`| --- | --- | --- | --- | --- | --- |`);
+    summaryLines.push(`| --- | --- | --- | --- | --- | --- | --- |`);
     for (const item of newlyAddedNiche) {
       summaryLines.push(
-        `| **${item.name}** | [${item.repo}](${item.urls.repo}) | \`${item.niche?.discoverySource || "curated"}\` | ${item.stars.toLocaleString()} | **${item.niche?.gemScore ?? 80}** | ${item.tagline.replace(/\|/g, "\\|")} |`
+        `| \`${item.id}\` | **${item.name}** | [${item.repo}](${item.urls.repo}) | \`${item.niche?.discoverySource || "curated"}\` | ${item.stars.toLocaleString()} | **${item.niche?.gemScore ?? 80}** | ${item.tagline.replace(/\|/g, "\\|")} |`
       );
     }
+    summaryLines.push(``);
+  }
+
+  const allNew = [...newlyAddedTop, ...newlyAddedNiche];
+  if (allNew.length > 0) {
+    const sampleIds = allNew
+      .slice(0, 3)
+      .map((i) => i.id)
+      .join(", ");
+    summaryLines.push(`> **PR 审核快捷删减指令（无需手改 JSON）**：`);
+    summaryLines.push(
+      `> - **只保留选中的（其余本次新增自动删掉并拉黑）**：在下方评论区回复 \`/keep ${sampleIds}\``
+    );
+    summaryLines.push(
+      `> - **指定剔除某几款（其余保留）**：在下方评论区回复 \`/reject ${allNew[0].id}\``
+    );
     summaryLines.push(``);
   }
 
