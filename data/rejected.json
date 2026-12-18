@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAt": "2026-12-17T01:34:08.138Z",
-    "totalCount": 19
+    "updatedAt": "2026-12-18T02:13:24.648Z",
+    "totalCount": 20
   },
   "items": [
     {
@@ -136,6 +136,13 @@
       "name": "HentaiPark",
       "reason": "部分软件设计色情、隐私等问题",
       "rejectedAt": "2026-12-17"
+    },
+    {
+      "repo": "danieldaeschle/rusty-teams",
+      "id": "rusty-teams",
+      "name": "Rusty Teams",
+      "reason": "人工审核下架剔除",
+      "rejectedAt": "2026-12-18"
     }
   ]
 }
