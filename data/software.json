@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSyncedAt": "2026-12-17T20:20:17.993Z",
-    "totalCount": 57,
+    "lastSyncedAt": "2026-12-18T02:13:24.648Z",
+    "totalCount": 56,
     "sources": [
       "GitHub Trending (Daily/Weekly/Monthly)",
       "GitHub REST API",
@@ -3129,57 +3129,6 @@
         "discoverySource": "show-hn",
         "hnPoints": 1,
         "hnUrl": "https://news.ycombinator.com/item?id=50903377"
-      }
-    },
-    {
-      "id": "rusty-teams",
-      "name": "Rusty Teams",
-      "repo": "danieldaeschle/rusty-teams",
-      "tier": "top",
-      "tagline": "基于 Rust 构建的极速原生 Microsoft Teams 跨平台桌面客户端",
-      "description": "Rusty Teams 是一款使用 Rust 语言和 GPUI 框架开发的第三方原生 Microsoft Teams 桌面客户端，全面支持 Windows、macOS 与 Linux 平台。它通过本地缓存秒级启动并与 Teams 实时接口同步，无需额外配置即可直接登录企业工作账号，且登录凭证完全保留在本地系统钥匙串或认证会话中，兼顾轻量化性能与账号安全。\n\n在功能体验上，它不仅完整支持频道帖文、聊天文件夹、已读回执与离线全文搜索等高频协作需求，还提供 Ctrl+K 快速切换、Markdown 富文本输入、定时发送以及 Outlook 与 Google 日历聚合视图。此外，软件内置了默认关闭的本地 MCP 服务接口以配合 AI 助手辅助起草回复（目前音视频通话与会议功能仍处于早期实验阶段）。",
-      "solves": [
-        "官方 Microsoft Teams 客户端基于 Web 技术导致内存占用高、界面卡顿的问题",
-        "Linux 桌面用户缺乏官方原生 Teams 客户端可用的痛点",
-        "日常办公沟通中缺少离线全文检索、快捷键盘导航与 AI 辅助工具集成的不足"
-      ],
-      "category": "productivity",
-      "tags": [
-        "团队协作",
-        "桌面客户端",
-        "Rust"
-      ],
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "alternativeTo": [
-        "Microsoft Teams"
-      ],
-      "urls": {
-        "repo": "https://github.com/danieldaeschle/rusty-teams",
-        "download": "https://github.com/danieldaeschle/rusty-teams/releases",
-        "docs": "https://github.com/danieldaeschle/rusty-teams#readme",
-        "homepage": "http://rusty-teams.app/"
-      },
-      "logo": "https://github.com/danieldaeschle.png?size=128",
-      "previewImage": "https://opengraph.githubassets.com/1/danieldaeschle/rusty-teams",
-      "license": "MIT",
-      "language": "Rust",
-      "latestVersion": "v0.10.1",
-      "stars": 3016,
-      "forks": 321,
-      "updatedAt": "2026-12-17",
-      "createdAt": "2026-10-07",
-      "trending": {
-        "dailyStars": 669,
-        "weeklyStars": 669,
-        "monthlyStars": 669,
-        "yearlyScore": 6491,
-        "dailyRank": 5,
-        "weeklyRank": null,
-        "monthlyRank": null
       }
     }
   ]
