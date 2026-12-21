@@ -6,6 +6,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
   pull-requests: write
 
 concurrency:
@@ -27,29 +28,67 @@ jobs:
       )
     runs-on: ubuntu-latest
     steps:
-      - name: 解析 PR 分支与评论指令
+      - name: 标记处理中并解析 PR 分支与指令
         id: parse
         uses: actions/github-script@v8
         env:
           COMMENT_BODY: ${{ github.event.comment.body }}
         with:
           script: |
+            const { owner, repo } = context.repo;
+            const issue_number = context.issue.number;
+            const comment_id = context.payload.comment.id;
+
+            // 收到指令立即点 👀 表情反馈“正在处理，请先不要合并”
+            try {
+              await github.rest.reactions.createForIssueComment({
+                owner,
+                repo,
+                comment_id,
+                content: "eyes",
+              });
+            } catch (e) {
+              core.warning(`添加 eyes 表情失败: ${e.message}`);
+            }
+
             const body = (process.env.COMMENT_BODY || "").trim();
             const firstLine = body.split(/\r?\n/)[0].trim();
             const match = firstLine.match(/^\/(reject|keep)\s+(.+)$/i);
             if (!match) {
-              core.setFailed("指令格式不正确，请使用 `/keep id1, id2` 或 `/reject id3, id4`。");
+              await github.rest.issues.createComment({
+                owner,
+                repo,
+                issue_number,
+                body: "⚠️ 指令格式不正确，请使用 `/keep id1, id2` 或 `/reject id3, id4`（写在评论第一行）。",
+              });
+              core.setOutput("replied", "true");
+              core.setFailed("指令格式不正确。");
               return;
             }
+
             const pr = await github.rest.pulls.get({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              pull_number: context.issue.number,
+              owner,
+              repo,
+              pull_number: issue_number,
             });
             if (pr.data.state !== "open") {
+              const removeUrl = `https://github.com/${owner}/${repo}/actions/workflows/remove-software.yml`;
+              const targetsText = match[2].trim();
+              const msg = pr.data.merged
+                ? `⚠️ 检测到当前 PR **已合并关闭**，机器人未能及时在合并前修改 PR 分支。\n\n如需下架并拉黑对应软件，请直接前往 **[Actions -> 下架并拉黑已发布软件](${removeUrl})** 点击 **Run workflow**，在 \`targets\` 中填入：\n\`\`\`\n${targetsText}\n\`\`\`\n\n> 提示：下次发送 \`/reject\` 或 \`/keep\` 后，请等待机器人回复「可直接点击 Merge pull request」后再合并。`
+                : "⚠️ 当前 PR 已关闭，无法修改。";
+
+              await github.rest.issues.createComment({
+                owner,
+                repo,
+                issue_number,
+                body: msg,
+              });
+              core.setOutput("replied", "true");
               core.setFailed("当前 PR 已关闭，无法修改。");
               return;
             }
+
             core.setOutput("action", match[1].toLowerCase());
             core.setOutput("targets", match[2].trim());
             core.setOutput("head_ref", pr.data.head.ref);
@@ -101,12 +140,45 @@ jobs:
         with:
           script: |
             const fs = require("node:fs");
+            const { owner, repo } = context.repo;
             const report = fs.existsSync("moderate-report.md")
               ? fs.readFileSync("moderate-report.md", "utf8")
               : "处理完成。";
             await github.rest.issues.createComment({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
+              owner,
+              repo,
               issue_number: context.issue.number,
               body: `${report}\n数据校验与静态构建均已通过，可直接点击 **Merge pull request** 合并上线。`,
+            });
+            try {
+              await github.rest.reactions.createForIssueComment({
+                owner,
+                repo,
+                comment_id: context.payload.comment.id,
+                content: "rocket",
+              });
+            } catch (e) {
+              core.warning(`添加 rocket 表情失败: ${e.message}`);
+            }
+
+      - name: 异常失败时在评论区反馈原因
+        if: failure() && steps.parse.outputs.replied != 'true'
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const runUrl = `https://github.com/${owner}/${repo}/actions/runs/${context.runId}`;
+            try {
+              await github.rest.reactions.createForIssueComment({
+                owner,
+                repo,
+                comment_id: context.payload.comment.id,
+                content: "confused",
+              });
+            } catch {}
+            await github.rest.issues.createComment({
+              owner,
+              repo,
+              issue_number: context.issue.number,
+              body: `❌ 指令执行失败，请检查软件 ID 是否拼写正确，或查看 [Actions 运行日志](${runUrl}) 排查原因。`,
             });
