@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAt": "2026-12-18T02:13:24.648Z",
-    "totalCount": 20
+    "updatedAt": "2026-12-21T03:13:53.646Z",
+    "totalCount": 22
   },
   "items": [
     {
@@ -143,6 +143,20 @@
       "name": "Rusty Teams",
       "reason": "人工审核下架剔除",
       "rejectedAt": "2026-12-18"
+    },
+    {
+      "repo": "1jehuang/jcode",
+      "id": "jcode",
+      "name": "jcode",
+      "reason": "人工下架清理",
+      "rejectedAt": "2026-12-21"
+    },
+    {
+      "repo": "antirez/ds4",
+      "id": "ds4",
+      "name": "DwarfStar (ds4)",
+      "reason": "人工下架清理",
+      "rejectedAt": "2026-12-21"
     }
   ]
 }

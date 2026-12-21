@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSyncedAt": "2026-12-20T19:52:56.940Z",
-    "totalCount": 60,
+    "lastSyncedAt": "2026-12-21T03:13:53.646Z",
+    "totalCount": 58,
     "sources": [
       "GitHub Trending (Daily/Weekly/Monthly)",
       "GitHub REST API",
@@ -3243,117 +3243,6 @@
         "discoverySource": "show-hn",
         "hnPoints": 1,
         "hnUrl": "https://news.ycombinator.com/item?id=50956643"
-      }
-    },
-    {
-      "id": "jcode",
-      "name": "jcode",
-      "repo": "1jehuang/jcode",
-      "tier": "top",
-      "tagline": "基于 Rust 开发的高性能并行 AI 编程智能体工具",
-      "description": "jcode 是一款基于 Rust 构建的高性能 AI 编程助手命令行工具，专为复杂的重度多智能体（Multi-Agent）开发工作流打造。它借助单一共享后台进程架构，支持超轻量级的多智能体并行调度，每个新增会话仅消耗几百 KB 内存，为开发者带来极低资源占用与毫秒级响应的代码编写体验。\n\n该工具提供了开箱即用的终端交互界面，全面覆盖跨平台环境。除了常规的自然语言代码编写与重构外，jcode 还支持直接拖拽视频切片等富媒体输入，配合前沿大模型进行直观的可视化代码审查与调试，大幅提升软件开发与排错效率。",
-      "solves": [
-        "传统 AI 编程助手资源占用高、多任务并发时内存急剧膨胀的痛点",
-        "多个智能体协同编程时进程分散、调度响应迟缓的问题",
-        "终端环境下缺乏对视频等多模态输入直观调试与代码分析支持的问题"
-      ],
-      "category": "ai",
-      "tags": [
-        "AI编程",
-        "CLI",
-        "Rust",
-        "Multi-Agent",
-        "代码助手"
-      ],
-      "platforms": [
-        "macOS",
-        "Linux",
-        "Windows",
-        "CLI"
-      ],
-      "alternativeTo": [
-        "Cursor",
-        "Aider",
-        "Devin"
-      ],
-      "urls": {
-        "repo": "https://github.com/1jehuang/jcode",
-        "download": "https://github.com/1jehuang/jcode/releases",
-        "docs": "https://jcode.sh",
-        "homepage": "https://jcode.sh"
-      },
-      "logo": "https://github.com/1jehuang.png?size=128",
-      "previewImage": "https://opengraph.githubassets.com/1/1jehuang/jcode",
-      "license": "MIT",
-      "language": "Rust",
-      "latestVersion": "v1.11.7",
-      "stars": 22983,
-      "forks": 2722,
-      "updatedAt": "2026-12-20",
-      "createdAt": "2026-01-05",
-      "trending": {
-        "dailyStars": 180,
-        "weeklyStars": 180,
-        "monthlyStars": 180,
-        "yearlyScore": 7706,
-        "dailyRank": 5,
-        "weeklyRank": null,
-        "monthlyRank": null
-      }
-    },
-    {
-      "id": "ds4",
-      "name": "DwarfStar (ds4)",
-      "repo": "antirez/ds4",
-      "tier": "top",
-      "tagline": "专为消费级硬件极致优化的 DeepSeek 及主流大模型原生推理引擎",
-      "description": "DwarfStar（ds4）是由 Redis 创始人 antirez 发起的高性能原生大模型本地推理引擎。与通用的模型运行器不同，该项目专注于为消费级硬件（如高配 Mac、NVIDIA GPU、AMD Strix Halo 等）进行垂直深度优化，原生支持 DeepSeek V4/Flash/PRO、GLM 及 Mistral 等前沿模型，自带 HTTP 服务、编程 Agent 支持与完善的量化工具。\n\n项目针对消费级硬件进行了极限压榨，支持 SSD 流式传输（让内存受限的设备也能超规格运行大模型）、多卡并行以及通过 RDMA 连接两台 Mac 实现张量并行推理。无论是个人开发者在 MacBook 上本地离线调试大模型，还是利用现有显卡搭建多用户并发的高速 LLM 接口，都能获得开箱即用的极致性能。",
-      "solves": [
-        "内存受限无法在消费级电脑（如 MacBook、普通工作站）上跑大参数量模型的难题",
-        "现有通用推理框架对最新架构模型缺乏深度优化、推理吞吐低的问题",
-        "多卡或多设备分布式拼接运行超大模型门槛高、配置繁琐的痛点"
-      ],
-      "category": "ai",
-      "tags": [
-        "LLM",
-        "DeepSeek",
-        "推理引擎",
-        "Metal",
-        "CUDA",
-        "本地大模型"
-      ],
-      "platforms": [
-        "macOS",
-        "Linux",
-        "CLI"
-      ],
-      "alternativeTo": [
-        "llama.cpp",
-        "Ollama",
-        "vLLM"
-      ],
-      "urls": {
-        "repo": "https://github.com/antirez/ds4",
-        "download": "https://github.com/antirez/ds4/releases",
-        "docs": "https://github.com/antirez/ds4#readme"
-      },
-      "logo": "https://github.com/antirez.png?size=128",
-      "previewImage": "https://opengraph.githubassets.com/1/antirez/ds4",
-      "license": "MIT",
-      "language": "C",
-      "latestVersion": "latest",
-      "stars": 25008,
-      "forks": 2458,
-      "updatedAt": "2026-12-19",
-      "createdAt": "2026-05-06",
-      "trending": {
-        "dailyStars": 202,
-        "weeklyStars": 202,
-        "monthlyStars": 202,
-        "yearlyScore": 7784,
-        "dailyRank": 6,
-        "weeklyRank": null,
-        "monthlyRank": null
       }
     }
   ]
