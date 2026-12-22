@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAt": "2026-12-21T03:13:53.646Z",
-    "totalCount": 22
+    "updatedAt": "2026-12-22T02:50:41.032Z",
+    "totalCount": 24
   },
   "items": [
     {
@@ -157,6 +157,20 @@
       "name": "DwarfStar (ds4)",
       "reason": "人工下架清理",
       "rejectedAt": "2026-12-21"
+    },
+    {
+      "repo": "openhackai/OpenHack",
+      "id": "openhack",
+      "name": "OpenHack",
+      "reason": "人工审核下架剔除",
+      "rejectedAt": "2026-12-22"
+    },
+    {
+      "repo": "altrace-dev-role/rashomon",
+      "id": "rashomon",
+      "name": "Rashomon",
+      "reason": "人工审核下架剔除",
+      "rejectedAt": "2026-12-22"
     }
   ]
 }
