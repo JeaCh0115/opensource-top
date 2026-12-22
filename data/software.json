@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSyncedAt": "2026-12-21T23:08:05.509Z",
-    "totalCount": 63,
+    "lastSyncedAt": "2026-12-22T02:50:41.032Z",
+    "totalCount": 61,
     "sources": [
       "GitHub Trending (Daily/Weekly/Monthly)",
       "GitHub REST API",
@@ -3246,62 +3246,6 @@
       }
     },
     {
-      "id": "openhack",
-      "name": "OpenHack",
-      "repo": "openhackai/OpenHack",
-      "tier": "top",
-      "tagline": "一款基于本地 AI 的开源安全扫描与渗透测试工具",
-      "description": "OpenHack 是一个专为开发者和安全人员设计的本地 AI 安全扫描器。它能够深度审查源代码，并在授权下对运行中的 Web 应用进行沙箱渗透测试，自动生成漏洞利用验证（PoC）。\n\n所有扫描历史、配置和检测结果均存储在本地工作区中，无需注册账号。通过连接大语言模型提供商，它能够高效识别安全隐患并提供直观的浏览器仪表盘与终端交互界面，开箱即用。",
-      "solves": [
-        "自动审查源代码并寻找安全漏洞",
-        "在 Docker 沙箱中对运行中的 Web 应用进行自动化渗透测试",
-        "生成真实的漏洞证明（PoC）帮助开发者快速修复问题"
-      ],
-      "category": "security",
-      "tags": [
-        "安全扫描",
-        "渗透测试",
-        "AI 安全",
-        "代码审计",
-        "CLI"
-      ],
-      "platforms": [
-        "macOS",
-        "Linux",
-        "Docker",
-        "CLI"
-      ],
-      "alternativeTo": [
-        "GitHub Advanced Security",
-        "Snyk",
-        "SonarQube"
-      ],
-      "urls": {
-        "repo": "https://github.com/openhackai/OpenHack",
-        "download": "https://github.com/openhackai/OpenHack/releases",
-        "docs": "https://openhack.com",
-        "homepage": "https://openhack.com"
-      },
-      "logo": "https://github.com/openhackai.png?size=128",
-      "previewImage": "https://opengraph.githubassets.com/1/openhackai/OpenHack",
-      "license": "AGPL-3.0",
-      "language": "TypeScript",
-      "latestVersion": "v2.1.1",
-      "stars": 4013,
-      "forks": 658,
-      "updatedAt": "2026-12-21",
-      "createdAt": "2026-05-23",
-      "trending": {
-        "dailyStars": 1189,
-        "weeklyStars": 1189,
-        "monthlyStars": 1189,
-        "yearlyScore": 7046,
-        "dailyRank": 3,
-        "weeklyRank": null,
-        "monthlyRank": null
-      }
-    },
-    {
       "id": "voicestudio",
       "name": "VoiceStudio",
       "repo": "debpalash/VoiceStudio",
@@ -3466,61 +3410,6 @@
         "dailyRank": 6,
         "weeklyRank": null,
         "monthlyRank": null
-      }
-    },
-    {
-      "id": "rashomon",
-      "name": "Rashomon",
-      "repo": "altrace-dev-role/rashomon",
-      "tier": "niche",
-      "tagline": "独立核查 Claude Code 执行记录，防止 AI 代理谎报测试通过",
-      "description": "AI 编程代理有时会在未重新运行测试或命令实际报错的情况下声称任务“已完成”，导致问题直到代码审查或 CI 阶段才暴露。Rashomon 是一款专为 Claude Code 设计的本地独立验证与审计工具，能够完整记录代理的每一次工具调用、子代理动作和失败命令，并在代理停止时用一行提示明确告知你：最后一次代码修改后的测试或构建是否真正通过。\n\n该工具完全在本地运行，不产生任何网络请求或遥测数据，也不会阻塞编程代理的正常工作流。用户既可以通过安装脚本将其作为轻量 CLI 工具独立使用，也可以直接安装为 Claude Code 插件，借助内置斜杠命令随时生成审计报告或清理本地历史记录，让 AI 辅助开发过程更加可靠透明。",
-      "solves": [
-        "识别 AI 编程代理未跑测试却声称“已完成”的幻觉与误报",
-        "独立留存代理工具调用、子代理运行及失败命令的完整本地审计日志",
-        "无需联网与遥测即可实现透明化、不阻塞的 AI 编码过程监控"
-      ],
-      "category": "dev-tools",
-      "tags": [
-        "Claude Code",
-        "AI编程审计",
-        "CLI工具"
-      ],
-      "platforms": [
-        "macOS",
-        "Linux",
-        "CLI"
-      ],
-      "alternativeTo": [],
-      "urls": {
-        "repo": "https://github.com/altrace-dev-role/rashomon",
-        "download": "https://github.com/altrace-dev-role/rashomon/releases",
-        "docs": "https://github.com/altrace-dev-role/rashomon#readme"
-      },
-      "logo": "https://github.com/altrace-dev-role.png?size=128",
-      "previewImage": "https://opengraph.githubassets.com/1/altrace-dev-role/rashomon",
-      "license": "Apache-2.0",
-      "language": "Go",
-      "latestVersion": "v1.1-AutoSteer",
-      "stars": 254,
-      "forks": 6,
-      "updatedAt": "2026-12-21",
-      "createdAt": "2026-09-18",
-      "trending": {
-        "dailyStars": 0,
-        "weeklyStars": 0,
-        "monthlyStars": 0,
-        "yearlyScore": 4184,
-        "dailyRank": null,
-        "weeklyRank": null,
-        "monthlyRank": null
-      },
-      "niche": {
-        "gemScore": 75.5,
-        "utilityScore": 83,
-        "discoverySource": "show-hn",
-        "hnPoints": 1,
-        "hnUrl": "https://news.ycombinator.com/item?id=50998827"
       }
     }
   ]
