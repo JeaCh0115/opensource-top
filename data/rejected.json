@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAt": "2026-12-22T02:50:41.032Z",
-    "totalCount": 24
+    "updatedAt": "2026-12-24T01:08:47.824Z",
+    "totalCount": 25
   },
   "items": [
     {
@@ -171,6 +171,13 @@
       "name": "Rashomon",
       "reason": "人工审核下架剔除",
       "rejectedAt": "2026-12-22"
+    },
+    {
+      "repo": "NVIDIA/garak",
+      "id": "garak",
+      "name": "garak",
+      "reason": "人工审核下架剔除",
+      "rejectedAt": "2026-12-24"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSyncedAt": "2026-12-23T21:01:35.792Z",
-    "totalCount": 67,
+    "lastSyncedAt": "2026-12-24T01:08:47.824Z",
+    "totalCount": 66,
     "sources": [
       "GitHub Trending (Daily/Weekly/Monthly)",
       "GitHub REST API",
@@ -3632,59 +3632,6 @@
         "discoverySource": "show-hn",
         "hnPoints": 1,
         "hnUrl": "https://news.ycombinator.com/item?id=51013633"
-      }
-    },
-    {
-      "id": "garak",
-      "name": "garak",
-      "repo": "NVIDIA/garak",
-      "tier": "top",
-      "tagline": "面向大语言模型及 AI 应用的开源漏洞扫描与红队测试命令行工具",
-      "description": "garak 是由 NVIDIA 主导开发的生成式 AI 红队测试与漏洞扫描工具，其定位类似于网络安全领域的 nmap 或 Metasploit。它内置超过 190 种静态、动态和自适应探测插件，能够帮助用户自动测试大语言模型及 AI 应用是否存在提示词注入、越狱攻击、数据泄露、模型幻觉、虚假信息与有害内容生成等安全隐患。\n\n作为一款开箱即用的跨平台命令行实用工具，garak 支持对接本地模型（如 Ollama、Hugging Face、llama.cpp）、主流云端大模型 API（如 OpenAI、Anthropic、AWS Bedrock）以及各类 AI 框架和 REST/WebSocket 应用接口。通过探测器、提示词变形增强器和评估器的组合，用户只需简单配置即可对自有模型或带安全护栏的 AI 应用完成全面、可复现的自动化安全体检。",
-      "solves": [
-        "自动化批量测试大模型在提示词注入、越狱及数据泄露等场景下的防御漏洞",
-        "一站式检测模型幻觉、偏见毒性及错误信息生成等 190 余种合规与安全风险",
-        "无需编写复杂脚本即可对本地模型、云端 API 及定制 AI 智能体进行标准化红队评估"
-      ],
-      "category": "security",
-      "tags": [
-        "LLM安全",
-        "漏洞扫描",
-        "红队测试"
-      ],
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux",
-        "CLI"
-      ],
-      "alternativeTo": [
-        "Lakera",
-        "Robust Intelligence"
-      ],
-      "urls": {
-        "repo": "https://github.com/NVIDIA/garak",
-        "download": "https://github.com/NVIDIA/garak/releases",
-        "docs": "https://reference.garak.ai/",
-        "homepage": "https://discord.gg/uVch4puUCs"
-      },
-      "logo": "https://github.com/NVIDIA.png?size=128",
-      "previewImage": "https://opengraph.githubassets.com/1/NVIDIA/garak",
-      "license": "Apache-2.0",
-      "language": "Python",
-      "latestVersion": "v0.18.0",
-      "stars": 12878,
-      "forks": 1898,
-      "updatedAt": "2026-12-22",
-      "createdAt": "2023-05-10",
-      "trending": {
-        "dailyStars": 508,
-        "weeklyStars": 508,
-        "monthlyStars": 508,
-        "yearlyScore": 5160,
-        "dailyRank": 6,
-        "weeklyRank": null,
-        "monthlyRank": null
       }
     },
     {
