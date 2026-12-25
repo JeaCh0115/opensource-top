@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSyncedAt": "2026-12-24T21:00:52.993Z",
-    "totalCount": 70,
+    "lastSyncedAt": "2026-12-25T02:21:09.136Z",
+    "totalCount": 69,
     "sources": [
       "GitHub Trending (Daily/Weekly/Monthly)",
       "GitHub REST API",
@@ -3735,59 +3735,6 @@
         "monthlyStars": 1267,
         "yearlyScore": 7873,
         "dailyRank": 1,
-        "weeklyRank": null,
-        "monthlyRank": null
-      }
-    },
-    {
-      "id": "pi",
-      "name": "Pi",
-      "repo": "earendil-works/pi",
-      "tier": "top",
-      "tagline": "极简且高度可扩展的终端 AI 编程代理与命令行助手",
-      "description": "Pi 是一款运行在终端中的极简 AI 编程代理工具。用户只需在项目目录中安装并启动 Pi，通过内置的登录命令绑定主流 AI 服务订阅或 API 密钥，即可在命令行交互界面中直接向 AI 下达编码、修改文件与执行任务等指令，同时也支持无头打印模式、JSON 输出以及自动化调用。\n\n与功能固化且臃肿的传统工具不同，Pi 主张让工具适应你的工作流。它默认只提供核心的代理运行能力，支持用户通过扩展插件、技能模块、提示词模板和主题来自定义体验，并可将配置打包为扩展包通过 npm 或 Git 进行分享，轻松打造专属于自己的高效 AI 编程环境。",
-      "solves": [
-        "解决传统 AI 编程助手工作流固化、难以按个人或团队习惯深度定制的问题",
-        "提供轻量开箱即用的终端交互式编程代理，免去繁琐的 IDE 插件配置",
-        "支持命令行自动化与 JSON 模式，方便将 AI 编程能力无缝集成到脚本与现有工作流中"
-      ],
-      "category": "ai",
-      "tags": [
-        "AI 编程",
-        "命令行工具",
-        "Agent"
-      ],
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux",
-        "CLI"
-      ],
-      "alternativeTo": [
-        "Claude Code",
-        "OpenAI Codex CLI",
-        "GitHub Copilot CLI"
-      ],
-      "urls": {
-        "repo": "https://github.com/earendil-works/pi",
-        "download": "https://github.com/earendil-works/pi/releases",
-        "docs": "https://pi.dev/docs/latest"
-      },
-      "logo": "https://github.com/earendil-works.png?size=128",
-      "previewImage": "https://opengraph.githubassets.com/1/earendil-works/pi",
-      "license": "MIT",
-      "language": "TypeScript",
-      "latestVersion": "v1.11.0",
-      "stars": 129358,
-      "forks": 16805,
-      "updatedAt": "2026-12-24",
-      "createdAt": "2025-08-09",
-      "trending": {
-        "dailyStars": 424,
-        "weeklyStars": 424,
-        "monthlyStars": 424,
-        "yearlyScore": 7274,
-        "dailyRank": 5,
         "weeklyRank": null,
         "monthlyRank": null
       }
