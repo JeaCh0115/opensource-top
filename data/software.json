@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSyncedAt": "2026-12-27T20:28:03.797Z",
-    "totalCount": 73,
+    "lastSyncedAt": "2026-12-28T06:50:20.297Z",
+    "totalCount": 72,
     "sources": [
       "GitHub Trending (Daily/Weekly/Monthly)",
       "GitHub REST API",
@@ -4008,61 +4008,6 @@
         "monthlyStars": 1925,
         "yearlyScore": 10133,
         "dailyRank": 3,
-        "weeklyRank": null,
-        "monthlyRank": null
-      }
-    },
-    {
-      "id": "linkedin-skills",
-      "name": "LinkedIn Skills",
-      "repo": "sergebulaev/linkedin-skills",
-      "tier": "top",
-      "tagline": "面向 Claude 与 Codex 的领英运营技能插件集，轻松生成拟人化动态与高互动评论。",
-      "description": "LinkedIn Skills 是一套专为 Claude Code、Claude Desktop、claude.ai 网页版及 Codex CLI 打造的开源领英（LinkedIn）营销技能插件包。它内置了 12 项专用技能，能够直接在你的桌面客户端或终端中学习你的表达风格，协助撰写高可读性的领英动态、精准回复评论，并制定稳定的内容发布节奏，全程无需编写代码即可使用。\n\n该工具特别强调真实感与内容把控，会自动去除常见的“AI 腔调”表达，让生成的内容更贴近真人写作习惯。所有草稿在正式发布前都会等待用户手动审核确认，兼顾内容创作效率与个人品牌专业度，非常适合独立开发者、内容创作者和职场人士进行领英运营。",
-      "solves": [
-        "消除 AI 生成内容的机械感，写出符合个人口吻的自然领英动态与评论",
-        "在 Claude 或终端内一站式完成选题分析、文案起草与发布规划，减少工具切换",
-        "内置发布前人工审核机制，避免自动化运营导致误发或损害个人品牌形象"
-      ],
-      "category": "ai",
-      "tags": [
-        "Claude插件",
-        "领英运营",
-        "AI写作"
-      ],
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux",
-        "Web",
-        "CLI"
-      ],
-      "alternativeTo": [
-        "Taplio",
-        "AuthoredUp",
-        "Jasper"
-      ],
-      "urls": {
-        "repo": "https://github.com/sergebulaev/linkedin-skills",
-        "download": "https://github.com/sergebulaev/linkedin-skills/releases",
-        "docs": "https://github.com/sergebulaev/linkedin-skills#readme",
-        "homepage": "https://cccrafts.ai"
-      },
-      "logo": "https://github.com/sergebulaev.png?size=128",
-      "previewImage": "https://opengraph.githubassets.com/1/sergebulaev/linkedin-skills",
-      "license": "MIT",
-      "language": "Python",
-      "latestVersion": "v1.1.33",
-      "stars": 7907,
-      "forks": 1146,
-      "updatedAt": "2026-12-23",
-      "createdAt": "2026-04-14",
-      "trending": {
-        "dailyStars": 679,
-        "weeklyStars": 679,
-        "monthlyStars": 679,
-        "yearlyScore": 7226,
-        "dailyRank": 4,
         "weeklyRank": null,
         "monthlyRank": null
       }

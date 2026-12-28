@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAt": "2026-12-25T02:21:09.136Z",
-    "totalCount": 26
+    "updatedAt": "2026-12-28T06:50:20.297Z",
+    "totalCount": 27
   },
   "items": [
     {
@@ -185,6 +185,13 @@
       "name": "Pi",
       "reason": "人工审核下架剔除",
       "rejectedAt": "2026-12-25"
+    },
+    {
+      "repo": "sergebulaev/linkedin-skills",
+      "id": "linkedin-skills",
+      "name": "LinkedIn Skills",
+      "reason": "人工审核下架剔除",
+      "rejectedAt": "2026-12-28"
     }
   ]
 }
